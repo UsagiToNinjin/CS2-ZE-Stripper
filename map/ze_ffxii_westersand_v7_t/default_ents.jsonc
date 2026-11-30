@@ -1,7 +1,7 @@
-// stripper by 兎RB 26.07.30
+// stripper by 兎RB 26.11.30
 // map ze_ffxii_westersand_v7_t
 // workshop id 3236270292
-// boss HP adjustment refet to L635~1054
+// boss HP adjustment refet to L675~1094
 {
     "filter": // remove old zombie item pickup entities and convert them to the new entity system
     [
@@ -30,7 +30,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "Cmd",
                         "inputname": "Command",
-                        "overrideparam": "say fix stripper update 26.07.30",
+                        "overrideparam": "say fix stripper update 26.11.30",
                         "delay": 7.0,
                         "timestofire": -1
                     }
@@ -251,60 +251,6 @@
         {
             "match":
             {
-                "targetname": "[PR#]Reset",
-                "classname": "trigger_multiple"
-            },
-            "delete":
-            {
-                "io":
-                [				
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "!activator",
-                        "inputname": "RunScriptCode",
-                        "overrideparam": "thisEntity:SetFriction(1.00)",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "!activator",
-                        "inputname": "ModifySpeed",
-                        "overrideparam": "1",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]    
-            },
-            "insert":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "!activator",
-                        "inputname": "KeyValue",
-                        "overrideparam": "speed 1",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "!activator",
-                        "inputname": "IgniteLifetime",
-                        "overrideparam": "0",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]  
-            }
-        },
-
-        {
-            "match":
-            {
                 "targetname": "/Cloak_(Balthier|Vaan|Ashe|Basch)_Knife/",
                 "classname": "weapon_knife"
             },
@@ -498,6 +444,100 @@
                         "timestofire": -1
                     }
                 ]  
+            }
+        },
+        // add functionality to reset applied player properties
+        {
+            "match":
+            {
+                "targetname": "[PR#]Reset",
+                "classname": "trigger_multiple"
+            },
+            "delete":
+            {
+                "io":
+                [				
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "thisEntity:SetFriction(1.00)",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "ModifySpeed",
+                        "overrideparam": "1",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]    
+            },
+            "insert":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "KeyValue",
+                        "overrideparam": "speed 1",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "KeyValue",
+                        "overrideparam": "gravity 1",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "IgniteLifetime",
+                        "overrideparam": "0",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+        // fix the bug where players get boosted when jumping while being pushed
+        {
+            "match":
+            {
+                "targetname": "/Boss_(Lure_Push|Wind_Push_[RL])/",
+                "classname": "trigger_push"
+            },
+            "insert":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "KeyValue",
+                        "overrideparam": "gravity 50",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnEndTouch",
+						"targetname": "!activator",
+                        "inputname": "KeyValue",
+                        "overrideparam": "gravity 1",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
             }
         },
         // change volume control from all bgm to this bgm only, refer to L1058~1063
