@@ -355,6 +355,341 @@
                     }
                 ]
 			}
+		},
+        // convert RunScriptCode(vscript) to entity
+        {
+            "match":
+            {
+                "targetname": "[PR#]Secret_button",
+                "classname": "func_button"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]Secret_Brionac_of_God",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(300,5);",
+                        "delay": 1.5,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPressed",
+						"targetname": "Secret_Brionac_of_God",
+                        "inputname": "SetHealth",
+                        "overrideparam": "300",
+                        "delay": 1.4,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnPressed",
+						"targetname": "Secret_Brionac_of_God_Trigger",
+                        "inputname": "CountPlayersInZone",
+                        "delay": 1.5,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]counter_Paths",
+                "classname": "math_counter"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]wood_box",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(800,100);",
+                        "delay": 0.1,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "wood_box",
+                        "inputname": "SetHealth",
+                        "overrideparam": "800",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "wood_box_trigger",
+                        "inputname": "CountPlayersInZone",
+                        "delay": 0.1,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]counter_Orb2",
+                "classname": "math_counter"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]Purple_Orb",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(1000,170);",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "Purple_Orb",
+                        "inputname": "SetHealth",
+                        "overrideparam": "1000",
+                        "delay": 0.9,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "Purple_Orb_Trigger",
+                        "inputname": "CountPlayersInZone",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]Safe_box_key1",
+                "classname": "trigger_once"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]White_Orb1",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(500,50);",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]White_Orb2",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(500,50);",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]White_Orb3",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(500,50);",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]White_Orb4",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(500,50);",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]White_Orb5",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(500,50);",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "White_Orb*",
+                        "inputname": "SetHealth",
+                        "overrideparam": "500",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "White_Orb_Trigger",
+                        "inputname": "CountPlayersInZone",
+                        "delay": 0.1,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]counter_Orb1",
+                "classname": "math_counter"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]Safe_box",
+                        "inputname": "RunScriptCode",
+                        "overrideparam": "AddHP(900,80);",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "Safe_box",
+                        "inputname": "SetHealth",
+                        "overrideparam": "900",
+                        "delay": 0.9,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnHitMax",
+						"targetname": "Safe_box_trigger",
+                        "inputname": "CountPlayersInZone",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "classname": "func_breakable",
+                "vscripts": "zechocolate/addhp.nut"
+            },
+            "delete":
+            {
+                "vscripts": "zechocolate/addhp.nut"
+            }
+		},
+        // improve boss health text logic
+        {
+            "match":
+            {
+                "targetname": "[PR#]Boss_Flandre",
+                "classname": "math_counter"
+            },
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMin",
+						"targetname": "flandre_hptext",
+                        "inputname": "Disable",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]Castle_Golem",
+                "classname": "math_counter"
+            },
+            "delete": // remove unnecessary lua script
+            {
+                "vscripts": "counter_text.lua"
+            },
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMin",
+						"targetname": "golem_hptext",
+                        "inputname": "Disable",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]Boss_pepe",
+                "classname": "math_counter"
+            },
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnHitMin",
+						"targetname": "pepe_hptext",
+                        "inputname": "Disable",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			}
 		}
 	],		
 	"add":
@@ -382,6 +717,231 @@
             "filter02": "Team_2",
             "filtertype": "0",
             "negated": "0"
+        },
+        // add entity to replace the VScript
+        {
+			"targetname": "Secret_Brionac_of_God_Trigger",
+            "classname": "game_zone_player",
+            "origin": "0 0 0",
+            "angles": "0 0 0",
+            "scales": "1 1 1",
+            "model": "maps\\ze_mabinogi_f4_1_cs2\\entities\\unnamed_658.vmdl",
+            "io":
+            [
+                {
+                    "outputname": "OnPlayerInZone",
+					"targetname": "Secret_Brionac_of_God_Filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                },
+
+                {
+                    "outputname": "OnPlayerOutZone",
+					"targetname": "Secret_Brionac_of_God_Filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "Secret_Brionac_of_God_Filter",
+            "classname": "filter_activator_team",
+            "filterteam": "3",
+            "negated": "0",
+            "io":
+            [
+                {
+                    "outputname": "OnPass",
+					"targetname": "Secret_Brionac_of_God",
+                    "inputname": "AddHealth",
+                    "overrideparam": "5",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "wood_box_trigger",
+            "classname": "game_zone_player",
+            "origin": "0 0 0",
+            "angles": "0 0 0",
+            "scales": "1 1 1",
+            "model": "maps\\ze_mabinogi_f4_1_cs2\\entities\\unnamed_658.vmdl",
+            "io":
+            [
+                {
+                    "outputname": "OnPlayerInZone",
+					"targetname": "wood_box_filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                },
+
+                {
+                    "outputname": "OnPlayerOutZone",
+					"targetname": "wood_box_filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "wood_box_filter",
+            "classname": "filter_activator_team",
+            "filterteam": "3",
+            "negated": "0",
+            "io":
+            [
+                {
+                    "outputname": "OnPass",
+					"targetname": "wood_box",
+                    "inputname": "AddHealth",
+                    "overrideparam": "100",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "Purple_Orb_Trigger",
+            "classname": "game_zone_player",
+            "origin": "0 0 0",
+            "angles": "0 0 0",
+            "scales": "1 1 1",
+            "model": "maps\\ze_mabinogi_f4_1_cs2\\entities\\unnamed_658.vmdl",
+            "io":
+            [
+                {
+                    "outputname": "OnPlayerInZone",
+					"targetname": "Purple_Orb_Filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                },
+
+                {
+                    "outputname": "OnPlayerOutZone",
+					"targetname": "Purple_Orb_Filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "Purple_Orb_Filter",
+            "classname": "filter_activator_team",
+            "filterteam": "3",
+            "negated": "0",
+            "io":
+            [
+                {
+                    "outputname": "OnPass",
+					"targetname": "Purple_Orb",
+                    "inputname": "AddHealth",
+                    "overrideparam": "170",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "White_Orb_Trigger",
+            "classname": "game_zone_player",
+            "origin": "0 0 0",
+            "angles": "0 0 0",
+            "scales": "1 1 1",
+            "model": "maps\\ze_mabinogi_f4_1_cs2\\entities\\unnamed_658.vmdl",
+            "io":
+            [
+                {
+                    "outputname": "OnPlayerInZone",
+					"targetname": "White_Orb_Filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                },
+
+                {
+                    "outputname": "OnPlayerOutZone",
+					"targetname": "White_Orb_Filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "White_Orb_Filter",
+            "classname": "filter_activator_team",
+            "filterteam": "3",
+            "negated": "0",
+            "io":
+            [
+                {
+                    "outputname": "OnPass",
+					"targetname": "White_Orb*",
+                    "inputname": "AddHealth",
+                    "overrideparam": "50",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "Safe_box_trigger",
+            "classname": "game_zone_player",
+            "origin": "0 0 0",
+            "angles": "0 0 0",
+            "scales": "1 1 1",
+            "model": "maps\\ze_mabinogi_f4_1_cs2\\entities\\unnamed_658.vmdl",
+            "io":
+            [
+                {
+                    "outputname": "OnPlayerInZone",
+					"targetname": "Safe_box_filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                },
+
+                {
+                    "outputname": "OnPlayerOutZone",
+					"targetname": "Safe_box_filter",
+                    "inputname": "TestActivator",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
+        },
+
+        {
+			"targetname": "Safe_box_filter",
+            "classname": "filter_activator_team",
+            "filterteam": "3",
+            "negated": "0",
+            "io":
+            [
+                {
+                    "outputname": "OnPass",
+					"targetname": "Safe_box",
+                    "inputname": "AddHealth",
+                    "overrideparam": "80",
+                    "delay": 0.0,
+                    "timestofire": -1
+                }
+            ]
         }
 	]
 }
