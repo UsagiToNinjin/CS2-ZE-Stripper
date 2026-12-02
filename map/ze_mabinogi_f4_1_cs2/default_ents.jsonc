@@ -19,7 +19,7 @@
 						"targetname": "reset",
                         "inputname": "CountPlayersInZone",
                         "delay": 0.05,
-                        "timestofire": -1
+                        "timestofire": 1
                     },
                     // stripper update log
                     {
@@ -28,7 +28,7 @@
                         "inputname": "Command",
                         "overrideparam": "say fix stripper update 26.12.02",
                         "delay": 3.0,
-                        "timestofire": -1
+                        "timestofire": 1
                     }
                 ]
 			}
@@ -630,6 +630,14 @@
             {
                 "targetname": "[PR#]Boss_Flandre",
                 "classname": "math_counter"
+            },
+            "replace": // adjust the base HP to match the other bosses, default 10000 too many
+            {
+                "startvalue": "120"
+            },
+            "delete": // remove unnecessary vscript
+            {
+                "vscripts": "zechocolate/counter_text.nut"
             },
             "insert":
             {
