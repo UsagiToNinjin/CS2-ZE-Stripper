@@ -61,10 +61,9 @@ Modify the `overrideparam` value of `lyric_toggle` at the top of the `default_en
 
 Lua script functionality has been implemented to work without requiring any Lua script execution plugins.
 
-For cases where Lua scripts are used to apply effects to players, the `RunScriptCode` input has been replaced with `KeyValue` operations.
-
-The `KeyValue` implementation is based on CS2Fixes.
-https://github.com/Source2ZE/CS2Fixes/wiki/Custom-Mapping-Features
+* `logic_script`
+* `RunScriptCode`
+* `CallScriptFunction`
 
 This feature is applied to all Stripper configurations whose commit messages contain `convert lua script`.
 
