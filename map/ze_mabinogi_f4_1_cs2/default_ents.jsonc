@@ -245,7 +245,7 @@
             "delete":
             {
                 "wait": "1.0",
-                "spawnflags": "4091",
+                "spawnflags": "4097",
                 "StartDisabled": "false"
             },
             "insert":
