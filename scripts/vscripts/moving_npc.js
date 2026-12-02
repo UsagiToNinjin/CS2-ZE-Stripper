@@ -145,7 +145,7 @@ Instance.OnScriptInput("Stop", () => {
 });
 
 Instance.OnRoundStart(() => {
-    Stop();
+    ticking = false;
 });
 
 Instance.SetThink(Tick);
