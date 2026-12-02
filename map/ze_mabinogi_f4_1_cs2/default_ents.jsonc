@@ -26,7 +26,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "servercommand",
                         "inputname": "Command",
-                        "overrideparam": "say fix stripper update 26.11.30",
+                        "overrideparam": "say fix stripper update 26.12.02",
                         "delay": 3.0,
                         "timestofire": -1
                     }
