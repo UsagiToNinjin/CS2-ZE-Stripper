@@ -1,0 +1,147 @@
+// stripper by 兎RB 26.12.02
+// map ze_mabinogi_f4_1_cs2
+// workshop id 3138594789
+{
+	"modify": // convert CallScriptFunction(lua script) to RunScriptInput(cs_script)
+    [
+        {
+            "match":
+            {
+                "targetname": "/co_golem_thruster_(forward|side)/",
+                "classname": "phys_thruster"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnUser1",
+						"targetname": "[PR#]co_golem_physbox",
+                        "inputname": "CallScriptFunction",
+                        "overrideparam": "SetThruster",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnUser1",
+						"targetname": "co_golem_physbox",
+                        "inputname": "FireUser1",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]co_golem_start",
+                "classname": "logic_relay"
+            },
+            "delete":
+            {
+                "vscripts": "moving_npc",
+				"io":
+                [
+                    {
+                        "outputname": "OnSpawn",
+						"targetname": "[PR#]co_golem_physbox",
+                        "inputname": "CallScriptFunction",
+                        "overrideparam": "Start",
+                        "delay": 0.05,
+                        "timestofire": 1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnSpawn",
+						"targetname": "co_golem_physbox",
+                        "inputname": "FireUser2",
+                        "delay": 0.05,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]co_golem_physbox",
+                "classname": "func_physbox"
+            },
+            "delete":
+            {
+                "vscripts": "moving_npc.lua"
+            },
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnUser1",
+						"targetname": "moving_npc_script",
+                        "inputname": "RunScriptInput",
+                        "overrideparam": "SetThruster",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnUser2",
+						"targetname": "moving_npc_script",
+                        "inputname": "RunScriptInput",
+                        "overrideparam": "Start",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnUser3",
+						"targetname": "moving_npc_script",
+                        "inputname": "RunScriptInput",
+                        "overrideparam": "Stop",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]co_golem_hitbox",
+                "classname": "func_physbox"
+            },
+            "delete":
+            {
+                "vscripts": "show_health.lua"
+            },
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnBreak",
+						"targetname": "co_golem_physbox",
+                        "inputname": "FireUser3",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+			}
+		}
+	]	
+}
