@@ -1,9 +1,9 @@
-// stripper by 兎RB 26.10.09
+// stripper by 兎RB 26.12.03
 // map ze_purification_a1
 // workshop id 3128279930
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// serial code L62 日本語:"jp" 한국어:"kr" English:"en"
-// lyrics toggle L71
+// serial code L63 日本語:"jp" 한국어:"kr" English:"en"
+// lyrics toggle L72
 {
     "filter": // remove vip entities
     [
@@ -26,7 +26,8 @@
         {
             "match":
             {
-                "classname": "logic_auto"
+                "classname": "logic_auto",
+				"hammerUniqueId: "3754"
             },
             "delete": // remove message output
             {
@@ -77,7 +78,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "command",
                         "inputname": "Command",
-                        "overrideparam": "say language translation stripper 26.10.09 by 兎RB",
+                        "overrideparam": "say language translation stripper 26.12.03 by 兎RB",
                         "delay": 2.0,
                         "timestofire": -1
                     }
