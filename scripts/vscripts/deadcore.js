@@ -24,7 +24,8 @@ function TriggerStage(stage) {
     };
 
     const target = targets[stage];
-    if (!target) return;
+    if (!target)
+        return;
 
     Entities.FireInput({
         name: target,
@@ -128,9 +129,77 @@ Instance.OnScriptInput("Reset", () => {
 });
 
 // ============================================================
-// Replace Input "KeyValue"
+// Zm Nuke
 // ============================================================
 
+const TEAM_T = 2;
+
+const triggerNames = [
+    "a_win_detecttrigger",
+    "b_win_detecttrigger",
+    "c_win_detecttrigger",
+    "d_win_detecttrigger"
+];
+
+function KillAllTerrorists() {
+    for (const controller of Instance.GetAllPlayerControllers()) {
+        const player = controller.GetPlayerPawn();
+
+        if (!player || !player.IsValid())
+            continue;
+
+        if (!player.IsAlive())
+            continue;
+
+        if (player.GetTeamNumber() !== TEAM_T)
+            continue;
+
+        player.SetHealth(0);
+    }
+}
+
+for (const name of triggerNames) {
+    const triggers = Entities.FindByName(name);
+
+    for (const trigger of triggers) {
+        Entities.ConnectOutput({
+            target: trigger,
+            output: "OnStartTouch",
+            callback: async () => {
+                if (name === "c_win_detecttrigger") {
+                    await Instance.Delay(13.0);
+                }
+
+                KillAllTerrorists();
+            }
+        });
+    }
+}
+
+// ============================================================
+// Fix Bug
+// ============================================================
+
+Instance.OnRoundStart(() => {
+    Entities.FireInput({
+        name: "radiation_beam_timer*",
+        input: "AddOutput",
+        value: "OnTimer>radiation_beam_rotate_case>PickRandom>>0.0>-1",
+        delay: 1.0
+    });
+
+    Entities.FireInput({
+        name: "radiation_beam_maker1",
+        input: "AddOutput",
+        value: "OnEntitySpawned>radiation_beam1*>Start>>0.0>-1",
+        delay: 1.0
+    });
+})
+
+// ============================================================
+// Replace Input "KeyValue" (Without CS2Fixes)
+// ============================================================
+/*
 const a_cube = [
     "a_boss_b1",
     "a_boss_b2",
@@ -178,7 +247,6 @@ Instance.OnRoundStart(() => {
     }
 });
 
-/* OutPut
 a_boss_b1
 @OnFullyOpen map_brush RunScriptInput boss_open_a_boss_b1
 @OnFullyClosed map_brush RunScriptInput boss_closed_a_boss_b1
@@ -203,23 +271,3 @@ a_boss_b6
 @OnFullyOpen map_brush RunScriptInput boss_open_a_boss_b6
 @OnFullyClosed map_brush RunScriptInput boss_closed_a_boss_b6
 */
-
-// ============================================================
-// Fix Bug
-// ============================================================
-
-Instance.OnRoundStart(() => {
-    Entities.FireInput({
-        name: "radiation_beam_timer*",
-        input: "AddOutput",
-        value: "OnTimer>radiation_beam_rotate_case>PickRandom>>0.0>-1",
-        delay: 4.0
-    });
-
-    Entities.FireInput({
-        name: "radiation_beam_maker1",
-        input: "AddOutput",
-        value: "OnEntitySpawned>radiation_beam1*>Start>>0.0>-1",
-        delay: 4.0
-    });
-})
