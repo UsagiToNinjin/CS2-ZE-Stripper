@@ -27,7 +27,7 @@
             "match":
             {
                 "classname": "logic_auto",
-				"hammerUniqueId: "3754"
+				"hammerUniqueId": "3754"
             },
             "delete": // remove message output
             {
