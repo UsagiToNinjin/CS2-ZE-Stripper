@@ -1,10 +1,9 @@
-// stripper by 兎RB 26.10.26
+// stripper by 兎RB 26.12.05
 // map ze_deadcore_r
 // workshop id 3331345627
 {
-	"modify":
+	"modify": // change logic_case "InValue" from float to int after the 26.09.22 update
     [
-        // change logic_case "InValue" from float to int after the 26.09.22 update
         {
             "match":
             {
@@ -29,27 +28,6 @@
                 "case14": "14.0",
                 "case15": "15.0"
 			}
-		},
-        // add fix missing zombie nuke output
-        {
-            "match":
-            {
-                "targetname": "[PR#]b_win_detecttrigger",
-                "classname": "trigger_once"
-            },
-			"insert":
-            {
-                "io":
-                [
-					{
-                    	"outputname": "OnStartTouch",
-			        	"targetname": "global_zm_nuke",
-                   		"inputname": "FireUser1",
-                    	"delay": 0.0,
-                    	"timestofire": 1
-                	}
-                ]
-            }
 		}
     ]
 }
