@@ -1,4 +1,4 @@
-// stripper by 兎RB 26.10.26
+// stripper by 兎RB 26.12.05
 // map ze_deadcore_r
 // workshop id 3331345627
 {
@@ -18,7 +18,7 @@
                     	"outputname": "OnMapSpawn",
 			        	"targetname": "server",
                    		"inputname": "Command",
-                        "overrideparam": "say fix stripper update 26.10.26",
+                        "overrideparam": "say fix stripper update 26.12.05",
                     	"delay": 3.0,
                     	"timestofire": 1
                 	}
@@ -51,58 +51,5 @@
                 "case15": "15.0"
 			}
 		}
-    ],
-    "add": // fix missing zombie nuke
-    [
-        {
-            "targetname": "global_zm_nuke",
-            "classname": "game_zone_player",
-            "origin": "0 0 0",
-            "angles": "0 0 0",
-            "scales": "1 1 1",
-            "io":
-            [
-				{
-                	"outputname": "OnUser1",
-			    	"targetname": "zombie",
-               		"inputname": "AddOutPut",
-                	"overrideparam": "OnPass>!activator>SetHealth>0>0.0>-1",
-                	"delay": 0.0,
-                	"timestofire": 1
-            	},
-
-                {
-                	"outputname": "OnUser1",
-			    	"targetname": "!self",
-               		"inputname": "CountPlayersInZone",
-                	"delay": 0.1,
-                	"timestofire": -1
-            	},
-
-                {
-                	"outputname": "OnUser1",
-			    	"targetname": "!self",
-               		"inputname": "FireUser1",
-                	"delay": 0.4,
-                	"timestofire": -1
-            	},
-
-                {
-                	"outputname": "OnPlayerInZone",
-			    	"targetname": "zombie",
-               		"inputname": "TestActivator",
-                	"delay": 0.0,
-                	"timestofire": -1
-            	},
-
-                {
-                	"outputname": "OnPlayerOutZone",
-			    	"targetname": "zombie",
-               		"inputname": "TestActivator",
-                	"delay": 0.0,
-                	"timestofire": -1
-            	}
-            ]
-        }
     ]
 }
