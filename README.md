@@ -1,3 +1,5 @@
+#  CS2 ZE Stripper
+
 This Stripper configuration was created to improve gameplay convenience.
 > [!NOTE]
 > A dedicated plugin is required to use this feature.
@@ -55,7 +57,6 @@ The file paths for each file are as follows:
 
 `panorama/layout/custom_game/custom_lyric.vxml_c`
 `panorama/styles/custom_game/custom_lyric.vcss_c`
-
 `scripts/vscripts/custom_lyric.vjs_c`
 
 
