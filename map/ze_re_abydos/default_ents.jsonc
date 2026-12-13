@@ -2,8 +2,7 @@
 // map ze_re_abydos
 // workshop id 3261481731
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// serial code L23 日本語:"jp" 한국어:"kr" English:"en"
-// fix bug L39~50
+// fix bug L38~49
 {
     "modify":
     [
@@ -20,7 +19,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "language_case",
                         "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr"
                         "delay": 0.0,
                         "timestofire": -1
                     },
@@ -47,7 +46,391 @@
             {
 				"origin": "272 1112 208"
 			}	
-        }
+        },
+		// remove message output
+        // message : "感谢以下维护及帮助："
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "10460"
+            },
+            "replace":
+            {
+                "targetname": "10460",
+                "origin": "-10922.856445 8304.668945 -14517.383789"
+            }
+        },
+        // message : "凯言城的狼"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "10461"
+            },
+            "replace":
+            {
+                "origin": "-10922.856445 8322.433594 -14529.869141"
+            }
+        },
+        // message : "时墨_luck"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "10462"
+            },
+            "replace":
+            {
+                "origin": "-10922.856445 8318.450195 -14542.646484"
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]boss_komakaze_skill_02_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say **  炸翻天  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]boss_komakaze_skill_01_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say **  派出杂兵  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]boss_komakaze_skill_03_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say **  砰  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]boss_komakaze_skill_04_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say **  小心大机甲  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]boss_komakaze_skill_05_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say **  注意直升机  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+		// message : ""终于把钢盔团赶出去了！再去操场看看还有没有漏网之鱼吧！""
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv_last_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "delay": 30.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]boss_tank_case"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnCase01",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  远离坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase02",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  远离坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase03",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  远离坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase04",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  远离坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase05",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  靠近坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase06",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  靠近坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase07",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  靠近坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnCase08",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  靠近坦克  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_normalend_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_egg_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]68_die_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "delay": 3.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_say"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  作者:木耳烤麸  **",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  维护:凯岩城的狼  **",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  维护:时墨_luck  **",
+                        "delay": 4.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  感谢游玩  **",
+                        "delay": 6.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_d1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+						"overrideparam": "say **  有人尝试卡bug被披萨神扔进了尸笼  **",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+				]
+			}
+		}
     ],
     "add":
     [
@@ -709,391 +1092,5 @@
 				}
             ]
         }
-    ],
-    "modify": // remove message output, replace point_worldtext origin
-    [
-        // message : "感谢以下维护及帮助："
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "10460"
-            },
-            "replace":
-            {
-                "targetname": "10460",
-                "origin": "-10922.856445 8304.668945 -14517.383789"
-            }
-        },
-        // message : "凯言城的狼"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "10461"
-            },
-            "replace":
-            {
-                "origin": "-10922.856445 8322.433594 -14529.869141"
-            }
-        },
-        // message : "时墨_luck"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "10462"
-            },
-            "replace":
-            {
-                "origin": "-10922.856445 8318.450195 -14542.646484"
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]boss_komakaze_skill_02_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say **  炸翻天  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]boss_komakaze_skill_01_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say **  派出杂兵  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]boss_komakaze_skill_03_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say **  砰  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]boss_komakaze_skill_04_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say **  小心大机甲  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]boss_komakaze_skill_05_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say **  注意直升机  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-		// message : ""终于把钢盔团赶出去了！再去操场看看还有没有漏网之鱼吧！""
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv_last_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "delay": 30.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]boss_tank_case"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnCase01",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  远离坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase02",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  远离坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase03",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  远离坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase04",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  远离坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase05",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  靠近坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase06",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  靠近坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase07",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  靠近坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnCase08",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  靠近坦克  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_normalend_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_egg_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]68_die_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "delay": 3.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_say"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  作者:木耳烤麸  **",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  维护:凯岩城的狼  **",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  维护:时墨_luck  **",
-                        "delay": 4.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  感谢游玩  **",
-                        "delay": 6.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_d1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-						"overrideparam": "say **  有人尝试卡bug被披萨神扔进了尸笼  **",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-				]
-			}
-		}
     ]
 }
