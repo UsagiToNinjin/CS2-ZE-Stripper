@@ -33,6 +33,220 @@
                     }
                 ]
             }
+        },
+		// remove message output,add targetname
+        // message : "https://afdian.com/a/xiongchj 为我发电 获得更多权益"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "6728"
+            },
+            "replace":
+            {
+                "targetname": "6728"
+            }
+        },
+        // message : "速通指挥:"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "7744"
+            },
+            "replace":
+            {
+                "targetname": "7744"
+            }
+        },
+        // message : "地图作者:佐贺 riggin"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "7562"
+            },
+            "replace":
+            {
+                "targetname": "7562"
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv4_final_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 不死者之王:终焉之时到了!亵渎者,停止胡闹吧!",
+                        "delay": 30.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]zm_item_filter_blind"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPass",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 世界级道具:倾国倾城",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv4_boss_skill6_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 第六位阶:火焰之翼",
+                        "delay": 2.4,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_panding_counter"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 纳萨力克的亡灵......我无意亵渎此地......愿你安息",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv1_npc_button"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 塔其米:你执意要踏足此地么?",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 塔其米:亵渎者,你会后悔的",
+                        "delay": 3.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger7"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 雅儿贝德:亵渎者,在地狱之火中安息吧!",
+                        "delay": 8.5,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv1_panding_counter"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 封印纳萨利里克的亡灵于坟墓之内",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv5_trigger2"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 不死者之王:终焉之时到了!亵渎者,停止胡闹吧!",
+                        "delay": 30.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
         }
     ],
     "add":
@@ -371,221 +585,5 @@
 				}
 			]
 		}
-    ],
-    "modify": // remove message output,add targetname
-    [
-        // message : "https://afdian.com/a/xiongchj 为我发电 获得更多权益"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "6728"
-            },
-            "replace":
-            {
-                "targetname": "6728"
-            }
-        },
-        // message : "速通指挥:"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "7744"
-            },
-            "replace":
-            {
-                "targetname": "7744"
-            }
-        },
-        // message : "地图作者:佐贺 riggin"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "7562"
-            },
-            "replace":
-            {
-                "targetname": "7562"
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv4_final_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 不死者之王:终焉之时到了!亵渎者,停止胡闹吧!",
-                        "delay": 30.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]zm_item_filter_blind"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPass",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 世界级道具:倾国倾城",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv4_boss_skill6_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 第六位阶:火焰之翼",
-                        "delay": 2.4,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_panding_counter"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnHitMax",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 纳萨力克的亡灵......我无意亵渎此地......愿你安息",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv1_npc_button"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 塔其米:你执意要踏足此地么?",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 塔其米:亵渎者,你会后悔的",
-                        "delay": 3.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger7"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 雅儿贝德:亵渎者,在地狱之火中安息吧!",
-                        "delay": 8.5,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv1_panding_counter"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnHitMax",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 封印纳萨利里克的亡灵于坟墓之内",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv5_trigger2"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 不死者之王:终焉之时到了!亵渎者,停止胡闹吧!",
-                        "delay": 30.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        }
     ]
 }
