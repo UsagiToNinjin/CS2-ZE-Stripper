@@ -1,0 +1,316 @@
+<!-- xml reconstructed by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/custom_game/custom_lyric.vcss_c" />
+	</styles>
+	<Panel class="Root" hittest="false">
+		<Panel id="ly_wrap" class="gt-pos">
+			<Panel id="ly_box" class="gt-ly-box">
+				<Panel id="ly_row" class="gt-ly-row">
+					<Panel id="lyc0" class="gt-lyr-cell">
+						<Panel id="lyr0" class="gt-lyr-rbox">
+							<Label id="lyrb0" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs0" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc1" class="gt-lyr-cell">
+						<Panel id="lyr1" class="gt-lyr-rbox">
+							<Label id="lyrb1" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs1" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc2" class="gt-lyr-cell">
+						<Panel id="lyr2" class="gt-lyr-rbox">
+							<Label id="lyrb2" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs2" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc3" class="gt-lyr-cell">
+						<Panel id="lyr3" class="gt-lyr-rbox">
+							<Label id="lyrb3" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs3" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc4" class="gt-lyr-cell">
+						<Panel id="lyr4" class="gt-lyr-rbox">
+							<Label id="lyrb4" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs4" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc5" class="gt-lyr-cell">
+						<Panel id="lyr5" class="gt-lyr-rbox">
+							<Label id="lyrb5" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs5" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc6" class="gt-lyr-cell">
+						<Panel id="lyr6" class="gt-lyr-rbox">
+							<Label id="lyrb6" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs6" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc7" class="gt-lyr-cell">
+						<Panel id="lyr7" class="gt-lyr-rbox">
+							<Label id="lyrb7" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs7" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc8" class="gt-lyr-cell">
+						<Panel id="lyr8" class="gt-lyr-rbox">
+							<Label id="lyrb8" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs8" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc9" class="gt-lyr-cell">
+						<Panel id="lyr9" class="gt-lyr-rbox">
+							<Label id="lyrb9" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs9" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc10" class="gt-lyr-cell">
+						<Panel id="lyr10" class="gt-lyr-rbox">
+							<Label id="lyrb10" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs10" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc11" class="gt-lyr-cell">
+						<Panel id="lyr11" class="gt-lyr-rbox">
+							<Label id="lyrb11" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs11" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc12" class="gt-lyr-cell">
+						<Panel id="lyr12" class="gt-lyr-rbox">
+							<Label id="lyrb12" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs12" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc13" class="gt-lyr-cell">
+						<Panel id="lyr13" class="gt-lyr-rbox">
+							<Label id="lyrb13" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs13" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc14" class="gt-lyr-cell">
+						<Panel id="lyr14" class="gt-lyr-rbox">
+							<Label id="lyrb14" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs14" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc15" class="gt-lyr-cell">
+						<Panel id="lyr15" class="gt-lyr-rbox">
+							<Label id="lyrb15" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs15" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc16" class="gt-lyr-cell">
+						<Panel id="lyr16" class="gt-lyr-rbox">
+							<Label id="lyrb16" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs16" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc17" class="gt-lyr-cell">
+						<Panel id="lyr17" class="gt-lyr-rbox">
+							<Label id="lyrb17" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs17" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc18" class="gt-lyr-cell">
+						<Panel id="lyr18" class="gt-lyr-rbox">
+							<Label id="lyrb18" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs18" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc19" class="gt-lyr-cell">
+						<Panel id="lyr19" class="gt-lyr-rbox">
+							<Label id="lyrb19" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs19" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc20" class="gt-lyr-cell">
+						<Panel id="lyr20" class="gt-lyr-rbox">
+							<Label id="lyrb20" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs20" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc21" class="gt-lyr-cell">
+						<Panel id="lyr21" class="gt-lyr-rbox">
+							<Label id="lyrb21" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs21" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc22" class="gt-lyr-cell">
+						<Panel id="lyr22" class="gt-lyr-rbox">
+							<Label id="lyrb22" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs22" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc23" class="gt-lyr-cell">
+						<Panel id="lyr23" class="gt-lyr-rbox">
+							<Label id="lyrb23" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs23" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc24" class="gt-lyr-cell">
+						<Panel id="lyr24" class="gt-lyr-rbox">
+							<Label id="lyrb24" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs24" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc25" class="gt-lyr-cell">
+						<Panel id="lyr25" class="gt-lyr-rbox">
+							<Label id="lyrb25" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs25" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc26" class="gt-lyr-cell">
+						<Panel id="lyr26" class="gt-lyr-rbox">
+							<Label id="lyrb26" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs26" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc27" class="gt-lyr-cell">
+						<Panel id="lyr27" class="gt-lyr-rbox">
+							<Label id="lyrb27" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs27" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc28" class="gt-lyr-cell">
+						<Panel id="lyr28" class="gt-lyr-rbox">
+							<Label id="lyrb28" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs28" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc29" class="gt-lyr-cell">
+						<Panel id="lyr29" class="gt-lyr-rbox">
+							<Label id="lyrb29" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs29" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc30" class="gt-lyr-cell">
+						<Panel id="lyr30" class="gt-lyr-rbox">
+							<Label id="lyrb30" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs30" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc31" class="gt-lyr-cell">
+						<Panel id="lyr31" class="gt-lyr-rbox">
+							<Label id="lyrb31" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs31" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc32" class="gt-lyr-cell">
+						<Panel id="lyr32" class="gt-lyr-rbox">
+							<Label id="lyrb32" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs32" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc33" class="gt-lyr-cell">
+						<Panel id="lyr33" class="gt-lyr-rbox">
+							<Label id="lyrb33" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs33" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc34" class="gt-lyr-cell">
+						<Panel id="lyr34" class="gt-lyr-rbox">
+							<Label id="lyrb34" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs34" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc35" class="gt-lyr-cell">
+						<Panel id="lyr35" class="gt-lyr-rbox">
+							<Label id="lyrb35" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs35" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc36" class="gt-lyr-cell">
+						<Panel id="lyr36" class="gt-lyr-rbox">
+							<Label id="lyrb36" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs36" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc37" class="gt-lyr-cell">
+						<Panel id="lyr37" class="gt-lyr-rbox">
+							<Label id="lyrb37" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs37" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc38" class="gt-lyr-cell">
+						<Panel id="lyr38" class="gt-lyr-rbox">
+							<Label id="lyrb38" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs38" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc39" class="gt-lyr-cell">
+						<Panel id="lyr39" class="gt-lyr-rbox">
+							<Label id="lyrb39" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs39" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc40" class="gt-lyr-cell">
+						<Panel id="lyr40" class="gt-lyr-rbox">
+							<Label id="lyrb40" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs40" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc41" class="gt-lyr-cell">
+						<Panel id="lyr41" class="gt-lyr-rbox">
+							<Label id="lyrb41" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs41" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc42" class="gt-lyr-cell">
+						<Panel id="lyr42" class="gt-lyr-rbox">
+							<Label id="lyrb42" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs42" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc43" class="gt-lyr-cell">
+						<Panel id="lyr43" class="gt-lyr-rbox">
+							<Label id="lyrb43" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs43" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc44" class="gt-lyr-cell">
+						<Panel id="lyr44" class="gt-lyr-rbox">
+							<Label id="lyrb44" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs44" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc45" class="gt-lyr-cell">
+						<Panel id="lyr45" class="gt-lyr-rbox">
+							<Label id="lyrb45" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs45" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc46" class="gt-lyr-cell">
+						<Panel id="lyr46" class="gt-lyr-rbox">
+							<Label id="lyrb46" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs46" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc47" class="gt-lyr-cell">
+						<Panel id="lyr47" class="gt-lyr-rbox">
+							<Label id="lyrb47" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs47" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc48" class="gt-lyr-cell">
+						<Panel id="lyr48" class="gt-lyr-rbox">
+							<Label id="lyrb48" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs48" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+					<Panel id="lyc49" class="gt-lyr-cell">
+						<Panel id="lyr49" class="gt-lyr-rbox">
+							<Label id="lyrb49" class="gt-lyr-rb" text="{s:gt_ruby}" />
+						</Panel>
+						<Label id="lybs49" class="gt-lyr-bs" text="{s:gt_char}" />
+					</Panel>
+				</Panel>
+				<Label id="ly_top" class="gt-ly-top" text="{s:gt_text}" />
+				<Label id="ly_translation" class="gt-ly-translation" text="{s:gt_translation}" />
+			</Panel>
+		</Panel>
+	</Panel>
+</root>
