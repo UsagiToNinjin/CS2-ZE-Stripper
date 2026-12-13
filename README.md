@@ -1,5 +1,3 @@
-<img width="905" height="284" alt="image" src="https://github.com/user-attachments/assets/c506fd5f-0287-4008-8511-9ae54fcf4349" /># CS2 Zombie Escape Stripper
-
 This Stripper configuration was created to improve gameplay convenience.
 > [!NOTE]
 > A dedicated plugin is required to use this feature.
