@@ -48,8 +48,8 @@ This feature is only available for Stripper configurations whose commit messages
 You will also need the following three files:
 
 * `custom_lyric.vxml_c`
+* `custom_lyric.vcss_c`
 
-* `custom_lyric.vcss_c` 
 * `custom_lyric.vjs_c`
 
 The file paths for each file are as follows:
