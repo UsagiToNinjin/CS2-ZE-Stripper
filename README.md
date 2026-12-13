@@ -34,6 +34,7 @@ Both the original lyrics and their romanized version are displayed. This feature
 
 <img width="905" height="284" alt="Lyrics" src="https://github.com/user-attachments/assets/660583af-e420-4772-9de5-dc42576c8567" />
 
+
 This feature is only available for Stripper configurations whose commit messages contain keywords such as `Lyrics`.
 
 ```jsonc
@@ -52,7 +53,9 @@ To use this feature, set the SetValueTest value of lyric_toggle to "1".
 You will also need the following three files:
 
 * `custom_lyric.vxml_c`
+* 
 * `custom_lyric.vcss_c`
+* 
 * `custom_lyric.vjs_c`
 
 The file paths for each file are as follows:
