@@ -2,8 +2,7 @@
 // map ze_arknights_sows
 // workshop id 3347418203
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// serial code L31 日本語:"jp" 한국어:"kr" English:"en"
-// fix bug L1277~1299, L1819~1841
+// fix bug L262~284, L804~826
 {
 	"filter": // remove unnecessary entity
 	[
@@ -28,7 +27,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "language_case",
                         "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr"
                         "delay": 0.0,
                         "timestofire": -1
                     },
@@ -40,6 +39,788 @@
                         "overrideparam": "say language translation stripper 26.10.09 by 兎RB,ELvEN",
                         "delay": 2.0,
                         "timestofire": -1
+                    }
+                ]
+            }
+        },
+		// remove message output, add targetname
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "7545"
+            },
+			"replace":
+			{
+				"targetname": "7545"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：此次前赴大荒城，有博士协助，想必路途会轻松不少",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9471"
+            },
+			"replace":
+			{
+				"targetname": "9471"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐:博士，前方道路开放还有20s",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9475"
+            },
+			"replace":
+			{
+				"targetname": "9475"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐:山洞的入口还需要30s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9477"
+            },
+			"replace":
+			{
+				"targetname": "9477"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐:博士，前方的道路还有20s清理，这里的藤蔓可以攀爬，注意脚下",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9481"
+            },
+			"replace":
+			{
+				"targetname": "9481"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐:博士，山洞的出口还需要30s清理",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9484"
+            },
+			"replace":
+			{
+				"targetname": "9484"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐:博士，前面就是大荒城了，道路还有30s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv1_button1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：大荒城大门还有20s打开",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv1_button2"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：前方门还有30s打开",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]ancestral button"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 祖宗发射器将在15s内充能完毕，请远离轰炸区域",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+					// zombie respawn system changes (Trigger >> Disable) L262~284
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]zr_toggle_respawn",
+                        "inputname": "Trigger",
+                        "delay": 13.0,
+                        "timestofire": 1
+                    }
+                ]
+            },
+            "insert":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "zr_toggle_respawn",
+                        "inputname": "Disable",
+                        "delay": 13.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9677"
+            },
+			"replace":
+			{
+				"targetname": "9677"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，我们已经进入大荒城",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：由于天灾和邪魔污染等原因，大荒城农田耕种使用划分好的移动地块，以及密切监测农作物生长状态的无人机",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9679"
+            },
+			"replace":
+			{
+				"targetname": "9679"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方就是大荒城每年祭祀使用的广场了，道路还有40s开放。",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：每年劳作人民都会在此向神农祈福，以求来年风调雨顺",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：前方的道路好像正在施工，我们走旁边的祭祀台吧",
+                        "delay": 43.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9697"
+            },
+			"replace":
+			{
+				"targetname": "9697"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，跟紧我，你是第一次来大荒城，最好不要乱跑",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9710"
+            },
+			"replace":
+			{
+				"targetname": "9710"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，祭祀台上的人有些多，我们稍等20s",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：祭祀台上的建筑，据说是传说中的神农使用的神农锁",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：除了神农锁，神农还拥有一把可医治万物的神农尺，以后有时间再和博士慢慢道来",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9718"
+            },
+			"replace":
+			{
+				"targetname": "9718"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方的道路还有20s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9724"
+            },
+			"replace":
+			{
+				"targetname": "9724"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方就是农田区域了，道路还有30s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：前方稻田的监测无人机似乎有些不对劲，博士请小心",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士小心，之前清除的邪魔污染还有残留",
+                        "delay": 33.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：这里的水田已经被污染了",
+                        "delay": 36.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9735"
+            },
+			"replace":
+			{
+				"targetname": "9735"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，下一扇门打开还有30s",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：只靠我们的力量无法解决这些污染，需要尽快前往大荒城核心启动净化装置",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9746"
+            },
+			"replace":
+			{
+				"targetname": "9746"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，下一扇门打开还有20s",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：打开实验室大门的钥匙应该就在实验室里面，仔细找一找吧",
+                        "delay": 23.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv2 indoor7 trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，下一扇门打开还有30s",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "func_button",
+				"hammeruniqueid": "9755"
+            },
+			"replace":
+			{
+				"targetname": "9755"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：大门钥匙在这里",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9771"
+            },
+			"replace":
+			{
+				"targetname": "9771"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9784"
+            },
+			"replace":
+			{
+				"targetname": "9784"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前面就是大荒城的核心城了，我们要抓紧时间",
+                        "delay": 23.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv2_button1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：前方移动地块下降还有30s",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9848"
+            },
+			"replace":
+			{
+				"targetname": "9848"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv2_button2"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：核心城门打开还需要30s",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "9859"
+            },
+			"replace":
+			{
+				"targetname": "9859"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]shu3"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say PRTS：净化装置将在15s后运行",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+					// zombie respawn system changes (Trigger >> Disable) L804~826
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]zr_toggle_respawn",
+                        "inputname": "Trigger",
+                        "delay": 13.0,
+                        "timestofire": 1
+                    }
+                ]
+            },
+            "insert":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "zr_toggle_respawn",
+                        "inputname": "Disable",
+                        "delay": 13.0,
+                        "timestofire": 1
                     }
                 ]
             }
@@ -1056,789 +1837,5 @@
 				}
 			]
 		}	      
-    ],
-    "modify": // remove message output, add targetname
-    [
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "7545"
-            },
-			"replace":
-			{
-				"targetname": "7545"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：此次前赴大荒城，有博士协助，想必路途会轻松不少",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9471"
-            },
-			"replace":
-			{
-				"targetname": "9471"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐:博士，前方道路开放还有20s",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9475"
-            },
-			"replace":
-			{
-				"targetname": "9475"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐:山洞的入口还需要30s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9477"
-            },
-			"replace":
-			{
-				"targetname": "9477"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐:博士，前方的道路还有20s清理，这里的藤蔓可以攀爬，注意脚下",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9481"
-            },
-			"replace":
-			{
-				"targetname": "9481"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐:博士，山洞的出口还需要30s清理",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9484"
-            },
-			"replace":
-			{
-				"targetname": "9484"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐:博士，前面就是大荒城了，道路还有30s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv1_button1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：大荒城大门还有20s打开",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv1_button2"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：前方门还有30s打开",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]ancestral button"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 祖宗发射器将在15s内充能完毕，请远离轰炸区域",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-					// zombie respawn system changes (Trigger >> Disable) L1277~1299
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]zr_toggle_respawn",
-                        "inputname": "Trigger",
-                        "delay": 13.0,
-                        "timestofire": 1
-                    }
-                ]
-            },
-            "insert":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "zr_toggle_respawn",
-                        "inputname": "Disable",
-                        "delay": 13.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9677"
-            },
-			"replace":
-			{
-				"targetname": "9677"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，我们已经进入大荒城",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：由于天灾和邪魔污染等原因，大荒城农田耕种使用划分好的移动地块，以及密切监测农作物生长状态的无人机",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9679"
-            },
-			"replace":
-			{
-				"targetname": "9679"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方就是大荒城每年祭祀使用的广场了，道路还有40s开放。",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：每年劳作人民都会在此向神农祈福，以求来年风调雨顺",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：前方的道路好像正在施工，我们走旁边的祭祀台吧",
-                        "delay": 43.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9697"
-            },
-			"replace":
-			{
-				"targetname": "9697"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，跟紧我，你是第一次来大荒城，最好不要乱跑",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9710"
-            },
-			"replace":
-			{
-				"targetname": "9710"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，祭祀台上的人有些多，我们稍等20s",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：祭祀台上的建筑，据说是传说中的神农使用的神农锁",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：除了神农锁，神农还拥有一把可医治万物的神农尺，以后有时间再和博士慢慢道来",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9718"
-            },
-			"replace":
-			{
-				"targetname": "9718"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方的道路还有20s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9724"
-            },
-			"replace":
-			{
-				"targetname": "9724"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方就是农田区域了，道路还有30s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：前方稻田的监测无人机似乎有些不对劲，博士请小心",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士小心，之前清除的邪魔污染还有残留",
-                        "delay": 33.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：这里的水田已经被污染了",
-                        "delay": 36.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9735"
-            },
-			"replace":
-			{
-				"targetname": "9735"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，下一扇门打开还有30s",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：只靠我们的力量无法解决这些污染，需要尽快前往大荒城核心启动净化装置",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9746"
-            },
-			"replace":
-			{
-				"targetname": "9746"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，下一扇门打开还有20s",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：打开实验室大门的钥匙应该就在实验室里面，仔细找一找吧",
-                        "delay": 23.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv2 indoor7 trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，下一扇门打开还有30s",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "func_button",
-				"hammeruniqueid": "9755"
-            },
-			"replace":
-			{
-				"targetname": "9755"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：大门钥匙在这里",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9771"
-            },
-			"replace":
-			{
-				"targetname": "9771"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9784"
-            },
-			"replace":
-			{
-				"targetname": "9784"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前面就是大荒城的核心城了，我们要抓紧时间",
-                        "delay": 23.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv2_button1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：前方移动地块下降还有30s",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9848"
-            },
-			"replace":
-			{
-				"targetname": "9848"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv2_button2"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：核心城门打开还需要30s",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "9859"
-            },
-			"replace":
-			{
-				"targetname": "9859"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 左乐：博士，前方区域还有20s开放",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]shu3"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say PRTS：净化装置将在15s后运行",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-					// zombie respawn system changes (Trigger >> Disable) L1819~1841
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]zr_toggle_respawn",
-                        "inputname": "Trigger",
-                        "delay": 13.0,
-                        "timestofire": 1
-                    }
-                ]
-            },
-            "insert":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "zr_toggle_respawn",
-                        "inputname": "Disable",
-                        "delay": 13.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        }
     ]
 }
