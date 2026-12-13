@@ -2,7 +2,6 @@
 // map ze_bang_dream_mygo
 // workshop id 3600074056
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// serial code L52 日本語:"jp" 한국어:"kr" English:"en"
 {
 	"filter": // remove chinese lyric
 	[
@@ -18,29 +17,6 @@
             {
                 "classname": "logic_auto"
             },
-            "delete": // remove message output
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnMapSpawn",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say 《迷途之子》",
-                        "delay": 1.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnMapSpawn",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **地图作者：花泽爱吃香菜**",
-                        "delay": 2.0,
-                        "timestofire": -1
-                    }
-                ]
-            },
             "insert":
             {
                 "io":
@@ -49,7 +25,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "language_case",
                         "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr"
                         "delay": 0.0,
                         "timestofire": -1
                     },
@@ -72,8 +48,2030 @@
                         "timestofire": -1
                     }
                 ]
+            },
+			"delete": // remove message output
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnMapSpawn",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say 《迷途之子》",
+                        "delay": 1.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnMapSpawn",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **地图作者：花泽爱吃香菜**",
+                        "delay": 2.0,
+                        "timestofire": -1
+                    }
+                ]
             }
-        }
+        },
+		// remove message output, add targetname
+		// message : "热身关"
+		{
+            "match":
+            {
+                "classname": "point_worldtext",
+				"hammeruniqueid": "4257"
+            },
+            "replace":
+            {
+				"targetname": "4257"
+			}
+		},
+		// message : "1（未完工）"
+		{
+            "match":
+            {
+                "classname": "point_worldtext",
+				"hammeruniqueid": "4258"
+            },
+            "replace":
+            {
+				"targetname": "4258"
+			}
+		},
+		// message : "RTV2（未完工）"
+		{
+            "match":
+            {
+                "classname": "point_worldtext",
+				"hammeruniqueid": "4261"
+            },
+            "replace":
+            {
+				"targetname": "4261"
+			}
+		},
+		// message : "RTV3（未完工）"
+		{
+            "match":
+            {
+                "classname": "point_worldtext",
+				"hammeruniqueid": "4262"
+            },
+            "replace":
+            {
+				"targetname": "4262"
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv2_init_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>高松灯:anon酱,你带我们来Ring干什么?<<",
+                        "delay": 10.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>这里有解除身体变小的方法吗?<<",
+                        "delay": 11.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:没有啊,我听说mujica在里面开演唱会我就来了<<",
+                        "delay": 12.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>众人:哈?????<<",
+                        "delay": 13.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **关卡二**",
+                        "delay": 5.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block1_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **防守10秒等待千早爱音开门**",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>长崎素世:哎呀你千早爱音给我干哪来了<<",
+                        "delay": 11.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>这还是立本吗?<<",
+                        "delay": 12.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:看到那个倒在地上的音响了吗<<",
+                        "delay": 20.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我可不想被saki酱看到我变成这幅模样<<",
+                        "delay": 13.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:我们从左边的货架一路绕过去<<",
+                        "delay": 14.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我们可以把它推过来,利用它来爬上货架<<",
+                        "delay": 21.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block2_move"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnFullyClosed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **音响推过来了**",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyClosed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **僵尸将在10秒后传送**",
+                        "delay": 5.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyClosed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:来次够!<<",
+                        "delay": 1.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyClosed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>椎名立希:你这家伙真的去过英国吗<<",
+                        "delay": 2.0,
+                        "timestofire": -1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block4_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **防守25秒**",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **僵尸将在10秒后传送**",
+                        "delay": 40.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>椎名立希:千早爱音,快来把这个专辑推下去<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:这可是我们的专辑啊,那种事情不要啊<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>椎名立希:快点走吧千早爱音,不要在这里糖哭了<<",
+                        "delay": 32.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:哼哼~哼哼哼哼~(糖哭中)<<",
+                        "delay": 31.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:soyorin你知道吗,其实...高松灯不是企鹅<<",
+                        "delay": 45.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>长崎素世:是吗...为什么要对我说这个?<<",
+                        "delay": 46.0,
+                        "timestofire": -1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block5_move"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnFullyOpen",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **僵尸将在10秒传送**",
+                        "delay": 5.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyOpen",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>高松灯:辛苦你了anon酱<<",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyOpen",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>长崎素世:二楼就是演播厅了,我们快走吧<<",
+                        "delay": 2.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyOpen",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:还是有些不甘心啊<<",
+                        "delay": 1.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnFullyOpen",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>长崎素世:前门好像被锁上了,我们去后门看看吧<<",
+                        "delay": 15.0,
+                        "timestofire": -1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block5_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>椎名立希:好多我们MyGO的专辑<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **防守25秒等待爱音将专辑推下**",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:既然是tomorrin提出的,那就没办法啦<<",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>高松灯:anon酱,这个就拜托你了<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block6_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>高松灯:anon酱这个也拜托你了<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **僵尸将在10秒后传送**",
+                        "delay": 40.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:既然是tomorrin拜托的事,那就没办法啦<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **防守25秒等待爱音开门**",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:门打开了,大家快进来<<",
+                        "delay": 31.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block7_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>高松灯:anon酱,这个.....<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:这个...这个也太...<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>还是我们一起推过去吧<<",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_mg_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **僵尸将在10秒后传送**",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **游戏开始**",
+                        "delay": 30.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **游戏结束**",
+                        "delay": 90.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>千早爱音:舞台上怎么有五个跟我们长得一模一样的小人<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>椎名立希:千早爱音,这个不会又是你搞得什么把戏吧<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:我们现在这个样子,应该...不是anon酱干的吧...<<",
+    				    "delay": 2.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:先上去看看再说吧<<",
+    				    "delay": 3.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>要乐奈:有两个有趣的女人<<",
+    				    "delay": 4.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>众人(分身):没想到你们居然找到了这里<<",
+    				    "delay": 20.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):来的正好,我正等着你们陪我玩几把呢<<",
+    				    "delay": 21.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:要...要玩什么<<",
+    				    "delay": 22.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):我们干什么你们就要干什么<<",
+    				    "delay": 23.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>做对了有奖励,做错了有惩罚<<",
+    				    "delay": 24.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:惩罚是...什么<<",
+    				    "delay": 25.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):惩罚就是saki酱将用鞋把你们踩在脚下<<",
+    				    "delay": 26.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:奖励说完了,惩罚呢?<<",
+    				    "delay": 27.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>众人:哈????<<",
+    				    "delay": 28.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):可恶,这副身体还是做不到吗<<",
+    				    "delay": 91.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>也无妨,后面还有更大的挑战在等着你们呢<<",
+    				    "delay": 92.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **音箱即将被推下**",
+    				    "delay": 97.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):总之,游戏就要开始了,好好享受吧!<<",
+    				    "delay": 29.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **请重复小纸片人刚才做出的动作**",
+    				    "delay": 31.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **超过限定时间将会扣除一定血量**",
+    				    "delay": 32.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **存活一段时间后方可获胜**",
+    				    "delay": 33.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>你们就好好享受吧<<",
+    				    "delay": 93.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>嘿嘿嘿嘿~呀哈哈哈哈~(唐笑)<<",
+    				    "delay": 95.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>想知道变小的线索就去三楼餐去看看吧<<",
+    				    "delay": 94.0,
+    				    "timestofire": 1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block8_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>高松灯:anon酱......<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **僵尸将在10秒后传送**",
+    				    "delay": 30.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:我知道了啦<<",
+    				    "delay": 1.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **防守5秒等待爱音开门**",
+    				    "delay": 5.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:穿过这条长廊,前面就是餐厅了<<",
+    				    "delay": 15.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:吧台上有纸飞机,我们也许可以利用那个快速抵达<<",
+    				    "delay": 16.0,
+    				    "timestofire": 1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block9_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say **纸飞机将在20秒后起飞**",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:我们...真的要乘坐纸飞机吗<<",
+    				    "delay": 0.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>这看起来也太危险了<<",
+    				    "delay": 1.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:没事,我在夏威夷学过开飞机,我有二十年的起飞经验<<",
+    				    "delay": 2.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:(这家伙,还去过夏威夷吗)<<",
+    				    "delay": 3.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>(况且,她有二十岁嘛)<<",
+    				    "delay": 4.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>(而且这不是纸飞机嘛)<<",
+    				    "delay": 5.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>呃啊啊啊!槽点太多都不知道从哪里开始吐起<<",
+    				    "delay": 6.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **僵尸将在5秒后传送**",
+    				    "delay": 30.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:马上就要起飞了,大家坐稳了<<",
+    				    "delay": 25.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:起飞咯!<<",
+    				    "delay": 35.0,
+    				    "timestofire": 1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block9_path1_11"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:啊,飞机居然卡在这里了<<",
+    				    "delay": 0.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:你这家伙到底会不会开飞机啊<<",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:没事,没有飞机照样飞<<",
+    				    "delay": 2.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:你这家,嘴里说着什么胡话呢<<",
+    				    "delay": 3.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>不管你了,我要下去了<<",
+    				    "delay": 4.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:这里这么高,跳下去不要紧吗?<<",
+    				    "delay": 5.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>要乐奈:轻如鸿毛<<",
+    				    "delay": 6.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:话说我们这幅模样要怎么才能上三楼啊<<",
+    				    "delay": 20.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:看见那些盆栽了吗,我们可以那些藤蔓爬上去<<",
+    				    "delay": 21.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:还是你鬼点子多啊!<<",
+    				    "delay": 22.0,
+    				    "timestofire": -1
+    				},
+
+					{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>众人:(猫猫叽里咕噜说什么呢)<<",
+    				    "delay": 7.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block9_path3_10"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnPass",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **僵尸将在10秒后传送**",
+    				    "delay": 10.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block10_move"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnFullyOpen",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **专辑都被推下去了**",
+    				    "delay": 0.0,
+    				    "timestofire": -1
+    				},
+
+					{
+    				    "outputname": "OnFullyOpen",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **僵尸将在10秒后传送**",
+    				    "delay": 30.0,
+    				    "timestofire": -1
+    				},
+
+					{
+    				    "outputname": "OnFullyOpen",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:哎,可怜这些专辑了<<",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				},
+
+					{
+    				    "outputname": "OnFullyOpen",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>算了,正事要紧,我们走吧<<",
+    				    "delay": 2.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block10_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:这么多专辑!<<",
+    				    "delay": 0.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>这要是摔下去了,肯定全都用不了了<<",
+    				    "delay": 1.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>我可不忍心啊,没办法了,只能交给你们了<<",
+    				    "delay": 2.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:你这家伙,单纯就是想偷懒吧<<",
+    				    "delay": 3.0,
+    				    "timestofire": 1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block11_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **防守25秒等待大门打开**",
+    				    "delay": 5.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **僵尸将在5秒后传送**",
+    				    "delay": 50.0,
+    				    "timestofire": 1
+    				},
+				
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:可恶,三楼明明什么都没有<<",
+    				    "delay": 0.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>那家伙是不是在耍我们啊<<",
+    				    "delay": 1.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>这里也就只有阳台没有去过了<<",
+    				    "delay": 2.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>没办法了,去阳台上看看吧<<",
+    				    "delay": 3.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **门打开了**",
+    				    "delay": 30.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:终于开门了<<",
+    				    "delay": 31.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:阳台边上好像有人影,我们快过去看看<<",
+    				    "delay": 32.0,
+    				    "timestofire": 1
+    				},
+					
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):就没想到你们这么快就到了<<",
+    				    "delay": 35.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):别急嘛,去二楼的练习台吧<<",
+    				    "delay": 37.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:你到底想要干什么!<<",
+    				    "delay": 36.0,
+    				    "timestofire": 1
+    				},
+    				
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>你们将在那里接受终极试炼<<",
+    				    "delay": 38.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>话已经说完了,我先溜了,嘿嘿嘿<<",
+    				    "delay": 39.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:可恶,这家伙居然把我们刷的团团转<<",
+    				    "delay": 41.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>可别让我逮住了,逮住了指定没有她好果汁吃<<",
+    				    "delay": 42.0,
+    				    "timestofire": 1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_block12_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **请前往练习台**",
+    				    "delay": 0.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **防守20秒**",
+    				    "delay": 10.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:总感觉头有点晕晕的<<",
+    				    "delay": 10.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:anon酱你没事吧<<",
+    				    "delay": 11.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:是不是那家伙偷偷对你做了什么<<",
+    				    "delay": 12.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>长崎素世:其实...我的头也晕晕的<<",
+    				    "delay": 13.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:你这么一说,我好像也有些困困的...<<",
+    				    "delay": 14.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>要乐奈:(・ω・＼)SAN值!(／・ω・)危机<<",
+    				    "delay": 15.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:(总感觉,马上就要晕过去了)<<",
+    				    "delay": 20.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:(难道,只能到此为止了吗)<<",
+    				    "delay": 21.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:anno酱快醒醒<<",
+    				    "delay": 32.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:头好痛啊...这是什么地方<<",
+    				    "delay": 33.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>我们怎么又回到演播厅了<<",
+    				    "delay": 34.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>椎名立希:又是你们,你们究竟想要做什么<<",
+    				    "delay": 35.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):看来你们都已经醒过来了<<",
+    				    "delay": 36.0,
+    				    "timestofire": 1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>好戏马上就要开始上演了!<<",
+    				    "delay": 37.0,
+    				    "timestofire": 1
+    				}
+				]
+			},
+			"insert": // add lyric output
+			{
+				"io":
+				[
+					{
+						"outputname": "OnTrigger",
+						"targetname": "screen_springsunshine_text1",
+						"inputname": "FireUser1",
+						"delay": 60.78,
+						"timestofire": 1
+					}	
+				]
+			}	
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_score_counter"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnGetValue",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **核爆**",
+    				    "delay": 5.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_music_game_init_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音(分身):哼哼,别高兴的太早<<",
+    				    "delay": 119.0,
+    				    "timestofire": -1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>高松灯:我们...我们做到了!<<",
+    				    "delay": 118.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>更大的试炼还在后面等着你们呢<<",
+    				    "delay": 120.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **即将开启无限试炼模式**",
+    				    "delay": 121.0,
+    				    "timestofire": -1
+    				}
+				]
+			}		
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]rtv1_init_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>千早爱音:看来这就是我们的最终试炼了<<",
+    				    "delay": 10.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say >>都别愣着了,快来看看要演奏哪首曲子<<",
+    				    "delay": 11.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **请投票选出游玩的曲目**",
+    				    "delay": 12.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **请站在对应歌曲前的地板上来进行投票**",
+    				    "delay": 13.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **投票结果将在25秒后公布**",
+    				    "delay": 15.0,
+    				    "timestofire": -1
+    				},
+
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **RTV关卡一**",
+    				    "delay": 5.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]warmup_init_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **热身关卡**",
+    				    "delay": 5.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **人数超过20人后将进入正常流程**",
+    				    "delay": 10.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **若需要跳过热身关**",
+    				    "delay": 11.0,
+    				    "timestofire": -1
+    				},
+
+    				{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **请飞至镜子后按下调关按钮**",
+    				    "delay": 12.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]warmup_detect_compare"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnGreaterThan",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **人数已超过20人**",
+    				    "delay": 0.0,
+    				    "timestofire": 1
+    				},
+
+					{
+    				    "outputname": "OnGreaterThan",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say **即将进入正常关卡**",
+    				    "delay": 1.0,
+    				    "timestofire": 1
+    				}
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.1_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.1x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.2_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.2x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.3_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.3x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.4_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.4x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.5_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.5x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.6_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.6x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.7_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.7x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.8_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.8x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed1.9_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用1.9x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_runspeed2_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]cmd",
+    				    "inputname": "Command",
+    				    "overrideparam": "say 已启用2.0x地速",
+    				    "delay": 1.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+		// split duplicate targetname
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_text",
+				"hammeruniqueid": "3170"
+            },
+            "replace":
+            {
+				"targetname": "music_game_text1"
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_text",
+				"hammeruniqueid": "3172"
+            },
+            "replace":
+            {
+				"targetname": "music_game_text2"
+			}
+		},
+		// unify output targetname
+		{
+            "match":
+            {
+                "targetname": "[PR#]music_game_init_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "[PR#]music_game_text",
+    				    "inputname": "Enable",
+    				    "delay": 0.0,
+    				    "timestofire": -1
+    				}
+				]
+			},
+			"insert":
+            {
+                "io":
+                [
+					{
+    				    "outputname": "OnTrigger",
+    				    "targetname": "music_game_text*",
+    				    "inputname": "Enable",
+    				    "delay": 0.0,
+    				    "timestofire": -1
+    				}
+				]
+			}
+		},
+		// add lyric output
+		{
+			"match":
+			{
+				"targetname": "[PR#]bgm_littleme"
+			},
+			"insert":
+			{
+				"io":
+				[
+					{
+						"outputname": "SoundEventGuid",
+						"targetname": "lyric_littleme",
+						"inputname": "CountPlayersInZone",
+						"delay": 0.0,
+						"timestofire": 1
+					}
+				]
+			}
+		}
     ],
     "add":
     [
@@ -5336,2007 +7334,6 @@
             "renderamt": "255",
             "rendermode": "kRenderNormal",
             "renderfx": "kRenderFxNone"
-		}
-    ],
-    "modify": // remove message output, add targetname
-    [
-		// message : "热身关"
-		{
-            "match":
-            {
-                "classname": "point_worldtext",
-				"hammeruniqueid": "4257"
-            },
-            "replace":
-            {
-				"targetname": "4257"
-			}
-		},
-		// message : "1（未完工）"
-		{
-            "match":
-            {
-                "classname": "point_worldtext",
-				"hammeruniqueid": "4258"
-            },
-            "replace":
-            {
-				"targetname": "4258"
-			}
-		},
-		// message : "RTV2（未完工）"
-		{
-            "match":
-            {
-                "classname": "point_worldtext",
-				"hammeruniqueid": "4261"
-            },
-            "replace":
-            {
-				"targetname": "4261"
-			}
-		},
-		// message : "RTV3（未完工）"
-		{
-            "match":
-            {
-                "classname": "point_worldtext",
-				"hammeruniqueid": "4262"
-            },
-            "replace":
-            {
-				"targetname": "4262"
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv2_init_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>高松灯:anon酱,你带我们来Ring干什么?<<",
-                        "delay": 10.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>这里有解除身体变小的方法吗?<<",
-                        "delay": 11.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:没有啊,我听说mujica在里面开演唱会我就来了<<",
-                        "delay": 12.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>众人:哈?????<<",
-                        "delay": 13.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **关卡二**",
-                        "delay": 5.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block1_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **防守10秒等待千早爱音开门**",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>长崎素世:哎呀你千早爱音给我干哪来了<<",
-                        "delay": 11.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>这还是立本吗?<<",
-                        "delay": 12.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:看到那个倒在地上的音响了吗<<",
-                        "delay": 20.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我可不想被saki酱看到我变成这幅模样<<",
-                        "delay": 13.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:我们从左边的货架一路绕过去<<",
-                        "delay": 14.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我们可以把它推过来,利用它来爬上货架<<",
-                        "delay": 21.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block2_move"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnFullyClosed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **音响推过来了**",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyClosed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **僵尸将在10秒后传送**",
-                        "delay": 5.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyClosed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:来次够!<<",
-                        "delay": 1.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyClosed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>椎名立希:你这家伙真的去过英国吗<<",
-                        "delay": 2.0,
-                        "timestofire": -1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block4_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **防守25秒**",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **僵尸将在10秒后传送**",
-                        "delay": 40.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>椎名立希:千早爱音,快来把这个专辑推下去<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:这可是我们的专辑啊,那种事情不要啊<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>椎名立希:快点走吧千早爱音,不要在这里糖哭了<<",
-                        "delay": 32.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:哼哼~哼哼哼哼~(糖哭中)<<",
-                        "delay": 31.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:soyorin你知道吗,其实...高松灯不是企鹅<<",
-                        "delay": 45.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>长崎素世:是吗...为什么要对我说这个?<<",
-                        "delay": 46.0,
-                        "timestofire": -1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block5_move"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnFullyOpen",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **僵尸将在10秒传送**",
-                        "delay": 5.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyOpen",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>高松灯:辛苦你了anon酱<<",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyOpen",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>长崎素世:二楼就是演播厅了,我们快走吧<<",
-                        "delay": 2.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyOpen",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:还是有些不甘心啊<<",
-                        "delay": 1.0,
-                        "timestofire": -1
-                    },
-
-					{
-                        "outputname": "OnFullyOpen",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>长崎素世:前门好像被锁上了,我们去后门看看吧<<",
-                        "delay": 15.0,
-                        "timestofire": -1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block5_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>椎名立希:好多我们MyGO的专辑<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **防守25秒等待爱音将专辑推下**",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:既然是tomorrin提出的,那就没办法啦<<",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>高松灯:anon酱,这个就拜托你了<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block6_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>高松灯:anon酱这个也拜托你了<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **僵尸将在10秒后传送**",
-                        "delay": 40.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:既然是tomorrin拜托的事,那就没办法啦<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **防守25秒等待爱音开门**",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:门打开了,大家快进来<<",
-                        "delay": 31.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block7_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>高松灯:anon酱,这个.....<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:这个...这个也太...<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>还是我们一起推过去吧<<",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_mg_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **僵尸将在10秒后传送**",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **游戏开始**",
-                        "delay": 30.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **游戏结束**",
-                        "delay": 90.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>千早爱音:舞台上怎么有五个跟我们长得一模一样的小人<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>椎名立希:千早爱音,这个不会又是你搞得什么把戏吧<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:我们现在这个样子,应该...不是anon酱干的吧...<<",
-    				    "delay": 2.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:先上去看看再说吧<<",
-    				    "delay": 3.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>要乐奈:有两个有趣的女人<<",
-    				    "delay": 4.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>众人(分身):没想到你们居然找到了这里<<",
-    				    "delay": 20.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):来的正好,我正等着你们陪我玩几把呢<<",
-    				    "delay": 21.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:要...要玩什么<<",
-    				    "delay": 22.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):我们干什么你们就要干什么<<",
-    				    "delay": 23.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>做对了有奖励,做错了有惩罚<<",
-    				    "delay": 24.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:惩罚是...什么<<",
-    				    "delay": 25.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):惩罚就是saki酱将用鞋把你们踩在脚下<<",
-    				    "delay": 26.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:奖励说完了,惩罚呢?<<",
-    				    "delay": 27.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>众人:哈????<<",
-    				    "delay": 28.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):可恶,这副身体还是做不到吗<<",
-    				    "delay": 91.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>也无妨,后面还有更大的挑战在等着你们呢<<",
-    				    "delay": 92.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **音箱即将被推下**",
-    				    "delay": 97.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):总之,游戏就要开始了,好好享受吧!<<",
-    				    "delay": 29.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **请重复小纸片人刚才做出的动作**",
-    				    "delay": 31.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **超过限定时间将会扣除一定血量**",
-    				    "delay": 32.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **存活一段时间后方可获胜**",
-    				    "delay": 33.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>你们就好好享受吧<<",
-    				    "delay": 93.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>嘿嘿嘿嘿~呀哈哈哈哈~(唐笑)<<",
-    				    "delay": 95.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>想知道变小的线索就去三楼餐去看看吧<<",
-    				    "delay": 94.0,
-    				    "timestofire": 1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block8_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>高松灯:anon酱......<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **僵尸将在10秒后传送**",
-    				    "delay": 30.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:我知道了啦<<",
-    				    "delay": 1.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **防守5秒等待爱音开门**",
-    				    "delay": 5.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:穿过这条长廊,前面就是餐厅了<<",
-    				    "delay": 15.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:吧台上有纸飞机,我们也许可以利用那个快速抵达<<",
-    				    "delay": 16.0,
-    				    "timestofire": 1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block9_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say **纸飞机将在20秒后起飞**",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:我们...真的要乘坐纸飞机吗<<",
-    				    "delay": 0.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>这看起来也太危险了<<",
-    				    "delay": 1.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:没事,我在夏威夷学过开飞机,我有二十年的起飞经验<<",
-    				    "delay": 2.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:(这家伙,还去过夏威夷吗)<<",
-    				    "delay": 3.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>(况且,她有二十岁嘛)<<",
-    				    "delay": 4.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>(而且这不是纸飞机嘛)<<",
-    				    "delay": 5.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>呃啊啊啊!槽点太多都不知道从哪里开始吐起<<",
-    				    "delay": 6.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **僵尸将在5秒后传送**",
-    				    "delay": 30.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:马上就要起飞了,大家坐稳了<<",
-    				    "delay": 25.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:起飞咯!<<",
-    				    "delay": 35.0,
-    				    "timestofire": 1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block9_path1_11"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:啊,飞机居然卡在这里了<<",
-    				    "delay": 0.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:你这家伙到底会不会开飞机啊<<",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:没事,没有飞机照样飞<<",
-    				    "delay": 2.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:你这家,嘴里说着什么胡话呢<<",
-    				    "delay": 3.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>不管你了,我要下去了<<",
-    				    "delay": 4.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:这里这么高,跳下去不要紧吗?<<",
-    				    "delay": 5.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>要乐奈:轻如鸿毛<<",
-    				    "delay": 6.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:话说我们这幅模样要怎么才能上三楼啊<<",
-    				    "delay": 20.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:看见那些盆栽了吗,我们可以那些藤蔓爬上去<<",
-    				    "delay": 21.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:还是你鬼点子多啊!<<",
-    				    "delay": 22.0,
-    				    "timestofire": -1
-    				},
-
-					{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>众人:(猫猫叽里咕噜说什么呢)<<",
-    				    "delay": 7.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block9_path3_10"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnPass",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **僵尸将在10秒后传送**",
-    				    "delay": 10.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block10_move"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnFullyOpen",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **专辑都被推下去了**",
-    				    "delay": 0.0,
-    				    "timestofire": -1
-    				},
-
-					{
-    				    "outputname": "OnFullyOpen",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **僵尸将在10秒后传送**",
-    				    "delay": 30.0,
-    				    "timestofire": -1
-    				},
-
-					{
-    				    "outputname": "OnFullyOpen",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:哎,可怜这些专辑了<<",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				},
-
-					{
-    				    "outputname": "OnFullyOpen",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>算了,正事要紧,我们走吧<<",
-    				    "delay": 2.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block10_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:这么多专辑!<<",
-    				    "delay": 0.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>这要是摔下去了,肯定全都用不了了<<",
-    				    "delay": 1.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>我可不忍心啊,没办法了,只能交给你们了<<",
-    				    "delay": 2.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:你这家伙,单纯就是想偷懒吧<<",
-    				    "delay": 3.0,
-    				    "timestofire": 1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block11_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **防守25秒等待大门打开**",
-    				    "delay": 5.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **僵尸将在5秒后传送**",
-    				    "delay": 50.0,
-    				    "timestofire": 1
-    				},
-				
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:可恶,三楼明明什么都没有<<",
-    				    "delay": 0.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>那家伙是不是在耍我们啊<<",
-    				    "delay": 1.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>这里也就只有阳台没有去过了<<",
-    				    "delay": 2.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>没办法了,去阳台上看看吧<<",
-    				    "delay": 3.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **门打开了**",
-    				    "delay": 30.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:终于开门了<<",
-    				    "delay": 31.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:阳台边上好像有人影,我们快过去看看<<",
-    				    "delay": 32.0,
-    				    "timestofire": 1
-    				},
-					
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):就没想到你们这么快就到了<<",
-    				    "delay": 35.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):别急嘛,去二楼的练习台吧<<",
-    				    "delay": 37.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:你到底想要干什么!<<",
-    				    "delay": 36.0,
-    				    "timestofire": 1
-    				},
-    				
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>你们将在那里接受终极试炼<<",
-    				    "delay": 38.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>话已经说完了,我先溜了,嘿嘿嘿<<",
-    				    "delay": 39.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:可恶,这家伙居然把我们刷的团团转<<",
-    				    "delay": 41.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>可别让我逮住了,逮住了指定没有她好果汁吃<<",
-    				    "delay": 42.0,
-    				    "timestofire": 1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_block12_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **请前往练习台**",
-    				    "delay": 0.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **防守20秒**",
-    				    "delay": 10.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:总感觉头有点晕晕的<<",
-    				    "delay": 10.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:anon酱你没事吧<<",
-    				    "delay": 11.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:是不是那家伙偷偷对你做了什么<<",
-    				    "delay": 12.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>长崎素世:其实...我的头也晕晕的<<",
-    				    "delay": 13.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:你这么一说,我好像也有些困困的...<<",
-    				    "delay": 14.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>要乐奈:(・ω・＼)SAN值!(／・ω・)危机<<",
-    				    "delay": 15.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:(总感觉,马上就要晕过去了)<<",
-    				    "delay": 20.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:(难道,只能到此为止了吗)<<",
-    				    "delay": 21.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:anno酱快醒醒<<",
-    				    "delay": 32.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:头好痛啊...这是什么地方<<",
-    				    "delay": 33.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>我们怎么又回到演播厅了<<",
-    				    "delay": 34.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>椎名立希:又是你们,你们究竟想要做什么<<",
-    				    "delay": 35.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):看来你们都已经醒过来了<<",
-    				    "delay": 36.0,
-    				    "timestofire": 1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>好戏马上就要开始上演了!<<",
-    				    "delay": 37.0,
-    				    "timestofire": 1
-    				}
-				]
-			},
-			"insert": // add lyric output
-			{
-				"io":
-				[
-					{
-						"outputname": "OnTrigger",
-						"targetname": "screen_springsunshine_text1",
-						"inputname": "FireUser1",
-						"delay": 60.78,
-						"timestofire": 1
-					}	
-				]
-			}	
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_score_counter"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnGetValue",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **核爆**",
-    				    "delay": 5.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_music_game_init_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音(分身):哼哼,别高兴的太早<<",
-    				    "delay": 119.0,
-    				    "timestofire": -1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>高松灯:我们...我们做到了!<<",
-    				    "delay": 118.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>更大的试炼还在后面等着你们呢<<",
-    				    "delay": 120.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **即将开启无限试炼模式**",
-    				    "delay": 121.0,
-    				    "timestofire": -1
-    				}
-				]
-			}		
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]rtv1_init_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>千早爱音:看来这就是我们的最终试炼了<<",
-    				    "delay": 10.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say >>都别愣着了,快来看看要演奏哪首曲子<<",
-    				    "delay": 11.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **请投票选出游玩的曲目**",
-    				    "delay": 12.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **请站在对应歌曲前的地板上来进行投票**",
-    				    "delay": 13.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **投票结果将在25秒后公布**",
-    				    "delay": 15.0,
-    				    "timestofire": -1
-    				},
-
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **RTV关卡一**",
-    				    "delay": 5.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]warmup_init_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **热身关卡**",
-    				    "delay": 5.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **人数超过20人后将进入正常流程**",
-    				    "delay": 10.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **若需要跳过热身关**",
-    				    "delay": 11.0,
-    				    "timestofire": -1
-    				},
-
-    				{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **请飞至镜子后按下调关按钮**",
-    				    "delay": 12.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]warmup_detect_compare"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnGreaterThan",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **人数已超过20人**",
-    				    "delay": 0.0,
-    				    "timestofire": 1
-    				},
-
-					{
-    				    "outputname": "OnGreaterThan",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say **即将进入正常关卡**",
-    				    "delay": 1.0,
-    				    "timestofire": 1
-    				}
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.1_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.1x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.2_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.2x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.3_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.3x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.4_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.4x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.5_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.5x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.6_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.6x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.7_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.7x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.8_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.8x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed1.9_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用1.9x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_runspeed2_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]cmd",
-    				    "inputname": "Command",
-    				    "overrideparam": "say 已启用2.0x地速",
-    				    "delay": 1.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-		// split duplicate targetname
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_text",
-				"hammeruniqueid": "3170"
-            },
-            "replace":
-            {
-				"targetname": "music_game_text1"
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_text",
-				"hammeruniqueid": "3172"
-            },
-            "replace":
-            {
-				"targetname": "music_game_text2"
-			}
-		},
-		// unify output targetname
-		{
-            "match":
-            {
-                "targetname": "[PR#]music_game_init_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "[PR#]music_game_text",
-    				    "inputname": "Enable",
-    				    "delay": 0.0,
-    				    "timestofire": -1
-    				}
-				]
-			},
-			"insert":
-            {
-                "io":
-                [
-					{
-    				    "outputname": "OnTrigger",
-    				    "targetname": "music_game_text*",
-    				    "inputname": "Enable",
-    				    "delay": 0.0,
-    				    "timestofire": -1
-    				}
-				]
-			}
-		},
-		// add lyric output
-		{
-			"match":
-			{
-				"targetname": "[PR#]bgm_littleme"
-			},
-			"insert":
-			{
-				"io":
-				[
-					{
-						"outputname": "SoundEventGuid",
-						"targetname": "lyric_littleme",
-						"inputname": "CountPlayersInZone",
-						"delay": 0.0,
-						"timestofire": 1
-					}
-				]
-			}
 		}
     ]
 }
