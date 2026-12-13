@@ -32,9 +32,6 @@ For maps that contain music, the song title, artist, and lyrics have been added 
 
 Both the original lyrics and their romanized version are displayed. This feature is implemented through the `custom_hud_layout` entity.
 
-<img width="905" height="284" alt="Lyrics" src="https://github.com/user-attachments/assets/660583af-e420-4772-9de5-dc42576c8567" />
-
-
 This feature is only available for Stripper configurations whose commit messages contain keywords such as `Lyrics`.
 
 ```jsonc
@@ -61,8 +58,14 @@ You will also need the following three files:
 The file paths for each file are as follows:
 
 `panorama/layout/custom_game/custom_lyric.vxml_c`
+
 `panorama/styles/custom_game/custom_lyric.vcss_c`
+
 `scripts/vscripts/custom_lyric.vjs_c`
+
+
+<img width="905" height="284" alt="Lyrics" src="https://github.com/user-attachments/assets/660583af-e420-4772-9de5-dc42576c8567" />
+
 
 **_NOTE:_** If this value is not changed, the default Disable setting will be applied.
 
