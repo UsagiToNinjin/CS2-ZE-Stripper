@@ -1,9 +1,7 @@
-// stripper by 兎RB 26.10.09
+// stripper by 兎RB 26.12.13
 // map ze_starlight_revue_cs2
 // workshop id 3519985936
 // if find mistranslation tell me　https://steamcommunity.com/profiles/76561198343767968/
-// serial code L23 日本語:"jp" 한국어:"kr" English:"en"
-// lyrics toggle L32
 {
     "modify":
     [
@@ -20,7 +18,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "language_case",
                         "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr"
                         "delay": 0.0,
                         "timestofire": -1
                     },
@@ -29,7 +27,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "lyric_toggle",
                         "inputname": "SetValueTest",
-                        "overrideparam": "1", // Enable:1, Disable:0
+                        "overrideparam": "0", // Enable:1, Disable:0
                         "delay": 0.0,
                         "timestofire": -1
                     },
@@ -38,13 +36,1306 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "cmd",
                         "inputname": "Command",
-                        "overrideparam": "say language translation stripper 26.10.09 by 兎RB",
+                        "overrideparam": "say language translation stripper 26.12.13 by 兎RB",
                         "delay": 3.0,
                         "timestofire": -1
                     }
                 ]
             }
-        }
+        },
+		{
+            "match":
+            {
+                "classname": "logic_case",
+				"case01": "1"
+			},		
+            "replace":
+            {
+				"case01": "1.0",
+				"case02": "2.0",
+				"case03": "3.0",
+				"case04": "4.0"
+            }
+        },
+		// remove message output, add targetname
+        // message : "少女 ☆歌剧"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "3315"
+            },
+            "replace":
+            {
+                "targetname": "3315"
+            }
+        },
+        // message : "第三关"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "8084"
+            },
+            "replace":
+            {
+                "targetname": "8084",
+				"origin": "-9906 10718 72",
+				"justify_horizontal": "1",
+				"font_size": "65"
+            }
+        },
+        // message : "第二关"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "8085"
+            },
+            "replace":
+            {
+                "targetname": "8085",
+				"origin": "-9822 10718 72",
+				"justify_horizontal": "1",
+				"font_size": "65"
+            }
+        },
+        // message : "第一关"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "8086"
+            },
+            "replace":
+            {
+                "targetname": "8086",
+				"origin": "-9752 10718 72",
+				"justify_horizontal": "1",
+				"font_size": "65"
+            }
+        },
+        // message : "第四关"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "11084"
+            },
+            "replace":
+            {
+                "targetname": "11084",
+				"origin": "-9970 10718 72",
+				"justify_horizontal": "1",
+				"font_size": "65"
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]revue_lev1_trigger_1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>这是我的第一张地图,重置GO时期的少女歌剧<<",
+                        "delay": 8.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>如遇到地图bug，请到我创意工坊下留言<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>祝大家玩的愉快<<",
+                        "delay": 13.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>建议打开地图音乐体验更佳<<",
+                        "delay": 12.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>感谢诺漫Normann指挥测试<<",
+                        "delay": 9.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>此版本不代表最终版本<<",
+                        "delay": 11.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_door1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>等待30秒教室后门打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_door"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>等待30秒迷宫的栅栏门打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_dianti"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>电梯门还有30秒打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>舞台将在10秒后开启<<",
+                        "delay": 30.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_door3"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>等待30秒舞蹈室的门打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_door4"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>图书室的门还有10秒打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_door5"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>等待10秒教室前门打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>奇怪，门怎么锁住了，我们再想想其他办法<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>那面墙好像坏了，我们看看能不能给它推倒<<",
+                        "delay": 12.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_cmd1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>走廊被东西挡住了，从教室里绕过去吧<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_trigger_door6"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>图书室的后门在25秒后打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv1_button_1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>学校大门还有40秒打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>奇怪,学校大门怎么进不去,快进左边的小树林<<",
+                        "delay": 40.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_counter"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>舞台将在55秒后开启<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_xingjianchunna"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了星见纯那<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_tiantangzhenshi"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了天堂真矢<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_aichenghualian"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了爱城华恋<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_shenleguang"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了神乐光<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_zhenzhou"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了露崎真昼<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_hualiu"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了花柳香子<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_shuangye"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了石动双叶<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_dina"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了西条克洛迪娜<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_dachangnainai"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到了大场奈奈<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv2_trigger_cmd1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>找到九名少女开启电梯<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_end_tokyo"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>AFK传送将在5秒后开启<<",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我!再生产!<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_counter"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>打碎了所有长颈鹿,守住30秒等待星星上升<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>守住20秒等待平台下降<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_track_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>平台将在15秒后开始移动，注意其他平台上的僵尸<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_counter_1"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnHitMax",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我们成功了!守住15秒等待道路出现<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_tp2"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>僵尸将在3秒后传送",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我们需要打碎两边水晶才能继续前进<<",
+                        "delay": 4.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_tp3"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我们将在20秒后传送<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_3"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>梯子开放了，快走！<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>AFK3秒后传送<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_6"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>星星马上就要消失了，快走!<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>AFK将在15秒后开启<<",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_7"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>站在鸟笼里等待30秒传送<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>AFK将在3秒后开启",
+                        "delay": 30.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_niaolong_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>鸟笼将在5秒后上升<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>第一道铁门还有20秒打开<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>第二道铁门还有20秒打开<<",
+                        "delay": 21.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>第三道铁门还有5秒打开<<",
+                        "delay": 41.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_bad_end_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>检测到没有达成真结局解锁条件<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>将开启假结局......<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>20秒后将开启跳刀<<",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>即将重启舞台......<<",
+                        "delay": 41.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>梯子已碎掉<<",
+                        "delay": 20.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_good_end_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>已达成真结局解锁目标<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>即将开启最后的舞台<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>守住梯子等待传送<<",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>我们将在五秒后传送<<",
+                        "delay": 20.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_end_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>站在灯光下面守住30秒一起去取得那颗星!<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_danmu_solo_case"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnCase01",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>站在舞台上的最后一人成为了Top star<<",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnCase01",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>感谢游玩,若遇到bug请在创意工坊下留言<<",
+                        "delay": 4.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_danmu_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>只有站到最后的那个人才能成为Top star<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>在最后的命运舞台献上最后一舞吧<<",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_door_1"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>等待10秒门打开<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_door_2"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>怎么会有两扇门,守住20秒寻找正确的门<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_door_3"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>又来?守住20秒继续寻找正确的门<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_door_4"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>守住10秒继续寻找正确的门<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_door_5"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>AFK将在5秒后传送<<",
+                        "delay": 8.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>怎么没有门了?没有路了吗?<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>守住5秒等待墙壁消失<<",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv3_trigger_tp4"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>AFK将在5秒后传送<<",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>快站到架子下面去守住15秒<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]lv4_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>生存180秒<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+		
+		{
+            "match":
+            {
+                "targetname": "[PR#]name_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+                    {
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]name_show_script",
+                        "inputname": "RunScriptInput",
+                        "overrideparam": "showName",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+				]
+			}
+		}
     ],
     "add":
     [
@@ -2086,7 +3377,7 @@
 					"outputname": "OnCase03",
 					"targetname": "lv3_trigger_door_3",
 					"inputname": "AddOutPut",
-					"overrideparam": "OnStartTouch>cmd>Command>say ＞＞Again?Let’s hold out for 20 seconds and keep finding the correct door＜＜>0.0>1",
+					"overrideparam": "OnStartTouch>cmd>Command>say ＞＞Again? Let’s hold out for 20 seconds and keep finding the correct door＜＜>0.0>1",
 					"delay": 0.0,
 					"timestofire": -1
 				},
@@ -2113,7 +3404,7 @@
 					"outputname": "OnCase03",
 					"targetname": "lv3_trigger_door_5",
 					"inputname": "AddOutPut",
-					"overrideparam": "OnStartTouch>cmd>Command>say ＞＞Why isn’t there a door?Is there no path?＜＜>0.0>1",
+					"overrideparam": "OnStartTouch>cmd>Command>say ＞＞Why isn’t there a door? Is there no path?＜＜>0.0>1",
 					"delay": 0.0,
 					"timestofire": -1
 				},
@@ -2218,3873 +3509,67 @@
 				}
 			]
 		},
-		// add lyric entity
-		{
+		// lyric entity	
+        {
             "targetname": "lyric_toggle",
             "classname": "logic_branch",
-            "initialvalue": "1",
+            "initialvalue": "0",
             "io":
             [
 				{
-                    "outputname": "OnFalse",
-					"targetname": "lyric_re_create",
-                    "inputname": "Kill",
+                    "outputname": "OnTrue",
+					"targetname": "custom_lyric_script",
+                    "inputname": "RunScriptInput",
+					"overrideparam": "ze_starlight_revue_cs2",
                     "delay": 0.0,
-                    "timestofire": -1
+                    "timestofire": 1
+                },
+
+				{
+                    "outputname": "OnTrue",
+					"targetname": "cmd",
+                    "inputname": "Command",
+					"overrideparam": "say Type !lyric_en (English) | !lyric_kr (한국어) | !lyric_cn (中文) | !lyric_jp (日本語) | !lyric_off",
+                    "delay": 4.0,
+                    "timestofire": 1
                 },
 
 				{
                     "outputname": "OnFalse",
-					"targetname": "lyric_koi",
+					"targetname": "custom_lyric_script",
                     "inputname": "Kill",
                     "delay": 0.0,
-                    "timestofire": -1
+                    "timestofire": 1
                 },
 
 				{
                     "outputname": "OnFalse",
-					"targetname": "lyric_aoi",
+					"targetname": "custom_lyric_hud",
                     "inputname": "Kill",
                     "delay": 0.0,
-                    "timestofire": -1
+                    "timestofire": 1
                 },
 
 				{
                     "outputname": "OnFalse",
-					"targetname": "lyric_iwantyou",
+					"targetname": "!self",
                     "inputname": "Kill",
                     "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-                    "outputname": "OnFalse",
-					"targetname": "lyric_haru",
-                    "inputname": "Kill",
-                    "delay": 0.0,
-                    "timestofire": -1
+                    "timestofire": 1
                 }
 			]
         },
-		// RE:CREATE
-        {
-			"targetname": "lyric_re_create",
-			"classname": "game_zone_player",
-			"origin": "0 0 0",
-			"angles": "0 0 0",
-			"scales": "1 1 1",
-			"model": "maps/ze_starlight_revue_cs2/entities/unnamed_2613.vmdl",
-			"io":
-			[
-			    {
-					"outputname": "OnPlayerInZone",
-					"targetname": "lyric_re_create_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnPlayerOutZone",
-					"targetname": "lyric_re_create_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerInZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerOutZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				}
-            ]
-        },
-
-        {
-			"targetname": "lyric_re_create_hud",
-			"classname": "env_hudhint",
-			"message": "RE:CREATE",
-            "io":
-			[
-			    {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "ShowHudHint",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser1",
-					"delay": 0.02,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser2",
-					"delay": 0.0,
-					"timestofire": 1
-				},
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "cmd",
-                    "inputname": "Command",
-                    "overrideparam": "say ♪ MUSIC [ 神楽ひかり,大場なな : RE:CREATE ]",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Chikatta yakusoku no tame\n誓った約束のため",
-  					"delay": 43.5,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ii no kowagaranaide\nいいの怖がらないで",
-  					"delay": 54.4,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kamaeta ken ga furuete\n構えた剣が震えて",
-  					"delay": 64.5,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Chiisana kirameki datte\n小さなキラめきだって",
-  					"delay": 75.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kanashimi de mawaru sekai ni\n悲しみで廻る世界に",
-  					"delay": 84.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Sayonara wo\nさよならを",
-  					"delay": 91.5,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Daiji na hitotachi wo mamotte\n大事な人たちを守って",
-  					"delay": 93.4,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "(Soshite nando mo) nando mo\n(そして 何度も)何度も",
-  					"delay": 99.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Zetsubou no mae de orikaesu\n絶望の前で折り返す",
-  					"delay": 102.5,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": " ",
-  					"delay": 133.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "R",
-  					"delay": 133.4,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE",
-  					"delay": 133.8,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:",
-  					"delay": 134.2,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:C",
-  					"delay": 134.6,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:CR",
-  					"delay": 135.0,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:CRE",
-  					"delay": 135.4,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:CREA",
-  					"delay": 135.8,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:CREAT",
-  					"delay": 136.2,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "RE:CREATE",
-  					"delay": 136.6,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hajimari no otozure wa fui de\n始まりの訪れは不意で",
-  					"delay": 204.7,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Itsu no ma ni unmei wa kawaru\nいつの間に運命は変わる",
-  					"delay": 209.5,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Yubikiri wo shita shunkan\n指切りをした瞬間",
-  					"delay": 214.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mezameta no yo\n目覚めたのよ",
-  					"delay": 217.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "(Shoujo wa) arukidasu\n(少女は)歩き出す",
-  					"delay": 219.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hitori de wa kanae rarenakutemo...\n一人では叶えられなくても...",
-  					"delay": 221.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Futari no yume ga hiraku wa\n二人の夢が開くわ",
-  					"delay": 291.6,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Issho ni osanai hi\n一緒に幼い日",
-  					"delay": 325.5,
-  					"timestofire": -1
-    			},
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ueta chiisana tane\n植えた小さな種",
-  					"delay": 329.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ookiku hana hiraite yuku\n大きく花開いてゆく",
-  					"delay": 332.6,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hoshi ga michibiita\n星が導いた",
-  					"delay": 336.6,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mou makenai akiramenai\nもう負けない諦めない",
-  					"delay": 339.5,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Te wo nobasu kimi no hou e\n手を伸ばす キミの方へ",
-  					"delay": 343.0,
-  					"timestofire": -1
-    			},	
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nigedasanai namida shinai\n逃げ出さない涙しない",
-  					"delay": 346.8,
-  					"timestofire": -1
-    			},		
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "yakusoku no basho e\n約束の場所へ",
-  					"delay": 349.8,
-  					"timestofire": -1
-    			},		
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Aitakatta yo kimi ni zutto\n会いたかったよキミにずっと",
-  					"delay": 352.8,
-  					"timestofire": -1
-    			},		
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mou ichido tsunagu hoshi no kizuna\nもう一度繋ぐ星の絆",
-  					"delay": 356.8,
-  					"timestofire": -1
-    			},		
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kiseki okoseru\n奇跡起こせる",
-  					"delay": 362.5,
-  					"timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "Kill",
-    			    "delay": 467.0,
-    			    "timestofire": -1
-    			}
-			]
-		},
-		// 恋の魔球
-        {
-			"targetname": "lyric_koi",
-			"classname": "game_zone_player",
-			"origin": "0 0 0",
-			"angles": "0 0 0",
-			"scales": "1 1 1",
-			"model": "maps/ze_starlight_revue_cs2/entities/unnamed_2613.vmdl",
-			"io":
-			[
-			    {
-					"outputname": "OnPlayerInZone",
-					"targetname": "lyric_koi_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnPlayerOutZone",
-					"targetname": "lyric_koi_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerInZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerOutZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				}
-            ]
-        },
-
-        {
-			"targetname": "lyric_koi_hud",
-			"classname": "env_hudhint",
-			"message": "恋の魔球",
-            "io":
-			[
-			    {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "ShowHudHint",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser1",
-					"delay": 0.02,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser2",
-					"delay": 0.0,
-					"timestofire": 1
-				},
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "lyric_re_create_hud",
-                    "inputname": "Kill",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "lv3_music_trigger",
-                    "inputname": "AddOutPut",
-					"overrideparam": "OnStartTouch>lyric_koi_hud>Kill>>0.0>1",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "cmd",
-                    "inputname": "Command",
-                    "overrideparam": "say ♪ MUSIC [ 露崎まひる,愛城華恋 : 恋の魔球 ]",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": " ",
-  					"delay": 30.0,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "こ",
-  					"delay": 30.0,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "こい",
-  					"delay": 30.4,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋",
-  					"delay": 30.8,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋の",
-  					"delay": 31.2,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋のま",
-  					"delay": 31.6,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋の魔",
-  					"delay": 32.0,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋の魔き",
-  					"delay": 32.4,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋の魔きゅ",
-  					"delay": 32.8,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋の魔きゅう",
-  					"delay": 33.2,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "恋の魔球",
-  					"delay": 33.6,
-  					"timestofire": -1
-				},
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Chotto matte\nちょっと待って",
-  					"delay": 126.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Attchi minaide\nあっち見ないで",
-  					"delay": 147.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Keien shinaide\n敬遠しないで",
-  					"delay": 149.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Motto massugu\nもっと真っすぐ",
-  					"delay": 152.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Watashi dake wo mitete yo\n私だけを見ててよ",
-  					"delay": 154.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Itsumademo\nいつまでも",
-  					"delay": 157.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Sono mama de ite ne\nそのままでいてね",
-  					"delay": 158.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ano hi no koto wa wasurenai\nあの日のことは忘れない",
-  					"delay": 162.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Koi no makyuu\n恋の魔球",
-  					"delay": 164.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kieru makyuu\n消える魔球",
-  					"delay": 165.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Oboeteru desho\n覚えてるでしょ",
-  					"delay": 166.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee\nねえ",
-  					"delay": 170.8,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mawaru mawaru dyuetto de\nまわるまわるデュエットで",
-  					"delay": 172.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Tsukareru made odorimashou\n疲れるまで踊りましょう",
-  					"delay": 174.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Yoru ga akete mahiru ni naru yo\n夜が明けて真昼になるよ",
-  					"delay": 177.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee\nねえ",
-  					"delay": 181.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Karaburi shita toshitemo\n空振りしたとしても",
-  					"delay": 182.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Geemu wa owaranai kara\nゲームは終わらないから",
-  					"delay": 184.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Sore ga futari no unmei\nそれが二人の運命",
-  					"delay": 187.7,
-  					"timestofire": -1
-				},			
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hashitte iku yo\n走って行くよ",
-  					"delay": 260.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Sutoreeto ni\nストレートに",
-  					"delay": 263.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kitto massugu\nきっと真っ直ぐ",
-  					"delay": 265.6,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hoshi to hoshi ni narun da\n星と星になるんだ",
-  					"delay": 268.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ichido mita yume no tsuzuki wo\n一度見た夢の続きを",
-  					"delay": 270.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ano hi no koto wa wasurenai\nあの日のことは忘れない",
-  					"delay": 275.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Me wo tojitada ugokidasu yo\n目を閉じたら動き出すよ",
-  					"delay": 278.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Umare kawareru\n生まれ変われる",
-  					"delay": 280.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Aa\nああ",
-  					"delay": 284.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mawaru mawaru suteeji de\nまわるまわるステージで",
-  					"delay": 285.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Honki dashite butsukatteru\nホンキ出してぶつかってる",
-  					"delay": 288.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Konna koto wa hajimete da yo ne\nこんなことは初めてだよね",
-  					"delay": 291.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee\nねえ",
-  					"delay": 295.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Dare ga kimi wo kaeta no?\n誰がキミを変えたの?",
-  					"delay": 295.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Yakusoku ga aru kara da yo\n約束があるからだよ",
-  					"delay": 298.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Dare to donna yakusoku ga?\n誰とどんな約束が?",
-  					"delay": 301.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee\nねえ",
-  					"delay": 306.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Watashi dake wo mitete yo\n私だけを見ててよ",
-  					"delay": 307.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hora chiisana hikari nante\nほら小さな光なんて",
-  					"delay": 310.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mahiru ni nareba kiete shimau\n真昼になれば消えてしまう",
-  					"delay": 313.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee kimi ga inakya watashi wa\nねえ キミがいなきゃ私は",
-  					"delay": 317.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nannimo nakunarun da yo\nなんにも無くなるんだよ",
-  					"delay": 320.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Geemu wo owarasenaide\nゲームを終わらせないで",
-  					"delay": 323.7,
-  					"timestofire": -1
-				},										
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee\nねえ",
-  					"delay": 371.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "mawaru mawaru dyuetto de\nまわるまわるデュエットで",
-  					"delay": 372.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Tsukareru made odorimashou\n疲れるまで踊りましょう",
-  					"delay": 375.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Yoru ga akete mahiru ni naru yo\n夜が明けて真昼になるよ",
-  					"delay": 378.8,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nee kirakira shita taiyou ga\nねえ キラキラした太陽が",
-  					"delay": 382.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Shibafu no ue terashiteru\n芝生の上照らしてる",
-  					"delay": 385.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Geemu no tsuzuki wo shimashou\nゲームの続きをしましょう",
-  					"delay": 388.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Jaa「iku yo」\nじゃあ「行くよ」",
-  					"delay": 393.3,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ii yo「yasashiku ne」\nいいよ「優しくね」",
-  					"delay": 396.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Demo makerarenai yo hai\nでも負けられないよ ハイ",
-  					"delay": 398.4,
-  					"timestofire": -1
-				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "Kill",
-    			    "delay": 402.0,
-    			    "timestofire": -1
-    			}
-			]
-		},
-		// 青い春と西の空
-        {
-			"targetname": "lyric_aoi",
-			"classname": "game_zone_player",
-			"origin": "0 0 0",
-			"angles": "0 0 0",
-			"scales": "1 1 1",
-			"model": "maps/ze_starlight_revue_cs2/entities/unnamed_2613.vmdl",
-			"io":
-			[
-			    {
-					"outputname": "OnPlayerInZone",
-					"targetname": "lyric_aoi_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnPlayerOutZone",
-					"targetname": "lyric_aoi_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerInZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerOutZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				}
-            ]
-        },
-
-        {
-			"targetname": "lyric_aoi_hud",
-			"classname": "env_hudhint",
-			"message": "青い春と西の空",
-            "io":
-			[
-			    {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "ShowHudHint",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser1",
-					"delay": 0.02,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser2",
-					"delay": 0.0,
-					"timestofire": 1
-				},
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "cmd",
-                    "inputname": "Command",
-                    "overrideparam": "say ♪ MUSIC [ 結束バンド : 青い春と西の空 ]",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "8gatsu no aozora\n8月の青空",
-  					"delay": 22.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kakimazeru mitai ni\nかき混ぜるみたいに",
-  					"delay": 25.8,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Tobu tori no nakigoe kikoeteta\n飛ぶ鳥の鳴き声聞こえてた",
-  					"delay": 29.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Asebanda T shatsu\n汗ばんだ T シャツ",
-  					"delay": 36.8,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Mannaka wo tsumande\n真ん中をつまんで",
-  					"delay": 40.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kaze okosu densha ni yurarete\n風起こす電車に揺られて",
-  					"delay": 44.1,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Furamingo iro ni somaru\nフラミンゴ色に染まる",
-  					"delay": 51.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nishi no sora to watashi\n西の空とわたし",
-  					"delay": 55.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Chuu mau hokori ga\n宙舞う埃が",
-  					"delay": 58.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kirakira hansha shiteru\nキラキラ反射してる",
-  					"delay": 60.9,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Atarimae mitaina kao shite\n当たり前みたいな顔して",
-  					"delay": 70.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Aoi haru wo kuratte mitanda\n青い春を食らってみたんだ",
-  					"delay": 73.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Amasugite torokesou\n甘すぎてとろけそう",
-  					"delay": 77.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Demo doku ni mo naru kamo\nでも毒にもなるかも",
-  					"delay": 81.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Nobite iku kage wo fumishimete\n伸びていく影を踏みしめて",
-  					"delay": 85.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hayaku uchi ni kaerou\n早くうちに帰ろう",
-  					"delay": 88.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Sekai wa semai nante ookina uso da\n世界は狭いなんて大きな嘘だ",
-  					"delay": 92.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Shashin ni wa utsuranai\n写真には写らない",
-  					"delay": 114.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Otoya koe nioi ga\n音や声 匂いが",
-  					"delay": 118.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Ijou jitai zutto torenain da\n異常事態ずっととれないんだ",
-  					"delay": 122.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Senobi shitsuzukete ta kara\n背伸びし続けてたから",
-  					"delay": 128.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Itaku natta tsumazaki\n痛くなったつま先",
-  					"delay": 132.7,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Hadashi de nekoreba\n裸足で寝転べば",
-  					"delay": 135.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Tenjou ni ukabu merodii\n天井に浮かぶメロディ",
-  					"delay": 138.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Atarimae mitaina kao shite\n当たり前みたいな顔して",
-  					"delay": 143.8,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Aoi haru wo kuratte shimattan da\n青い春を食らってしまったんだ",
-  					"delay": 147.5,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Shirohata wo kakageteru\n白旗を掲げてる",
-  					"delay": 151.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Atsukute yakedo shisou\n熱くて火傷しそう",
-  					"delay": 154.8,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Usuku naru kage wo mitsumeteta\n薄くなる影を見つめてた",
-  					"delay": 159.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Taiyou ga denaito sa\n太陽が出ないとさ",
-  					"delay": 162.2,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Daredatte irokoku ikirenai yona\n誰だって色濃く生きれないよな",
-  					"delay": 166.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Atarimae mitaina kao shite\n当たり前みたいな顔して",
-  					"delay": 188.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Aoi haru wo kuratte yukun da\n青い春を食らってゆくんだ",
-  					"delay": 192.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Amakutemo itakutemo\n甘くても痛くても",
-  					"delay": 195.4,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Moetsukiru sono hi made\n燃え尽きるその日まで",
-  					"delay": 199.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Kiete iku kage ni te o fureba\n消えていく影に手を振れば",
-  					"delay": 203.0,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Zujou ni hoshi no hikari\n頭上に星のヒカリ",
-  					"delay": 206.3,
-  					"timestofire": -1
-				},					
-
-				{					
-  					"outputname": "OnUser2",
-  					"targetname": "!self",
-  					"inputname": "SetMessage",
-  					"overrideparam": "Sekai wa hiroi nante shinjite mo ii?\n世界は広いなんて信じてもいい？",
-  					"delay": 210.0,
-  					"timestofire": -1
-				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "Kill",
-    			    "delay": 219.0,
-    			    "timestofire": -1
-    			}
-			]
-		},
-		// I Want You ~반짝★반짝 Sunshine~
-        {
-			"targetname": "lyric_iwantyou",
-			"classname": "game_zone_player",
-			"origin": "0 0 0",
-			"angles": "0 0 0",
-			"scales": "1 1 1",
-			"model": "maps/ze_starlight_revue_cs2/entities/unnamed_2613.vmdl",
-			"io":
-			[
-			    {
-					"outputname": "OnPlayerInZone",
-					"targetname": "lyric_iwantyou_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnPlayerOutZone",
-					"targetname": "lyric_iwantyou_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerInZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerOutZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				}
-            ]
-        },
-
-        {
-			"targetname": "lyric_iwantyou_hud",
-			"classname": "env_hudhint",
-			"message": "I Want You ~반짝★반짝 Sunshine~",
-            "io":
-			[
-			    {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "ShowHudHint",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser1",
-					"delay": 0.02,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser2",
-					"delay": 0.0,
-					"timestofire": 1
-				},
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "cmd",
-                    "inputname": "Command",
-                    "overrideparam": "say ♪ MUSIC [ DJMAX : I Want You ~반짝★반짝 Sunshine~ ]",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Neomu maneun sigani heulleotjana\n너무 많은 시간이 흘렀잖아",
-    			    "delay": 17.7,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nado moreuge neoreul chatgo isseo\n나도 모르게 너를 찾고 있어",
-    				"delay": 20.7,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Sumanheun saram junge boseok gateun\n수많은 사람 중에 보석 같은",
-    				"delay": 23.7,
-    				"timestofire": -1
- 				},	
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Ne moseumman boyeo\n네 모습만 보여",
-    				"delay": 26.6,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Neodo aljana nae nuneul bomyeon\n너도 알잖아 내 눈을 보면",
-    				"delay": 29.4,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I know you're feeling higher",
-    			    "delay": 32.1,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nunape bichin neoui hayan miso\n눈앞에 비친 너의 하얀 미소",
-    				"delay": 35.5,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Neomu hwanhage nunbusyeo\n너무 환하게 눈부셔",
-    				"delay": 37.9,
-    				"timestofire": -1
- 				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Geureoke utji ma\n그렇게 웃지 마",
-    				"delay": 41.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Baraman bwado jakku tteollyeo\n바라만 봐도 자꾸 떨려",
-    				"delay": 44.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Aneun cheok taeyeonhage boji ma\n아는 척 태연하게 보지 마",
-    				"delay": 47.0,
-    				"timestofire": -1
- 				},	
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Imi nado ne maeum da algo isseo\n이미 나도 네 마음 다 알고 있어",
-    				"delay": 50.0,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I want you",
-    			    "delay": 54.0,
-    			    "timestofire": -1
-    			},
-
-				{
-   					"outputname": "OnUser2",
-   					"targetname": "!self",
-   					"inputname": "SetMessage",
-   					"overrideparam": "Nae gyeote isseojwo\n내 곁에 있어줘",
-   					"delay": 55.0,
-   					"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "You're all I need",
-    			    "delay": 56.5,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Jeo pureun badacheoreom\n저 푸른 바다처럼",
-    				"delay": 58.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Kkeuteopshi nopajineun haneureul\n끝없이 높아지는 하늘을",
-    				"delay": 59.5,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nawa hamkke\n나와 함께",
-    				"delay": 62.7,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Come feel my little world",
-    			    "delay": 63.8,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I want you",
-    			    "delay": 65.4,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nae gyeote isseojwo\n내 곁에 있어줘",
-    				"delay": 66.8,
-    				"timestofire": -1
-  				},
-				
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "You're all I need",
-    			    "delay": 68.1,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Jeo pureun badacheoreom\n저 푸른 바다처럼",
-    				"delay": 69.8,
-    				"timestofire": -1
-  				},	
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Kkeuteopshi nopajineun haneureul\n끝없이 높아지는 하늘을",
-    				"delay": 71.2,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nawa hamkke\n나와 함께",
-    				"delay": 74.5,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Come on Baby",
-    			    "delay": 75.5,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Neowa na danduri\n너와 나 단둘이",
-    				"delay": 115.0,
-    				"timestofire": -1
-  				},
-
- 				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Idaero majuhago sipeo\n이대로 마주하고 싶어",
-    				"delay": 118.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Daeul deuthan neoui maeumsogeul\n닿을 듯한 너의 마음속을",
-    				"delay": 121.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Ojik naegeman saljjak boyeojullae\n오직 내게만 살짝 보여줄래",
-    				"delay": 123.5,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I want you",
-    			    "delay": 128.0,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nae gyeote isseojwo\n내 곁에 있어줘",
-    				"delay": 129.5,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "You're all I need",
-    			    "delay": 131.0,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Jeo pureun badacheoreom\n저 푸른 바다처럼",
-    				"delay": 132.5,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Kkeuteopshi nopajineun haneureul\n끝없이 높아지는 하늘을",
-    				"delay": 134.0,
-    				"timestofire": -1
-  				},	
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nawa hamkke\n나와 함께",
-    				"delay": 136.5,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Come feel my little world",
-    			    "delay": 138.2,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I want you",
-    			    "delay": 139.9,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nae gyeote isseojwo\n내 곁에 있어줘",
-    				"delay": 141.0,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "You're all I need",
-    			    "delay": 142.5,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Jeo pureun badacheoreom\n저 푸른 바다처럼",
-    				"delay": 143.8,
-    				"timestofire": -1
-  				},	
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Kkeuteopshi nopajineun haneureul\n끝없이 높아지는 하늘을",
-    				"delay": 145.5,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nawa hamkke\n나와 함께",
-    				"delay": 148.5,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Come on Baby",
-    			    "delay": 149.7,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I want you",
-    			    "delay": 175.0,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nae gyeote isseojwo\n내 곁에 있어줘",
-    				"delay": 175.8,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "You're all I need",
-    			    "delay": 177.0,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Jeo pureun badacheoreom\n저 푸른 바다처럼",
-    				"delay": 179.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Kkeuteopshi nopajineun haneureul\n끝없이 높아지는 하늘을",
-    				"delay": 180.0,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nawa hamkke\n나와 함께",
-    				"delay": 183.3,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Come feel my little world",
-    			    "delay": 184.5,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "I want you",
-    			    "delay": 186.4,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nae gyeote isseojwo\n내 곁에 있어줘",
-    				"delay": 187.5,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "You're all I need",
-    			    "delay": 189.8,
-    			    "timestofire": -1
-    			},
-
-				{
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Jeo pureun badacheoreom\n저 푸른 바다처럼",
-    				"delay": 190.3,
-    				"timestofire": -1
-  				},	
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Kkeuteopshi nopajineun haneureul\n끝없이 높아지는 하늘을",
-    				"delay": 191.8,
-    				"timestofire": -1
-  				},
-
-  				{				
-    				"outputname": "OnUser2",
-    				"targetname": "!self",
-    				"inputname": "SetMessage",
-    				"overrideparam": "Nawa hamkke\n나와 함께",
-    				"delay": 195.1,
-    				"timestofire": -1
-  				},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-					"overrideparam": "Come on Baby",
-    			    "delay": 196.1,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "Kill",
-    			    "delay": 210.0,
-    			    "timestofire": -1
-    			}
-			]
-		},
-		// 春日影
-        {
-			"targetname": "lyric_haru",
-			"classname": "game_zone_player",
-			"origin": "0 0 0",
-			"angles": "0 0 0",
-			"scales": "1 1 1",
-			"model": "maps/ze_starlight_revue_cs2/entities/unnamed_2613.vmdl",
-			"io":
-			[
-			    {
-					"outputname": "OnPlayerInZone",
-					"targetname": "lyric_haru_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnPlayerOutZone",
-					"targetname": "lyric_haru_hud",
-					"inputname": "FireUser1",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerInZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnPlayerOutZone",
-					"targetname": "!self",
-					"inputname": "Kill",
-					"delay": 0.1,
-					"timestofire": -1
-				}
-            ]
-        },
-
-        {
-			"targetname": "lyric_haru_hud",
-			"classname": "env_hudhint",
-			"message": "春日影",
-            "io":
-			[
-			    {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "ShowHudHint",
-					"delay": 0.0,
-					"timestofire": -1
-				},
-
-                {
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser1",
-					"delay": 0.02,
-					"timestofire": -1
-				},
-
-				{
-					"outputname": "OnUser1",
-					"targetname": "!self",
-					"inputname": "FireUser2",
-					"delay": 0.0,
-					"timestofire": 1
-				},
-
-				{
-                    "outputname": "OnUser2",
-					"targetname": "cmd",
-                    "inputname": "Command",
-                    "overrideparam": "say ♪ MUSIC [ MyGO!!!!! : 春日影 ]",
-                    "delay": 0.0,
-                    "timestofire": -1
-                },
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Kajikanda kokoro\n悴んだ心",
-    			    "delay": 15.3,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Furueru manazashi sekai de\nふるえる眼差し世界で",
-    			    "delay": 17.1,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Boku wa hitoribocchi datta\n僕はひとりぼっちだった",
-    			    "delay": 22.0,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Chiru koto shika shiranai haru wa\n散ることしか知らない春は",
-    			    "delay": 25.6,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Maitoshi tsumetaku ashirau\n毎年 冷たくあしらう",
-    			    "delay": 31.6,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Kuragari no naka ippoutsuukou ni tada tada\n暗がりの中 一方通行にただただ",
-    			    "delay": 37.3,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Kotoba wo kakinagutte kitai suru dake\n言葉を書き殴って期待するだけ",
-    			    "delay": 44.2,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Munashii to wakatte ite mo\nむなしいと分かっていても",
-    			    "delay": 50.3,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Sukui wo motome tsuzuketa\n救いを求め続けた",
-    			    "delay": 55.3,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "(Setsunakute itooshii)\n(せつなくて いとおしい)",
-    			    "delay": 59.8,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Ima naraba wakaru ki ga suru\n今ならば分かる気がする",
-    			    "delay": 63.3,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "(Shiawase de kuruoshii)\n(しあわせで くるおしい)",
-    			    "delay": 67.2,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Ano hi nake nakatta boku wo\nあの日泣けなかった僕を",
-    			    "delay": 70.8,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Hikari wa yasashiku tsuredatsu yo\n光はやさしく連れ立つよ",
-    			    "delay": 74.5,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Kumoma wo nutte kirari kirari\n雲間をぬってきらりきらり",
-    			    "delay": 82.2,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Kokoro mitashite wa afure\n心満たしては溢れ",
-    			    "delay": 85.6,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Itsushika hoho wo kirari kirari\nいつしか頬をきらりきらり",
-    			    "delay": 89.6,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Atsuku atsuku nurashite yuku\n熱く熱く濡らしてゆく",
-    			    "delay": 93.1,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Kimi no te wa doushite\n君の手はどうして",
-    			    "delay": 96.7,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Konna ni mo atatakai no？\nこんなにも温かいの？",
-    			    "delay": 100.5,
-    			    "timestofire": -1
-    			},
-
-    			{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Nee onegai\nねぇお願い",
-    			    "delay": 104.2,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "SetMessage",
-    			    "overrideparam": "Douka kono mama hanasanaide ite\nどうかこのまま離さないでいて",
-    			    "delay": 106.1,
-    			    "timestofire": -1
-    			},
-
-				{
-    			    "outputname": "OnUser2",
-    			    "targetname": "!self",
-    			    "inputname": "Kill",
-    			    "delay": 111.0,
-    			    "timestofire": -1
-    			}
-			]
-		}		
-    ],
-    "modify": // remove message output, add targetname, rearrange point_worldtext
-    [
-        // message : "少女 ☆歌剧"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "3315"
-            },
-            "replace":
-            {
-                "targetname": "3315"
-            }
-        },
-        // message : "第三关"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "8084"
-            },
-            "replace":
-            {
-                "targetname": "8084",
-				"origin": "-9906 10718 72",
-				"justify_horizontal": "1",
-				"font_size": "65"
-            }
-        },
-        // message : "第二关"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "8085"
-            },
-            "replace":
-            {
-                "targetname": "8085",
-				"origin": "-9822 10718 72",
-				"justify_horizontal": "1",
-				"font_size": "65"
-            }
-        },
-        // message : "第一关"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "8086"
-            },
-            "replace":
-            {
-                "targetname": "8086",
-				"origin": "-9752 10718 72",
-				"justify_horizontal": "1",
-				"font_size": "65"
-            }
-        },
-        // message : "第四关"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "11084"
-            },
-            "replace":
-            {
-                "targetname": "11084",
-				"origin": "-9970 10718 72",
-				"justify_horizontal": "1",
-				"font_size": "65"
-            }
-        },
 
 		{
-            "match":
-            {
-                "targetname": "[PR#]revue_lev1_trigger_1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>这是我的第一张地图,重置GO时期的少女歌剧<<",
-                        "delay": 8.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>如遇到地图bug，请到我创意工坊下留言<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>祝大家玩的愉快<<",
-                        "delay": 13.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>建议打开地图音乐体验更佳<<",
-                        "delay": 12.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>感谢诺漫Normann指挥测试<<",
-                        "delay": 9.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>此版本不代表最终版本<<",
-                        "delay": 11.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_door1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>等待30秒教室后门打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_door"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>等待30秒迷宫的栅栏门打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
+			"targetname": "custom_lyric_script",
+			"classname": "point_script",
+			"cs_script": "scripts/vscripts/custom_lyric.vjs"
 		},
 
 		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_dianti"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>电梯门还有30秒打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>舞台将在10秒后开启<<",
-                        "delay": 30.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_door3"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>等待30秒舞蹈室的门打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_door4"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>图书室的门还有10秒打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_door5"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>等待10秒教室前门打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>奇怪，门怎么锁住了，我们再想想其他办法<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>那面墙好像坏了，我们看看能不能给它推倒<<",
-                        "delay": 12.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_cmd1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>走廊被东西挡住了，从教室里绕过去吧<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_trigger_door6"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>图书室的后门在25秒后打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv1_button_1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>学校大门还有40秒打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>奇怪,学校大门怎么进不去,快进左边的小树林<<",
-                        "delay": 40.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_counter"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnHitMax",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>舞台将在55秒后开启<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_xingjianchunna"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了星见纯那<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_tiantangzhenshi"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了天堂真矢<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_aichenghualian"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了爱城华恋<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_shenleguang"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了神乐光<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_zhenzhou"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了露崎真昼<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_hualiu"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了花柳香子<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_shuangye"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了石动双叶<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_dina"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了西条克洛迪娜<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_dachangnainai"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到了大场奈奈<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv2_trigger_cmd1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>找到九名少女开启电梯<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_end_tokyo"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>AFK传送将在5秒后开启<<",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我!再生产!<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_counter"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnHitMax",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>打碎了所有长颈鹿,守住30秒等待星星上升<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>守住20秒等待平台下降<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_track_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>平台将在15秒后开始移动，注意其他平台上的僵尸<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_counter_1"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnHitMax",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我们成功了!守住15秒等待道路出现<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_tp2"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>僵尸将在3秒后传送",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我们需要打碎两边水晶才能继续前进<<",
-                        "delay": 4.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_tp3"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我们将在20秒后传送<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_3"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>梯子开放了，快走！<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>AFK3秒后传送<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_6"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>星星马上就要消失了，快走!<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>AFK将在15秒后开启<<",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_7"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>站在鸟笼里等待30秒传送<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>AFK将在3秒后开启",
-                        "delay": 30.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_niaolong_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>鸟笼将在5秒后上升<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>第一道铁门还有20秒打开<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>第二道铁门还有20秒打开<<",
-                        "delay": 21.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>第三道铁门还有5秒打开<<",
-                        "delay": 41.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_bad_end_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>检测到没有达成真结局解锁条件<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>将开启假结局......<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>20秒后将开启跳刀<<",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>即将重启舞台......<<",
-                        "delay": 41.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>梯子已碎掉<<",
-                        "delay": 20.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_good_end_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>已达成真结局解锁目标<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>即将开启最后的舞台<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>守住梯子等待传送<<",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>我们将在五秒后传送<<",
-                        "delay": 20.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_end_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>站在灯光下面守住30秒一起去取得那颗星!<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_danmu_solo_case"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnCase01",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>站在舞台上的最后一人成为了Top star<<",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnCase01",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>感谢游玩,若遇到bug请在创意工坊下留言<<",
-                        "delay": 4.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_danmu_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>只有站到最后的那个人才能成为Top star<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>在最后的命运舞台献上最后一舞吧<<",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_door_1"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>等待10秒门打开<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_door_2"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>怎么会有两扇门,守住20秒寻找正确的门<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_door_3"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>又来?守住20秒继续寻找正确的门<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_door_4"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>守住10秒继续寻找正确的门<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_door_5"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>AFK将在5秒后传送<<",
-                        "delay": 8.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>怎么没有门了?没有路了吗?<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>守住5秒等待墙壁消失<<",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv3_trigger_tp4"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>AFK将在5秒后传送<<",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>快站到架子下面去守住15秒<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]lv4_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>生存180秒<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-		
-		{
-            "match":
-            {
-                "targetname": "[PR#]name_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-                    {
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]name_show_script",
-                        "inputname": "RunScriptInput",
-                        "overrideparam": "showName",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-				]
-			}
-		},
-		// add lyric output
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv3_music_1"
-            },
-            "insert":
-            {
-                "io":
-                [
-				    {
-                        "outputname": "SoundEventGuid",
-						"targetname": "lyric_re_create",
-                        "inputname": "CountPlayersInZone",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv3_music_3"
-            },
-            "insert":
-            {
-                "io":
-                [
-				    {
-                        "outputname": "SoundEventGuid",
-						"targetname": "lyric_koi",
-                        "inputname": "CountPlayersInZone",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv4_music_1"
-            },
-            "insert":
-            {
-                "io":
-                [
-				    {
-                        "outputname": "SoundEventGuid",
-						"targetname": "lyric_aoi",
-                        "inputname": "CountPlayersInZone",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv4_music_2"
-            },
-            "insert":
-            {
-                "io":
-                [
-				    {
-                        "outputname": "SoundEventGuid",
-						"targetname": "lyric_iwantyou",
-                        "inputname": "CountPlayersInZone",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "targetname": "[PR#]lv3_music_6"
-            },
-            "insert":
-            {
-                "io":
-                [
-				    {
-                        "outputname": "SoundEventGuid",
-						"targetname": "lyric_haru",
-                        "inputname": "CountPlayersInZone",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        }
+			"targetname": "custom_lyric_hud",
+			"classname": "custom_hud_layout",
+			"layout": "panorama/layout/custom_game/custom_lyric.xml"
+		}
     ]
 }
