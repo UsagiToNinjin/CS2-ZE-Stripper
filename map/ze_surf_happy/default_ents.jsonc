@@ -2,7 +2,6 @@
 // map ze_surf_happy
 // workshop id 3386114661
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// serial code L53 日本語:"jp" 한국어:"kr" English:"en"
 {
     "modify":
     [
@@ -10,6 +9,37 @@
             "match":
             {
                 "classname": "logic_auto"
+            },	
+            "insert":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnMapSpawn",
+						"targetname": "logic_auto_relay",
+                        "inputname": "Trigger",
+                        "delay": 5.0,
+                        "timestofire": -1
+                    },
+
+					{
+                        "outputname": "OnMapSpawn",
+						"targetname": "language_case",
+                        "inputname": "InValue",
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr"
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+                    // stripper update log
+                    {
+                        "outputname": "OnMapSpawn",
+						"targetname": "cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say language translation stripper 26.10.09 by 兎RB",
+                        "delay": 3.0,
+                        "timestofire": -1
+                    }
+                ]
             },
 			"delete": // remove message output
             {
@@ -33,39 +63,300 @@
                         "timestofire": -1
                     }
 				]
-			},		
-            "insert":
+			}
+        },
+		// remove message output, add targetname
+        {
+            "match":
+            {
+                "targetname": "[PR#]nuke_trigger"
+			},
+            "delete":
             {
                 "io":
                 [
 					{
-                        "outputname": "OnMapSpawn",
-						"targetname": "logic_auto_relay",
-                        "inputname": "Trigger",
-                        "delay": 5.0,
-                        "timestofire": -1
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 40秒后集体传送 <<<",
+                        "delay": 0.0,
+                        "timestofire": 1
                     },
 
 					{
-                        "outputname": "OnMapSpawn",
-						"targetname": "language_case",
-                        "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-                    // stripper update log
-                    {
-                        "outputname": "OnMapSpawn",
-						"targetname": "cmd",
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
                         "inputname": "Command",
-                        "overrideparam": "say language translation stripper 26.10.09 by 兎RB",
-                        "delay": 3.0,
-                        "timestofire": -1
+                        "overrideparam": "say >>> 10秒后断桥 <<<",
+                        "delay": 55.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 10秒后集体传送 <<<",
+                        "delay": 30.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 5秒后集体传送 <<<",
+                        "delay": 35.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 60秒后断桥 <<<",
+                        "delay": 5.0,
+                        "timestofire": 1
                     }
                 ]
             }
-        }
+        },
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "708"
+			},
+			"replace":
+			{
+				"targetname": "708"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "526"
+			},
+			"replace":
+			{
+				"targetname": "526"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 30秒集体传送 <<<",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 防守60秒后人类传送 <<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "885"
+			},
+			"replace":
+			{
+				"targetname": "885"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "524"
+			},
+			"replace":
+			{
+				"targetname": "524"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 防守60秒后人类传送 <<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 30秒集体传送 <<<",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "873"
+			},
+			"replace":
+			{
+				"targetname": "873"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "866"
+			},
+			"replace":
+			{
+				"targetname": "866"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "665"
+			},
+			"replace":
+			{
+				"targetname": "665"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 10秒后开始传送 <<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		},
+
+		{
+            "match":
+            {
+                "classname": "trigger_once",
+				"hammeruniqueid": "522"
+			},
+			"replace":
+			{
+				"targetname": "522"
+			},
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 防守60秒后人类传送 <<<",
+                        "delay": 10.0,
+                        "timestofire": 1
+                    },
+
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]cmd",
+                        "inputname": "Command",
+                        "overrideparam": "say >>> 30秒集体传送 <<<",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    }
+				]
+			}
+		}
     ],
     "add":
     [
@@ -565,304 +856,10 @@
 				}
             ]
         },
-		// in logic_auto message output
+
 		{
 			"targetname": "logic_auto_relay",
 			"classname": "logic_relay"
 		}	
-    ],
-    "modify": // remove message output, add targetname
-    [
-        {
-            "match":
-            {
-                "targetname": "[PR#]nuke_trigger"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 40秒后集体传送 <<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 10秒后断桥 <<<",
-                        "delay": 55.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 10秒后集体传送 <<<",
-                        "delay": 30.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 5秒后集体传送 <<<",
-                        "delay": 35.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 60秒后断桥 <<<",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "708"
-			},
-			"replace":
-			{
-				"targetname": "708"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "526"
-			},
-			"replace":
-			{
-				"targetname": "526"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 30秒集体传送 <<<",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 防守60秒后人类传送 <<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "885"
-			},
-			"replace":
-			{
-				"targetname": "885"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "524"
-			},
-			"replace":
-			{
-				"targetname": "524"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 防守60秒后人类传送 <<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 30秒集体传送 <<<",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "873"
-			},
-			"replace":
-			{
-				"targetname": "873"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "866"
-			},
-			"replace":
-			{
-				"targetname": "866"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 尸笼15秒后释放 <<<",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "665"
-			},
-			"replace":
-			{
-				"targetname": "665"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 10秒后开始传送 <<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		},
-
-		{
-            "match":
-            {
-                "classname": "trigger_once",
-				"hammeruniqueid": "522"
-			},
-			"replace":
-			{
-				"targetname": "522"
-			},
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 防守60秒后人类传送 <<<",
-                        "delay": 10.0,
-                        "timestofire": 1
-                    },
-
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]cmd",
-                        "inputname": "Command",
-                        "overrideparam": "say >>> 30秒集体传送 <<<",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    }
-				]
-			}
-		}
     ]
 }
