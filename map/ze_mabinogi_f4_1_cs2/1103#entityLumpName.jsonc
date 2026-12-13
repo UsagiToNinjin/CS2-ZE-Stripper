@@ -1,0 +1,43 @@
+// stripper by 兎RB 26.12.02
+// map ze_mabinogi_f4_1_cs2
+// workshop id 3138594789
+{
+	"modify": // adjust the filter reset delay
+    [
+        {
+            "match":
+            {
+                "targetname": "[PR#]item_Yeah",
+                "classname": "weapon_elite"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPlayerPickup",
+						"targetname": "!activator",
+                        "inputname": "AddContext",
+                        "overrideparam": "yeah_user:1",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPlayerPickup",
+						"targetname": "!activator",
+                        "inputname": "AddContext",
+                        "overrideparam": "yeah_user:1",
+                        "delay": 0.02,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		}
+	]	
+}
