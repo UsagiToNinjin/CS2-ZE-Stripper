@@ -30,7 +30,7 @@ This feature is only available for Stripper configurations whose commit messages
 
 For maps that contain music, the song title, artist, and lyrics have been added for display.
 
-Both the original lyrics and their romanized version are displayed. This feature is implemented through the `custom_hud_layout` entity.
+Both the original lyrics and their romanized Translation are displayed. This feature is implemented through the `custom_hud_layout` entity.
 
 This feature is only available for Stripper configurations whose commit messages contain keywords such as `Lyrics`.
 
