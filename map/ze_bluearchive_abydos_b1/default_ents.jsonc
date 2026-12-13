@@ -2,8 +2,7 @@
 // map ze_bluearchive_abydos_b1
 // workshop id 3610014260
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// serial code L23 日本語:"jp" 한국어:"kr" English:"en"
-// fix bug L39~161, L1402~1675
+// fix bug L38~160, L1932~2205
 {
     "modify":
     [
@@ -20,7 +19,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "language_case",
                         "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr" 
                         "delay": 0.0,
                         "timestofire": -1
                     },
@@ -158,6 +157,537 @@
 				"origin": "1615 -1086 1029",
 				"scales": "1.1 1.1 1.1"
 			}
+        },
+		// remove message output, add targetname
+        // message : "这是我第一张尝试制作的地图"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16096"
+            },
+            "replace":
+            {
+                "targetname": "16096"
+            }
+        },
+        // message : "如果有好建议"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16098"
+            },
+            "replace":
+            {
+                "targetname": "16098"
+            }
+        },
+        // message : "可以通过steam联系我"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16099"
+            },
+            "replace":
+            {
+                "targetname": "16099"
+            }
+        },
+        // message : "绝大部分贴图与模型来自 BlueArchive"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16100"
+            },
+            "replace":
+            {
+                "targetname": "16100"
+            }
+        },
+        // message : "ze_bluearchive_abydos"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16097"
+            },
+            "replace":
+            {
+                "targetname": "16097"
+            }
+        },
+        // message : "Map by 木耳烤麸"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16092"
+            },
+            "replace":
+            {
+                "targetname": "16092"
+            }
+        },
+        // message : "感谢所有群友在我制作过程中的帮助与解惑"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "16094"
+            },
+            "replace":
+            {
+                "targetname": "16094"
+            }
+        },
+        // message : "blender help：音乐/路线help："
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "17554"
+            },
+            "replace":
+            {
+                "targetname": "17554"
+            }
+        },
+        // message : "等群友制作过程中的帮助"
+        {
+            "match":
+            {
+                "classname": "point_worldtext",
+                "hammeruniqueid": "17855"
+            },
+            "replace":
+            {
+                "targetname": "17855"
+            }
+        },
+
+        {
+            "match":
+            {
+                "classname": "trigger_once",
+                "hammeruniqueid": "16168"
+            },
+            "replace":
+            {
+                "targetname": "16168"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<钢盔团和PMC集团合作占领了阿拜多斯学校>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<好在星野她们已经安全撤出学校了>>",
+                        "delay": 4.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<比纳不知为何也来到了阿拜多斯学校>>",
+                        "delay": 2.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<sensei，我们得想办法把学校夺回来>>",
+                        "delay": 6.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]S1_door_02_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<竟然把学校破坏成这样...>>",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]S1_door_04_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<请小心，侦测到一名钢盔团成员躲在后面>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<就从这里破墙而入吧>>",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<sensei清远离这里，马上要爆炸了>>",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]S1_door_05_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<这里的门又被反锁了>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<好，打开了！>>",
+                        "delay": 15.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<请等待一下sensei>>",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]S1_door_06_trigger"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<这里有个梯子能通往三楼>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<请稍等sensei>>",
+                        "delay": 5.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]binah_arapche_ZM_teleport_timer"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTimer",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<增员来袭>>",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnTimer",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<增员来袭>>",
+                        "delay": 0.5,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnTimer",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<增员来袭>>",
+                        "delay": 1.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnTimer",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<僵尸将在8s后被传送>>",
+                        "delay": 2.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]binah_lv1_dead_relay"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnTrigger",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 阿罗娜<<侦测到大范围波动,sensei请找掩体躲避沙尘暴>>",
+                        "delay": 11.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]arona_card_button"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<十连进行中.......>>",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]ayane_healdrone_button"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<无人机支援已到达>>",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]s2_door_12_break_case"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnCase01",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<左边栅栏碎了!!>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnCase02",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<中间栅栏碎了!!>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnCase03",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<右边栅栏碎了!!>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]hoshino_knife"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPlayerPickup",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<星野加入了战斗>>",
+                        "delay": 0.0,
+                        "timestofire": 1
+                    },
+
+                    {
+                        "outputname": "OnPlayerPickup",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say 绫音<<诶？星野前辈什么时候过去的？>>",
+                        "delay": 1.0,
+                        "timestofire": 1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]hoshino_filter"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPass",
+						"targetname": "[PR#]severadmin",
+                        "inputname": "Command",
+                        "overrideparam": "say <<-4cost?>>",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
+        },
+
+        {
+            "match":
+            {
+                "targetname": "[PR#]komakaze_granede_branch_02"
+            },
+            "delete":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnCase01",
+						"targetname": "[PR#]komakaze_granede_text_01",
+                        "inputname": "SetMessage",
+                        "overrideparam": "燃烧",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnCase02",
+						"targetname": "[PR#]komakaze_granede_text_01",
+                        "inputname": "SetMessage",
+                        "overrideparam": "高爆",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnCase03",
+						"targetname": "[PR#]komakaze_granede_text_01",
+                        "inputname": "SetMessage",
+                        "overrideparam": "烟雾",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+            }
         }
     ],
     "add":
@@ -1673,538 +2203,5 @@
   			"skin": "default",
 			"model": "models/underground_floor.vmdl"
 		}
-    ],
-    "modify": // remove message output, add targetname
-    [
-        // message : "这是我第一张尝试制作的地图"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16096"
-            },
-            "replace":
-            {
-                "targetname": "16096"
-            }
-        },
-        // message : "如果有好建议"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16098"
-            },
-            "replace":
-            {
-                "targetname": "16098"
-            }
-        },
-        // message : "可以通过steam联系我"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16099"
-            },
-            "replace":
-            {
-                "targetname": "16099"
-            }
-        },
-        // message : "绝大部分贴图与模型来自 BlueArchive"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16100"
-            },
-            "replace":
-            {
-                "targetname": "16100"
-            }
-        },
-        // message : "ze_bluearchive_abydos"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16097"
-            },
-            "replace":
-            {
-                "targetname": "16097"
-            }
-        },
-        // message : "Map by 木耳烤麸"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16092"
-            },
-            "replace":
-            {
-                "targetname": "16092"
-            }
-        },
-        // message : "感谢所有群友在我制作过程中的帮助与解惑"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "16094"
-            },
-            "replace":
-            {
-                "targetname": "16094"
-            }
-        },
-        // message : "blender help：音乐/路线help："
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "17554"
-            },
-            "replace":
-            {
-                "targetname": "17554"
-            }
-        },
-        // message : "等群友制作过程中的帮助"
-        {
-            "match":
-            {
-                "classname": "point_worldtext",
-                "hammeruniqueid": "17855"
-            },
-            "replace":
-            {
-                "targetname": "17855"
-            }
-        },
-
-        {
-            "match":
-            {
-                "classname": "trigger_once",
-                "hammeruniqueid": "16168"
-            },
-            "replace":
-            {
-                "targetname": "16168"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<钢盔团和PMC集团合作占领了阿拜多斯学校>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<好在星野她们已经安全撤出学校了>>",
-                        "delay": 4.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<比纳不知为何也来到了阿拜多斯学校>>",
-                        "delay": 2.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnStartTouch",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<sensei，我们得想办法把学校夺回来>>",
-                        "delay": 6.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]S1_door_02_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<竟然把学校破坏成这样...>>",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]S1_door_04_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<请小心，侦测到一名钢盔团成员躲在后面>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<就从这里破墙而入吧>>",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<sensei清远离这里，马上要爆炸了>>",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]S1_door_05_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<这里的门又被反锁了>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<好，打开了！>>",
-                        "delay": 15.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<请等待一下sensei>>",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]S1_door_06_trigger"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<这里有个梯子能通往三楼>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<请稍等sensei>>",
-                        "delay": 5.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]binah_arapche_ZM_teleport_timer"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTimer",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<增员来袭>>",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnTimer",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<增员来袭>>",
-                        "delay": 0.5,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnTimer",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<增员来袭>>",
-                        "delay": 1.0,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnTimer",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<僵尸将在8s后被传送>>",
-                        "delay": 2.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]binah_lv1_dead_relay"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnTrigger",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 阿罗娜<<侦测到大范围波动,sensei请找掩体躲避沙尘暴>>",
-                        "delay": 11.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]arona_card_button"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<十连进行中.......>>",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]ayane_healdrone_button"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPressed",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<无人机支援已到达>>",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]s2_door_12_break_case"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnCase01",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<左边栅栏碎了!!>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnCase02",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<中间栅栏碎了!!>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnCase03",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<右边栅栏碎了!!>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]hoshino_knife"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPlayerPickup",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<星野加入了战斗>>",
-                        "delay": 0.0,
-                        "timestofire": 1
-                    },
-
-                    {
-                        "outputname": "OnPlayerPickup",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say 绫音<<诶？星野前辈什么时候过去的？>>",
-                        "delay": 1.0,
-                        "timestofire": 1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]hoshino_filter"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnPass",
-						"targetname": "[PR#]severadmin",
-                        "inputname": "Command",
-                        "overrideparam": "say <<-4cost?>>",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        },
-
-        {
-            "match":
-            {
-                "targetname": "[PR#]komakaze_granede_branch_02"
-            },
-            "delete":
-            {
-                "io":
-                [
-					{
-                        "outputname": "OnCase01",
-						"targetname": "[PR#]komakaze_granede_text_01",
-                        "inputname": "SetMessage",
-                        "overrideparam": "燃烧",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnCase02",
-						"targetname": "[PR#]komakaze_granede_text_01",
-                        "inputname": "SetMessage",
-                        "overrideparam": "高爆",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    },
-
-                    {
-                        "outputname": "OnCase03",
-						"targetname": "[PR#]komakaze_granede_text_01",
-                        "inputname": "SetMessage",
-                        "overrideparam": "烟雾",
-                        "delay": 0.0,
-                        "timestofire": -1
-                    }
-                ]
-            }
-        }
     ]
 }
