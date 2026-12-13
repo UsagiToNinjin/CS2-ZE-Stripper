@@ -49,13 +49,13 @@ You will also need the following three files:
 
 * `custom_lyric.vxml_c`
 * `custom_lyric.vcss_c`
-
 * `custom_lyric.vjs_c`
 
 The file paths for each file are as follows:
 
 `panorama/layout/custom_game/custom_lyric.vxml_c`
 `panorama/styles/custom_game/custom_lyric.vcss_c`
+
 `scripts/vscripts/custom_lyric.vjs_c`
 
 
