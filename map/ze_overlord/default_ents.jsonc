@@ -2,7 +2,6 @@
 // map ze_overlord
 // workshop id 3259318150
 // if find mistranslation tell me　https://steamcommunity.com/profiles/76561198343767968/
-// serial code L22 日本語:"jp" 한국어:"kr" English:"en"
 {
     "modify":
     [
@@ -19,7 +18,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "language_case",
                         "inputname": "InValue",
-                        "overrideparam": "en", // please type language serial code here
+                        "overrideparam": "en", // English:"en" | 日本語:"jp" | 한국어:"kr"
                         "delay": 0.0,
                         "timestofire": -1
                     },
