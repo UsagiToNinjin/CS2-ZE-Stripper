@@ -46,6 +46,7 @@ This feature is only available for Stripper configurations whose commit messages
     "timestofire": -1
 }
 ```
+**_NOTE:_** If this value is not changed, the default Disable setting will be applied.
 
 You will also need the following three files:
 
@@ -61,10 +62,6 @@ The file paths for each file are as follows:
 
 
 <img width="905" height="284" alt="Lyrics" src="https://github.com/user-attachments/assets/660583af-e420-4772-9de5-dc42576c8567" />
-
-
-
-**_NOTE:_** If this value is not changed, the default Disable setting will be applied.
 
 ## Lua Script
 
