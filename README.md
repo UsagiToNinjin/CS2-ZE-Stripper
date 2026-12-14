@@ -28,6 +28,17 @@ This feature is only available for Stripper configurations whose commit messages
 }
 ```
 **_NOTE:_** If this value is not changed, the default English setting will be applied.
+
+## Lua Script
+
+Lua script functionality has been implemented to work without requiring any Lua script execution plugins.
+
+* `logic_script`
+* `RunScriptCode`
+* `CallScriptFunction`
+
+This feature is applied to all Stripper configurations whose commit messages contain `Lua Script`.
+
 ## Lyrics
 
 For maps that contain music, the song title, artist, and lyrics have been added for display.
@@ -62,16 +73,6 @@ The file paths for each file are as follows:
 
 
 <img width="905" height="284" alt="Lyrics" src="https://github.com/user-attachments/assets/660583af-e420-4772-9de5-dc42576c8567" />
-
-## Lua Script
-
-Lua script functionality has been implemented to work without requiring any Lua script execution plugins.
-
-* `logic_script`
-* `RunScriptCode`
-* `CallScriptFunction`
-
-This feature is applied to all Stripper configurations whose commit messages contain `Lua Script`.
 
 ## Bug Fixes
 
