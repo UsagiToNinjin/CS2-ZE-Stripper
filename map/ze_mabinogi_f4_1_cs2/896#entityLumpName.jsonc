@@ -1,0 +1,113 @@
+// stripper by 兎RB 26.12.02
+// map ze_mabinogi_f4_1_cs2
+// workshop id 3138594789
+{
+	"modify":
+    [
+        // adjust the filter reset delay
+        {
+            "match":
+            {
+                "targetname": "[PR#]item_Heal",
+                "classname": "weapon_elite"
+            },
+            "delete":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPlayerPickup",
+						"targetname": "!activator",
+                        "inputname": "AddContext",
+                        "overrideparam": "heal_user:1",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPlayerPickup",
+						"targetname": "!activator",
+                        "inputname": "AddContext",
+                        "overrideparam": "heal_user:1",
+                        "delay": 0.02,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		},
+        // remove unnecessary lua script
+        // convert AddOutput to Keyvalue format
+        {
+            "match":
+            {
+                "targetname": "[PR#]item_Heal_filter",
+                "classname": "filter_activator_context"
+            },
+            "delete":
+            {
+                "vscripts": "heal.lua",
+				"io":
+                [
+                    {
+                        "outputname": "OnPass",
+						"targetname": "[PR#]item_Heal_m2",
+                        "inputname": "AddOutput",
+                        "overrideparam": "Angles 0 0 0",
+                        "delay": 15.0,
+                        "timestofire": -1
+                    },
+
+                    {
+                        "outputname": "OnPass",
+						"targetname": "!self",
+                        "inputname": "CallScriptFunction",
+                        "overrideparam": "heal",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			},
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnPass",
+						"targetname": "item_Heal_m2",
+                        "inputname": "KeyValue",
+                        "overrideparam": "angles 0 0 0",
+                        "delay": 15.0,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		},
+        // convert SetHealth(150) functionality in the Lua script to Keyvalue format
+        {
+            "match":
+            {
+                "targetname": "[PR#]item_Heal_hurt",
+                "classname": "trigger_hurt"
+            },
+            "insert":
+            {
+				"io":
+                [
+                    {
+                        "outputname": "OnStartTouch",
+						"targetname": "!activator",
+                        "inputname": "KeyValue",
+                        "overrideparam": "max_health 150",
+                        "delay": 0.0,
+                        "timestofire": -1
+                    }
+                ]
+			}
+		}
+	]	
+}
