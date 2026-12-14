@@ -89,16 +89,19 @@ Various bugs caused by Valve updates are documented in chronological order
 trigger_gravity logic bug
 
 
+
 * 2025-08-01
 
 post_processing_volume logic bug
 screen particle bug
 
 
+
 * 2026-01-21
 
 `func_door_rotating` rotation direction bug
 `rendermode` bug
+
 
 
 * 2026-04-20
@@ -108,15 +111,18 @@ Items are slightly elevated
 first-person model bug
 
 
+
 * 2026-08-24
 
 If `env_beam` or `env_laser` doesn't have a parent, the map will crash
+
 
 
 * 2026-09-22
 
 case keyvalue in `logic_case` no longer recognizes integer values
 `soundevent` errors in the console
+
 
 
 * 2026-10-23
