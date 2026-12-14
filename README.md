@@ -41,6 +41,10 @@ This feature is applied to all Stripper configurations whose commit messages con
 
 ## Lyrics
 
+> [!NOTE]
+> A dedicated plugin is required to use this feature.
+https://github.com/Source2ZE/MultiAddonManager
+
 For maps that contain music, the song title, artist, and lyrics have been added for display.
 
 Both the original lyrics and their romanized Translation are displayed. This feature is implemented through the `custom_hud_layout` entity.
