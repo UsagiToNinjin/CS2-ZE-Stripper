@@ -84,33 +84,33 @@ This feature is applied to all Stripper configurations whose commit messages con
 
 Various bugs caused by Valve updates are documented in chronological order
 
-* **_2025-07-28_**
-`trigger_gravity` logic bug
+**_2025-07-28_**
+* `trigger_gravity` logic bug
 
 
-* **_2025-08-01_**
-`post_processing_volume` logic bug
-screen particle bug
+**_2025-08-01_**
+* `post_processing_volume` logic bug
+* screen particle bug
 
 
-* **_2026-01-21_**
-`func_door_rotating` rotation direction bug
-`rendermode` bug
+**_2026-01-21_**
+* `func_door_rotating` rotation direction bug
+* `rendermode` bug
 
 
-* **_2026-04-20_**
-Items are slightly elevated
-particle to become invisible or turn black
+**_2026-04-20_**
+* Items are slightly elevated
+* particle to become invisible or turn black
 
 
-* **_2026-08-24_**
-If `env_beam` or `env_laser` doesn't have a parent, the map will crash
+**_2026-08-24_**
+* If `env_beam` or `env_laser` doesn't have a parent, the map will crash
 
 
-* **_2026-09-22_**
-case keyvalue in `logic_case` no longer recognizes integer values
-`soundevent` errors in the console
+**_2026-09-22_**
+* case keyvalue in `logic_case` no longer recognizes integer values
+* `soundevent` errors in the console
 
 
-* **_2026-10-23_**
-map crashes if the weapon keyvalue in `game_player_equip` contains a wildcard
+**_2026-10-23_**
+* map crashes if the weapon keyvalue in `game_player_equip` contains a wildcard
