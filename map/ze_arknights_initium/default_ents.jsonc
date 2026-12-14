@@ -1,9 +1,16 @@
-// stripper by 兎RB,ELvEN 26.12.13
+// stripper by 兎RB,ELvEN 26.12.14
 // map ze_arknights_initium
 // workshop id 3330894823
 // if find mistranslation tell me https://steamcommunity.com/profiles/76561198343767968/
-// fix bug L39~75, L4423~4560
+// fix bug L7~13, L231~253, L1654~1676, L4472~4609
 {
+	"filter": // remove unnecessary entity
+	[
+		{
+			"classname": "trigger_once",
+			"hammerUniqueId": "17014"
+		}
+	],
     "modify":
     [
         {
@@ -29,7 +36,7 @@
                         "outputname": "OnMapSpawn",
 						"targetname": "cmd",
                         "inputname": "Command",
-                        "overrideparam": "say language translation stripper 26.12.13 by 兎RB,ELvEN",
+                        "overrideparam": "say language translation stripper 26.12.14 by 兎RB,ELvEN",
                         "delay": 2.0,
                         "timestofire": -1
                     }
@@ -219,6 +226,27 @@
                         "inputname": "Command",
                         "overrideparam": "say 祖宗发射器将在10s内充能完毕，请远离轰炸区域",
                         "delay": 0.0,
+                        "timestofire": 1
+                    },
+					// zombie respawn system changes (Trigger >> Disable) L231~253
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]zr_toggle_respawn",
+                        "inputname": "Trigger",
+                        "delay": 9.0,
+                        "timestofire": 1
+                    }
+                ]
+            },
+			"insert":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "zr_toggle_respawn",
+                        "inputname": "Disable",
+                        "delay": 9.0,
                         "timestofire": 1
                     }
                 ]
@@ -1621,6 +1649,27 @@
                         "inputname": "Command",
                         "overrideparam": "say 祖宗发射器将在15s内充能完毕，请远离轰炸区域",
                         "delay": 0.0,
+                        "timestofire": 1
+                    },
+					// zombie respawn system changes (Trigger >> Disable) L1654~1676
+					{
+                        "outputname": "OnPressed",
+						"targetname": "[PR#]zr_toggle_respawn",
+                        "inputname": "trigger",
+                        "delay": 14.0,
+                        "timestofire": 1
+                    }
+                ]
+            },
+			"insert":
+            {
+                "io":
+                [
+					{
+                        "outputname": "OnPressed",
+						"targetname": "zr_toggle_respawn",
+                        "inputname": "Disable",
+                        "delay": 14.0,
                         "timestofire": 1
                     }
                 ]
