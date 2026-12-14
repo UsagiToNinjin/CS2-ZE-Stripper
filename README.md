@@ -100,10 +100,7 @@ screen particle bug
 
 * **_2026-04-20_**
 Items are slightly elevated
-
-`info_particle_system` and `env_particle_glow` to become invisible or turn black
-
-first-person model bug
+particle to become invisible or turn black
 
 
 * **_2026-08-24_**
