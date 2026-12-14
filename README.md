@@ -39,7 +39,8 @@ Lua script functionality has been implemented to work without requiring any Lua 
 
 This feature is applied to all Stripper configurations whose commit messages contain `Lua Script`.
 
-**_NOTE:_** If the commit contains the term `cs_script`, the `.vjs` file will be used
+> [!WARNING]
+> If the commit contains the term `cs_script`, the `.vjs_c` file will be used.
 
 ## Lyrics
 
