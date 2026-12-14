@@ -89,7 +89,7 @@ Various bugs caused by Valve updates are documented in chronological order
 
 
 * **_2025-08-01_**
-post_processing_volume logic bug
+`post_processing_volume` logic bug
 screen particle bug
 
 
@@ -100,7 +100,9 @@ screen particle bug
 
 * **_2026-04-20_**
 Items are slightly elevated
+
 `info_particle_system` and `env_particle_glow` to become invisible or turn black
+
 first-person model bug
 
 
