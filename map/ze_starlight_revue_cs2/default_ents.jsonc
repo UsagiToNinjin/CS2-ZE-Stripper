@@ -43,20 +43,6 @@
                 ]
             }
         },
-		{
-            "match":
-            {
-                "classname": "logic_case",
-				"case01": "1"
-			},		
-            "replace":
-            {
-				"case01": "1.0",
-				"case02": "2.0",
-				"case03": "3.0",
-				"case04": "4.0"
-            }
-        },
 		// remove message output, add targetname
         // message : "少女 ☆歌剧"
         {
