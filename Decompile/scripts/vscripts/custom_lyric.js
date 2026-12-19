@@ -140,7 +140,7 @@ const LyricRubyBoxId = (i) => "lyr" + i;
 // 한국어,로마자,번역
 const LYRIC_DEFAULTS_KO = {
     language: "ko",
-	x: 50, y: 79, size: 44, sub: 0,
+	x: 50, y: 80, size: 44, sub: 0,
 	brightness: 1.5, font: FONT.STRATUM_MONO_BOLD,
 	hold: 0, fadeIn: 0.5, fadeOut: 0.25, ruby: 50, gap: 0,
 };
@@ -148,7 +148,7 @@ const LYRIC_DEFAULTS_KO = {
 // 日本語,振り仮名,ロマ字,翻訳
 const LYRIC_DEFAULTS_JA = {
     language: "ja",
-	x: 50, y: 79, size: 44, sub: 0,
+	x: 50, y: 80, size: 44, sub: 0,
 	brightness: 1.5, font: FONT.STRATUM_MONO_BOLD,
 	hold: 0, fadeIn: 0.5, fadeOut: 0.25, ruby: 50, gap: 0,
 };
@@ -156,7 +156,7 @@ const LYRIC_DEFAULTS_JA = {
 // 中文,拼音,罗马字,翻译
 const LYRIC_DEFAULTS_CH = {
     language: "ch",
-	x: 50, y: 79, size: 44, sub: 0,
+	x: 50, y: 80, size: 44, sub: 0,
 	brightness: 1.5, font: FONT.STRATUM_MONO_BOLD,
 	hold: 0, fadeIn: 0.5, fadeOut: 0.25, ruby: 50, gap: 0,
 };
@@ -164,7 +164,7 @@ const LYRIC_DEFAULTS_CH = {
 // English,Translation
 const LYRIC_DEFAULTS_EN = {
     language: "en",
-	x: 50, y: 83, size: 44, sub: 0,
+	x: 50, y: 84, size: 44, sub: 0,
 	brightness: 1.5, font: FONT.STRATUM_MONO_BOLD,
 	hold: 0, fadeIn: 0.5, fadeOut: 0.25, ruby: 50, gap: 0,
 };
@@ -296,79 +296,85 @@ const LYRICS_MAP = {
             name: "Music_Savage_1",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_black_tar>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Savage_1_2",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_everlasting>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Savage_2",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_stop>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Savage_4",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_collage>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
+        });
+        Entities.FireInput({
+            name: "Extreme_Trigger_6",
+            input: "AddOutput",
+            value: "OnStartTouch>Music_Extreme_Branch>Test>>1.0>1",
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Extreme_2",
             input: "AddOutput",
-            value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_melt>0.0>1",
-            delay: 1.0,
+            value: "OnUser2>Music_Extreme_Branch>SetValue>1>0.0>1",
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Extreme_5",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_scapegoat>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Omega_1",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_black_bullet>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Omega_1_2",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_keshin>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Omega_2",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_alive>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Omega_3",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_stop>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
         Entities.FireInput({
             name: "Music_Omega_4",
             input: "AddOutput",
-            value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_provant>0.0>1",
+            value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_reawaker>0.0>1",
             delay: 6.0,
         });
         Entities.FireInput({
             name: "Music_Omega_4_2",
             input: "AddOutput",
-            value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_reawaker>0.0>1",
+            value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_provant>0.0>1",
             delay: 6.0,
         });
         Entities.FireInput({
             name: "Music_ZM",
             input: "AddOutput",
             value: "SoundEventGuid>custom_lyric_script>RunScriptInput>lyric_soragoto>0.0>1",
-            delay: 1.0,
+            delay: 0.0,
         });
     },
     ze_starlight_revue_cs2: () => {
@@ -6184,7 +6190,7 @@ const LYRICS = {
                 d: 51.7
             },
             {
-                t: "yukeru kara omoi doori no kidou wo\n行(い)けるから 思(おも)い通(どお)りの軌(き)道(どう)を",
+                t: "yukeru kara omoi doori no kidou wo\n行(ゆ)けるから 思(おも)い通(どお)りの軌道(みち)を",
                 tr: {
                     en: "I can move forward along the path I envision",
                     ch: "因为我能够沿着自己所期望的轨迹前行",
@@ -6232,7 +6238,7 @@ const LYRICS = {
                 t: "You're the only one, I descry",
                 translationMode: "en",
                 tr: {
-                    ja: "You're the only one I can see",
+                    ja: "私の目に映るのはあなただけ",
                     ch: "你是我眼中唯一的存在",
                     ko: "내 눈에 비치는 건 오직 너뿐이야"
                 },
@@ -6242,7 +6248,7 @@ const LYRICS = {
                 t: "We've only just begun to stand by",
                 translationMode: "en",
                 tr: {
-                    ja: "We've only just begun to stand by your side",
+                    ja: "私たちはまだ寄り添い始めたばかり",
                     ch: "我们才刚刚开始陪伴在你身旁",
                     ko: "우리는 이제 막 네 곁에 서기 시작했어"
                 },
@@ -6252,7 +6258,7 @@ const LYRICS = {
                 t: "You're the only one, I descry",
                 translationMode: "en",
                 tr: {
-                    ja: "You're the only one I can see",
+                    ja: "私の目に映るのはあなただけ",
                     ch: "你是我眼中唯一的存在",
                     ko: "내 눈에 비치는 건 오직 너뿐이야"
                 },
@@ -6262,11 +6268,335 @@ const LYRICS = {
                 t: "We've only just begun to stand by",
                 translationMode: "en",
                 tr: {
-                    ja: "We've only just begun to stand by your side",
+                    ja: "私たちはまだ寄り添い始めたばかり",
                     ch: "我们才刚刚开始陪伴在你身旁",
                     ko: "우리는 이제 막 네 곁에 서기 시작했어"
                 },
                 d: 110.8
+            }
+		]
+	},
+    lyric_dust: {
+		message: "♪ MUSIC [ SennaRin : dust ]",
+		style: LYRIC_DEFAULTS_JA,
+		lines: [
+            {
+                t: "Don’t you see yourself in a kind of fairy tale?",
+                translationMode: "en",
+                tr: {
+                    ja: "まるでおとぎ話の中にいるような自分が見えないか？",
+                    ch: "难道你看不见自己仿佛置身于童话之中吗？",
+                    ko: "마치 동화 속에 있는 듯한 자신이 보이지 않아?"
+                },
+                d: 12.6
+            },
+            {
+                t: "sashidasareta te no hira no ue de\n差(さ)し出(だ)された掌(てのひら)の上(うえ)で",
+                tr: {
+                    en: "In the palm of a hand held out to me",
+                    ch: "在那向我伸出的掌心之上",
+                    ko: "내밀어진 손바닥 위에서"
+                },
+                d: 18.8
+            },
+            {
+                t: "odorasareteku mirai wa\n踊(おど)らされてく未(み)来(らい)は",
+                tr: {
+                    en: "A future where I'm made to dance",
+                    ch: "被人操纵着起舞的未来",
+                    ko: "누군가에게 조종당하며 춤추게 될 미래는"
+                },
+                d: 25.4
+            },
+            {
+                t: "towa no yume wo mite\n永久(とわ)の夢(ゆめ)をみて",
+                tr: {
+                    en: "Dreaming of eternity",
+                    ch: "做着永恒的梦",
+                    ko: "영원한 꿈을 꾸며"
+                },
+                d: 28.8
+            },
+            {
+                t: "hakidasareta kotoba no ura o shiru\n吐(は)き出(だ)された言(こと)葉(ば)の裏(うら)を知(し)る",
+                tr: {
+                    en: "I see what's hidden behind the words that were spat out",
+                    ch: "看透那些脱口而出的话语背后隐藏的真相",
+                    ko: "내뱉어진 말들 뒤에 숨겨진 진실을 알아"
+                },
+                d: 32.1
+            },
+            {
+                t: "muchitsujona hokorobi ga\n無(む)秩序(ちつじょ)な綻(ほころ)びが",
+                tr: {
+                    en: "The cracks in this disorder",
+                    ch: "那混乱无序的裂痕",
+                    ko: "무질서하게 벌어진 균열이"
+                },
+                d: 39.3
+            },
+            {
+                t: "sabitsuita keshiki wo hagu\n錆(さ)びついた景色(けしき)を剥(は)ぐ",
+                tr: {
+                    en: "Peel away the rusted scenery",
+                    ch: "剥去那锈迹斑斑的景象",
+                    ko: "녹슬어버린 풍경을 벗겨내"
+                },
+                d: 44.6
+            },
+            {
+                t: "Left in the dust under the open sky",
+                translationMode: "en",
+                tr: {
+                    ja: "広がる空の下、塵の中に取り残されて",
+                    ch: "在辽阔的天空下，被遗落在尘埃之中",
+                    ko: "드넓은 하늘 아래 먼지 속에 남겨진 채"
+                },
+                d: 50.6
+            },
+            {
+                t: "kizamareteiku kodou\n刻(きざ)まれていく鼓(こ)動(どう)",
+                tr: {
+                    en: "A heartbeat that keeps on beating",
+                    ch: "不断铭刻下来的心跳",
+                    ko: "계속해서 새겨지는 고동"
+                },
+                d: 54.0
+            },
+            {
+                t: "kudakete chitta inori wa hito shirezu matataku\n砕(くだ)けて散(ち)った祈(いの)りは人(ひと)知(し)れず瞬(またた)く",
+                tr: {
+                    en: "Shattered prayers flicker unseen by anyone",
+                    ch: "破碎散落的祈愿，在无人察觉之处闪烁",
+                    ko: "산산이 부서져 흩어진 기도는 아무도 모르게 반짝여"
+                },
+                d: 57.0
+            },
+            {
+                t: "Left in the dust under the open sky",
+                translationMode: "en",
+                tr: {
+                    ja: "広い空の下、塵の中に取り残されて",
+                    ch: "被遗落在苍穹之下的尘埃中",
+                    ko: "드넓은 하늘 아래, 먼지 속에 홀로 남겨진 채"
+                },
+                d: 63.4
+            },
+            {
+                t: "Life is a flash blinding bright",
+                translationMode: "en",
+                tr: {
+                    ja: "人生は目も眩むほど眩い一瞬の閃光",
+                    ch: "生命是转瞬即逝、耀眼夺目的闪光",
+                    ko: "삶은 눈이 멀 만큼 눈부신 한순간의 섬광"
+                },
+                d: 67.0
+            },
+            {
+                t: "ruuru wo nazottemo midasenai kotae\nルールをなぞっても見出(みだ)せない答(こた)え",
+                tr: {
+                    en: "An answer that can't be found by simply following the rules",
+                    ch: "即使循规蹈矩，也无法找到的答案",
+                    ko: "규칙을 그대로 따라도 찾아낼 수 없는 답"
+                },
+                d: 69.7
+            },
+            {
+                t: "",
+                tr: {
+                    en: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 77.6
+            },
+            {
+                t: "I don't see your face on the ordinary trail",
+                translationMode: "en",
+                tr: {
+                    ja: "いつもの道では君の姿が見えない",
+                    ch: "在寻常的道路上，我看不见你的身影",
+                    ko: "평범한 길 위에서는 네 모습이 보이지 않아"
+                },
+                d: 103.4
+            },
+            {
+                t: "kemuri ni makaita kyoukaisen no saki\n煙(けむり)に巻(ま)いた境(きょう)界(かい)線(せん)の先(さき)",
+                tr: {
+                    en: "Beyond the boundary shrouded in smoke",
+                    ch: "在烟雾缭绕的边界线彼端",
+                    ko: "연기에 휩싸인 경계선 너머"
+                },
+                d: 109.7
+            },
+            {
+                t: "kurabetagaru siwaku ni\n比(くら)べたがる思(し)惑(わく)に",
+                tr: {
+                    en: "In the schemes of those who seek to compare",
+                    ch: "在那总想相互比较的心思之中",
+                    ko: "서로를 비교하려는 속셈에"
+                },
+                d: 116.3
+            },
+            {
+                t: "torawareta setsuna\n囚(とら)われた刹(せつ)那(な)",
+                tr: {
+                    en: "A moment held captive",
+                    ch: "被束缚的刹那",
+                    ko: "사로잡힌 순간"
+                },
+                d: 119.4
+            },
+            {
+                t: "karappo na kuse ni tsuyoku shibaru torikago\n空(から)っぽなくせに強(つよ)く縛(しば)る鳥籠(とりかご)",
+                tr: {
+                    en: "An empty cage that binds so tightly",
+                    ch: "明明空无一物，却紧紧束缚人的鸟笼",
+                    ko: "텅 비었으면서도 단단히 옭아매는 새장"
+                },
+                d: 122.8
+            },
+            {
+                t: "torinokosareta omoi wa\n取(と)り残(のこ)された思(おも)いは",
+                tr: {
+                    en: "The feelings left behind",
+                    ch: "那些被遗留下来的思念",
+                    ko: "남겨진 마음은"
+                },
+                d: 129.4
+            },
+            {
+                t: "sora ni odoru kagerou\n宇宙(そら)に踊(おど)る蜉蝣(かげろう)",
+                tr: {
+                    en: "A mayfly dancing through the cosmos",
+                    ch: "在宇宙中起舞的蜉蝣",
+                    ko: "우주를 춤추는 하루살이"
+                },
+                d: 135.5
+            },
+            {
+                t: "Left in the dust under the airy sky",
+                translationMode: "en",
+                tr: {
+                    ja: "広々とした空の下、塵の中に取り残されて",
+                    ch: "在空旷的天空下，被遗落在尘埃之中",
+                    ko: "탁 트인 하늘 아래 먼지 속에 남겨진 채"
+                },
+                d: 141.4
+            },
+            {
+                t: "koou shiatteiku shoudou\n呼(こ)応(おう)しあっていく衝(しょう)動(どう)",
+                tr: {
+                    en: "Impulses that resonate with each other",
+                    ch: "彼此呼应的冲动",
+                    ko: "서로 호응해 가는 충동"
+                },
+                d: 144.7
+            },
+            {
+                t: "katakuna sugiru kokoro ga\n頑(かたく)な過(す)ぎる心(こころ)が",
+                tr: {
+                    en: "A heart far too stubborn",
+                    ch: "过于固执的心",
+                    ko: "지나치게 완고한 마음이"
+                },
+                d: 147.9
+            },
+            {
+                t: "itazura na kizu wo fuyasu\nいたずらな傷(きず)を増(ふ)やす",
+                tr: {
+                    en: "Only adds needless wounds",
+                    ch: "徒增无谓的伤痕",
+                    ko: "괜한 상처만 늘려 가"
+                },
+                d: 151.2
+            },
+            {
+                t: "Left in the dust under the open sky",
+                translationMode: "en",
+                tr: {
+                    ja: "広い空の下、塵の中に取り残されて",
+                    ch: "被遗落在苍穹之下的尘埃中",
+                    ko: "드넓은 하늘 아래 먼지 속에 남겨진 채"
+                },
+                d: 154.5
+            },
+            {
+                t: "Life is a flash blinding bright",
+                translationMode: "en",
+                tr: {
+                    ja: "人生は目も眩むほど眩い一瞬の閃光",
+                    ch: "生命是转瞬即逝、耀眼夺目的闪光",
+                    ko: "삶은 눈이 멀 만큼 눈부신 한순간의 섬광"
+                },
+                d: 157.7
+            },
+            {
+                t: "kurutteku rizumu wo dare ni azukeyou?\n狂(くる)ってくリズムを誰(だれ)に預(あず)けよう？",
+                tr: {
+                    en: "Who should I entrust this unraveling rhythm to?",
+                    ch: "这逐渐失控的节奏，该托付给谁？",
+                    ko: "어긋나 가는 이 리듬을 누구에게 맡길까?"
+                },
+                d: 160.6
+            },
+            {
+                t: "Left in the dust under the airy sky",
+                translationMode: "en",
+                tr: {
+                    ja: "広がる空の下、塵の中に取り残されて",
+                    ch: "在辽阔的天空下，被遗落在尘埃之中",
+                    ko: "드넓게 펼쳐진 하늘 아래 먼지 속에 남겨진 채"
+                },
+                d: 167.3
+            },
+            {
+                t: "No, I’m not such a perfect doll",
+                translationMode: "en",
+                tr: {
+                    ja: "いいえ、私はそんな完璧な人形じゃない",
+                    ch: "不，我可不是那种完美的人偶",
+                    ko: "아니, 난 그렇게 완벽한 인형이 아니야"
+                },
+                d: 170.7
+            },
+            {
+                t: "kudakete chitta inori wa hito shirezu matataku\n砕(くだ)けて散(ち)った祈(いの)りは人(ひと)知(し)れず瞬(またた)く",
+                tr: {
+                    en: "Shattered prayers flicker unseen by anyone",
+                    ch: "破碎散落的祈愿，在无人察觉之处闪烁",
+                    ko: "산산이 부서져 흩어진 기도는 아무도 모르게 반짝여"
+                },
+                d: 173.5
+            },
+            {
+                t: "Left in the dust under the open sky",
+                translationMode: "en",
+                tr: {
+                    ja: "広い空の下、塵の中に取り残されて",
+                    ch: "被遗落在苍穹之下的尘埃中",
+                    ko: "드넓은 하늘 아래 먼지 속에 남겨진 채"
+                },
+                d: 180.1
+            },
+            {
+                t: "Life is a flash blinding bright",
+                translationMode: "en",
+                tr: {
+                    ja: "人生は目も眩むほど眩い一瞬の閃光",
+                    ch: "生命是转瞬即逝、耀眼夺目的闪光",
+                    ko: "삶은 눈이 멀 만큼 눈부신 한순간의 섬광"
+                },
+                d: 183.6
+            },
+            {
+                t: "ruuru wo nazottemo midasenai kotae\nルールをなぞっても見(み)出(だ)せない答(こた)え",
+                tr: {
+                    en: "An answer that cannot be found by simply following the rules",
+                    ch: "即使循规蹈矩，也无法找到的答案",
+                    ko: "규칙을 그대로 따라도 찾아낼 수 없는 답"
+                },
+                d: 186.4
             }
 		]
 	},
@@ -6293,7 +6623,7 @@ const LYRICS = {
                 d: 17.1
             },
             {
-                t: "okizari koe\n置(お)き去(ざ)り声(ごえ)",
+                t: "okizari goe\n置(お)き去(ざ)り声(ごえ)",
                 tr: {
                     en: "A voice left behind",
                     ch: "被遗留下来的声音",
@@ -6401,7 +6731,7 @@ const LYRICS = {
                     ch: "因利害关系而响起的铃声",
                     ko: "이해관계 속에서 울리는 방울"
                 },
-                d: 66.4
+                d: 66.1
             },
             {
                 t: "zange sae kawaita yonbyoushi ga\n懺(ざん)悔(げ)さえ乾(かわ)いた4拍(びょう)子(し)が",
@@ -6410,7 +6740,7 @@ const LYRICS = {
                     ch: "连忏悔都已干涸的四拍节奏",
                     ko: "참회마저 메말라 버린 네 박자의 리듬이"
                 },
-                d: 68.7
+                d: 68.6
             },
             {
                 t: "kanadeta ito wo tadoru\n奏(かな)でた意図(いと)を辿(たど)る",
@@ -6419,7 +6749,7 @@ const LYRICS = {
                     ch: "追寻那演奏出的意图",
                     ko: "연주해 낸 의도를 더듬어 따라가"
                 },
-                d: 74.9
+                d: 74.8
             },
             {
                 t: "komorebi no aka ga sawagu\n木漏(こも)れ日(び)の赤(あか)が騒(さわ)ぐ",
@@ -6890,7 +7220,7 @@ const LYRICS = {
                     ch: "听见了某个人的声音",
                     ko: "누군가의 목소리가 들렸어"
                 },
-                d: 0.4
+                d: 0.2
             },
             {
                 t: "tooku no hou kara\n遠(とお)くの方(ほう)から",
@@ -6947,13 +7277,22 @@ const LYRICS = {
                 d: 16.5
             },
             {
+                t: "",
+                tr: {
+                    en: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 23.0
+            },
+            {
                 t: "nee hitomi wo tojireba\nねぇ瞳(ひとみ)を閉(と)じれば",
                 tr: {
                     en: "Hey, if I close my eyes",
                     ch: "呐，如果闭上双眼",
                     ko: "있잖아, 눈을 감으면"
                 },
-                d: 31.0
+                d: 30.8
             },
             {
                 t: "aato wa shinu no ka\nアートは死(し)ぬのか",
@@ -7091,6 +7430,15 @@ const LYRICS = {
                 d: 81.9
             },
             {
+                t: "",
+                tr: {
+                    en: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 85.0
+            },
+            {
                 t: "nee kotoba wo kawaseba\nねぇ言(こと)葉(ば)を交(か)わせば",
                 tr: {
                     en: "Hey, if we exchange words",
@@ -7142,7 +7490,7 @@ const LYRICS = {
                     ch: "此刻，如同将某物削去一般",
                     ko: "지금, 무언가를 깎아 내듯이"
                 },
-                d: 110.2
+                d: 110.1
             },
             {
                 t: "koboreochita namida de nijinda iro ga\nこぼれ落(お)ちた涙(なみだ)で滲(にじ)んだ色(いろ)が",
@@ -7554,105 +7902,6 @@ const LYRICS = {
                     ko: "아아, 욕망으로 가득할 뿐"
                 },
                 d: 136.3
-            },
-            {
-                t: "aa\n嗚呼(ああ)",
-                tr: {
-                    en: "Ah...",
-                    ch: "啊……",
-                    ko: "아아……"
-                },
-                d: 154.7
-            },
-            {
-                t: "bake no kawa hagashi\n化(ば)けの皮(かわ)剥(は)がし",
-                tr: {
-                    en: "Tearing away the mask",
-                    ch: "揭下伪装的外皮",
-                    ko: "가면을 벗겨 내고"
-                },
-                d: 156.1
-            },
-            {
-                t: "omae ga sarashita honshou\nお前(まえ)が晒(さら)した本(ほん)性(しょう)",
-                tr: {
-                    en: "The true nature you exposed",
-                    ch: "你所暴露出的本性",
-                    ko: "네가 드러낸 본성"
-                },
-                d: 158.3
-            },
-            {
-                t: "hodasareta mi wa tada\n絆(ほだ)された身(み)はただ",
-                tr: {
-                    en: "The one bound by affection is left with nothing but...",
-                    ch: "被情感束缚的身躯只能……",
-                    ko: "정에 얽매인 몸은 그저"
-                },
-                d: 161.7
-            },
-            {
-                t: "yuku ate mo naku samayou\n行(ゆ)くあてもなく彷徨(さまよ)う",
-                tr: {
-                    en: "Wandering with nowhere to go",
-                    ch: "漫无目的地徘徊",
-                    ko: "갈 곳도 없이 방황해"
-                },
-                d: 163.8
-            },
-            {
-                t: "ware ima abaita kono yokotawaru ratai wa\n我(われ) 今(いま)暴(あば)いたこの横(よこ)たわる裸(ら)体(たい)は",
-                tr: {
-                    en: "This naked body lying here, which I've just exposed",
-                    ch: "如今我揭露的这具横卧着的裸体",
-                    ko: "지금 내가 밝혀낸 이곳에 누워 있는 나체는"
-                },
-                d: 167.2
-            },
-            {
-                t: "kiba wo kakushite ita tada no kemonodatta\n牙(きば)を隠(かく)していたただの化獣(けもの)だった",
-                tr: {
-                    en: "Was nothing but a beast that had hidden its fangs",
-                    ch: "不过是一只隐藏着獠牙的野兽",
-                    ko: "송곳니를 숨기고 있던 한낱 괴수였어"
-                },
-                d: 172.5
-            },
-            {
-                t: "aa kono yo wa\n嗚呼(ああ) この世(よ)は",
-                tr: {
-                    en: "Ah, this world...",
-                    ch: "啊，这个世界……",
-                    ko: "아아, 이 세상은"
-                },
-                d: 178.6
-            },
-            {
-                t: "aa yoku bakari\n嗚呼(ああ) 欲(よく)ばかり",
-                tr: {
-                    en: "Ah, filled with nothing but desire",
-                    ch: "啊，尽是欲望",
-                    ko: "아아, 욕망으로 가득할 뿐"
-                },
-                d: 182.8
-            },
-            {
-                t: "aa kono yo wa\n嗚呼(ああ) この世(よ)は",
-                tr: {
-                    en: "Ah, this world...",
-                    ch: "啊，这个世界……",
-                    ko: "아아, 이 세상은"
-                },
-                d: 189.4
-            },
-            {
-                t: "aa yoku bakari\n嗚呼(ああ) 欲(よく)ばかり",
-                tr: {
-                    en: "Ah, filled with nothing but desire",
-                    ch: "啊，尽是欲望",
-                    ko: "아아, 욕망으로 가득할 뿐"
-                },
-                d: 193.4
             }
 		]
 	},
@@ -7787,7 +8036,7 @@ const LYRICS = {
                 d: 65.2
             },
             {
-                t: "tsuyoku fukaku tsuranuite yuku\n強(つよ)く深(ふか)く貫(つらぬ)いていく",
+                t: "tsuyoku fukaku tsuranuite yuku\n強(つよ)く深(ふか)く貫(つらぬ)いてゆく",
                 tr: {
                     en: "Piercing through, strong and deep",
                     ch: "强而有力地深深贯穿",
@@ -7850,6 +8099,15 @@ const LYRICS = {
                 d: 87.0
             },
             {
+                t: "",
+                tr: {
+                    en: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 91.5
+            },
+            {
                 t: "hagukumi kowasareta\n育(はぐく)み壊(こわ)された",
                 tr: {
                     en: "Nurtured, then destroyed",
@@ -7886,7 +8144,7 @@ const LYRICS = {
                 d: 111.7
             },
             {
-                t: "mugen ni tachitsukushi\n夢幻(む)(げん)に立(た)ち尽(つ)くし",
+                t: "mugen ni tachitsukushi\n夢(む)幻(げん)に立(た)ち尽(つ)くし",
                 tr: {
                     en: "Standing motionless in an illusion",
                     ch: "伫立在虚幻之中",
@@ -7895,7 +8153,7 @@ const LYRICS = {
                 d: 115.2
             },
             {
-                t: "sagashiteta yuuki wa\n捜(さが)してた勇気(ゆう)(き)は",
+                t: "sagashiteta yuuki wa\n捜(さが)してた勇(ゆう)気(き)は",
                 tr: {
                     en: "The courage I had been searching for",
                     ch: "一直寻找的勇气",
@@ -7955,7 +8213,7 @@ const LYRICS = {
                     ch: "因为我会为了守护它而活下去",
                     ko: "지키며 살아갈 테니까"
                 },
-                d: 136.6
+                d: 136.8
             },
             {
                 t: "kimi to tobou hatenai yume ni\n君(きみ)と跳(と)ぼう 果(は)てない夢(ゆめ)に",
@@ -8037,163 +8295,11 @@ const LYRICS = {
                     ko: "그것을 넘어선 저편에"
                 },
                 d: 164.5
-            },
-            {
-                t: "akaku sunda hitomi wa yagate\n赤(あか)く澄(す)んだ瞳(ひとみ)はやがて",
-                tr: {
-                    en: "Those clear red eyes will eventually",
-                    ch: "那双清澈赤红的眼眸终将",
-                    ko: "붉고 맑은 눈동자는 이윽고"
-                },
-                d: 192.2
-            },
-            {
-                t: "toraete yuku mujou no yami wo\n捉(とら)えていく無(む)情(じょう)の闇(やみ)を",
-                tr: {
-                    en: "Gradually capture the merciless darkness",
-                    ch: "逐渐捕捉那无情的黑暗",
-                    ko: "무정한 어둠을 붙잡아 가"
-                },
-                d: 195.2
-            },
-            {
-                t: "dakara boku wa tonari ni iru yo\nだから僕(ぼく)は隣(となり)にいるよ",
-                tr: {
-                    en: "That's why I'll be right beside you",
-                    ch: "所以我会一直陪在你身边",
-                    ko: "그러니 나는 네 곁에 있을게"
-                },
-                d: 198.2
-            },
-            {
-                t: "itsu no hi mo\nいつの日(ひ)も",
-                tr: {
-                    en: "Forever, every day",
-                    ch: "无论何时",
-                    ko: "언제나"
-                },
-                d: 201.6
-            },
-            {
-                t: "kizudarake no kokoro moyashite\n傷(きず)だらけの心(こころ)燃(も)やして",
-                tr: {
-                    en: "Setting my wounded heart ablaze",
-                    ch: "让伤痕累累的心燃烧起来",
-                    ko: "상처투성이인 마음을 불태우며"
-                },
-                d: 204.5
-            },
-            {
-                t: "kimi to asu wo kiri hirakitai\n君(きみ)と明日(あす)を切(き)り開(ひら)きたい",
-                tr: {
-                    en: "I want to carve out tomorrow with you",
-                    ch: "我想与你一起开创明天",
-                    ko: "너와 함께 내일을 개척하고 싶어"
-                },
-                d: 207.5
-            },
-            {
-                t: "kono omoi ni subete wo komete\nこの思(おも)いに全(すべ)てを込(こ)めて",
-                tr: {
-                    en: "Putting everything into these feelings",
-                    ch: "将一切倾注于这份心意",
-                    ko: "이 마음에 모든 것을 담아서"
-                },
-                d: 210.7
-            },
-            {
-                t: "tsuranukou\n貫(つらぬ)こう",
-                tr: {
-                    en: "Let's see it through",
-                    ch: "贯彻到底吧",
-                    ko: "끝까지 관철하자"
-                },
-                d: 214.0
-            },
-            {
-                t: "akaku moeru sono manazashi ni\n赤(あか)く燃(も)えるその眼差(まなざ)しに",
-                tr: {
-                    en: "In those eyes burning red",
-                    ch: "在那双赤红燃烧的眼眸中",
-                    ko: "붉게 타오르는 그 눈빛에"
-                },
-                d: 217.0
-            },
-            {
-                t: "atsuku hibiku inochi no kodou\n熱(あつ)く響(ひび)く命(いのち)の鼓(こ)動(どう)",
-                tr: {
-                    en: "The heartbeat of life echoes passionately",
-                    ch: "生命的心跳炽热地回响",
-                    ko: "뜨겁게 울려 퍼지는 생명의 고동"
-                },
-                d: 219.9
-            },
-            {
-                t: "tsuyoku fukaku tsuranuite yuku\n強(つよ)く深(ふか)く貫(つらぬ)いていく",
-                tr: {
-                    en: "Piercing through, strong and deep",
-                    ch: "强而有力地深深贯穿",
-                    ko: "강하고 깊게 꿰뚫고 나아가"
-                },
-                d: 223.0
-            },
-            {
-                t: "shinjitsu wo 「Black and red bullet」\n真実(しんじつ)を 「Black and red bullet」",
-                tr: {
-                    en: "The truth 「Black and red bullet」",
-                    ch: "真实 「Black and red bullet」",
-                    ko: "진실을 「Black and red bullet」"
-                },
-                d: 226.4
-            },
-            {
-                t: "kizudarake no kokoro wo daite\n傷(きず)だらけの心(こころ)を抱(だ)いて",
-                tr: {
-                    en: "Embracing my wounded heart",
-                    ch: "怀抱着伤痕累累的心",
-                    ko: "상처투성이인 마음을 끌어안고"
-                },
-                d: 229.2
-            },
-            {
-                t: "tsumugu asu wo hikiyoseru kara\n紡(つむ)ぐ明日(あす)を引(ひ)き寄(よ)せるから",
-                tr: {
-                    en: "Because I will draw the future we weave closer",
-                    ch: "因为我会将编织出的明天拉近",
-                    ko: "함께 엮어 갈 내일을 끌어당길 테니까"
-                },
-                d: 232.4
-            },
-            {
-                t: "kono karada ni subete wo komete\nこの躰(からだ)に全(すべ)てを込(こ)めて",
-                tr: {
-                    en: "Putting everything into this body",
-                    ch: "将一切倾注于这具身体",
-                    ko: "이 몸에 모든 것을 담아서"
-                },
-                d: 235.4
-            },
-            {
-                t: "tatakau yo 「Black and red bullet」\n闘(たたか)うよ 「Black and red bullet」",
-                tr: {
-                    en: "I will fight 「Black and red bullet」",
-                    ch: "我会战斗 「Black and red bullet」",
-                    ko: "싸울 거야 「Black and red bullet」"
-                },
-                d: 238.7
-            },
-            {
-                t: "kibou wo shinjite\n希(き)望(ぼう)を信(しん)じて",
-                tr: {
-                    en: "Believing in hope",
-                    ch: "相信希望",
-                    ko: "희망을 믿으며"
-                },
-                d: 241.9
             }
 		]
 	},
     lyric_alive: {
+        message: "♪ MUSIC [ Do As infinity : Alive ]",
 		style: LYRIC_DEFAULTS_JA,
 		lines: [
 			{
@@ -8496,7 +8602,7 @@ const LYRICS = {
                     ch: "那究竟是谁的「梦想」与「希望」呢？",
                     ko: "누구의 '꿈'과 '희망'이었던 걸까?"
                 },
-                d: 160.3
+                d: 160.4
             },
             {
                 t: "kimi darou ka\n君(きみ)だろうか",
@@ -8515,151 +8621,6 @@ const LYRICS = {
                     ko: "나일까?"
                 },
                 d: 170.0
-            },
-            {
-                t: "Just do it! Go there to be alive",
-                translationMode: "en",
-                tr: {
-                    ja: "やるんだ！生きるためにそこへ行け",
-                    ch: "放手去做！为了活下去，前往那里",
-                    ko: "해내는 거야! 살아남기 위해 그곳으로 가"
-                },
-                d: 201.5
-            },
-            {
-                t: "fujouri na kanashimi wo koete yuke\n不(ふ)条(じょう)理(り)な悲(かな)しみを越(こ)えてゆけ",
-                tr: {
-                    en: "Rise above this senseless sorrow",
-                    ch: "跨越这毫无道理的悲伤吧",
-                    ko: "이 부조리한 슬픔을 넘어 나아가"
-                },
-                d: 205.0
-            },
-            {
-                t: "kotae wo motomete\n答(こた)えを求(もと)めて",
-                tr: {
-                    en: "Searching for an answer",
-                    ch: "寻求答案",
-                    ko: "답을 찾아서"
-                },
-                d: 211.7
-            },
-            {
-                t: "Just do it! Go there to be alive",
-                translationMode: "en",
-                tr: {
-                    ja: "やるんだ！生きるためにそこへ行け",
-                    ch: "放手去做！为了活下去，前往那里",
-                    ko: "해내는 거야! 살아남기 위해 그곳으로 가"
-                },
-                d: 215.7
-            },
-            {
-                t: "arehateta daichi ni saku hana wa\n荒(あ)れ果(は)てた大(だい)地(ち)に咲(さ)く花(はな)は",
-                tr: {
-                    en: "The flowers blooming on the desolate land",
-                    ch: "在荒芜大地上绽放的花朵",
-                    ko: "황폐해진 대지에 피어난 꽃은"
-                },
-                d: 219.2
-            },
-            {
-                t: "kimi darou ka\n君(きみ)だろうか",
-                tr: {
-                    en: "Could it be you?",
-                    ch: "会是你吗？",
-                    ko: "너일까?"
-                },
-                d: 225.5
-            },
-            {
-                t: "boku darou ka\n僕(ぼく)だろうか",
-                tr: {
-                    en: "Could it be me?",
-                    ch: "会是我吗？",
-                    ko: "나일까?"
-                },
-                d: 229.0
-            },
-            {
-                t: "Stop killing now! C'mon! That's enough!",
-                translationMode: "en",
-                tr: {
-                    ja: "もう殺すのはやめて！お願い！もう十分だ！",
-                    ch: "现在停止杀戮！拜托！够了！",
-                    ko: "이제 그만 죽여! 제발! 이걸로 충분하잖아!"
-                },
-                d: 230.7
-            },
-            {
-                t: "Why don't you see the flowers with her smile?",
-                translationMode: "en",
-                tr: {
-                    ja: "彼女の笑顔とともに花を見てみないか？",
-                    ch: "为何不看看那些花，欣赏她的笑容呢？",
-                    ko: "그녀의 미소와 함께 꽃을 바라보는 건 어때?"
-                },
-                d: 233.8
-            },
-            {
-                t: "Gotta stop killing now! C'mon! That's enough!",
-                translationMode: "en",
-                tr: {
-                    ja: "もう殺すのはやめなきゃ！さあ！もう十分だ！",
-                    ch: "必须停止杀戮了！拜托！够了！",
-                    ko: "이제 살육을 멈춰야 해! 제발! 이제 충분해!"
-                },
-                d: 237.4
-            },
-            {
-                t: "Why don't you see the flowers with her smile? Ah ah",
-                translationMode: "en",
-                tr: {
-                    ja: "彼女の笑顔とともに花を見てみないか？ああ、ああ",
-                    ch: "为何不看看那些花，欣赏她的笑容呢？啊啊",
-                    ko: "그녀의 미소와 함께 꽃을 바라보는 건 어때? 아아"
-                },
-                d: 241.0
-            },
-            {
-                t: "Stop killing now C'mon That's enough",
-                translationMode: "en",
-                tr: {
-                    ja: "もう殺すのはやめて、さあ、もう十分だ",
-                    ch: "停止杀戮吧，拜托，已经够了",
-                    ko: "이제 그만 죽여, 제발, 이걸로 충분해"
-                },
-                d: 244.8
-            },
-            {
-                t: "Why don't you see the flowers with her smile?",
-                translationMode: "en",
-                tr: {
-                    ja: "彼女の笑顔とともに花を見てみないか？",
-                    ch: "为何不看看那些花，欣赏她的笑容呢？",
-                    ko: "그녀의 미소와 함께 꽃을 바라보는 건 어때?"
-                },
-                d: 248.0
-            },
-            {
-                t: "Gotta stop killing now C'mon That's enough",
-                translationMode: "en",
-                tr: {
-                    ja: "もう殺すのはやめなきゃ、さあ、もう十分だ",
-                    ch: "必须停止杀戮了，拜托，已经够了",
-                    ko: "이제 살육을 멈춰야 해, 제발, 이제 충분해"
-                },
-                d: 251.6
-            },
-            {
-                t: "Why don't you see the flowers with her smile? Ah ah",
-                translationMode: "en",
-                tr: {
-                    ja: "彼女の笑顔とともに花を見てみないか？ああ、ああ",
-                    ch: "为何不看看那些花，欣赏她的笑容呢？啊啊",
-                    ko: "그녀의 미소와 함께 꽃을 바라보는 건 어때? 아아"
-                },
-                d: 255.1
             }
 		]
 	},
@@ -9096,7 +9057,7 @@ const LYRICS = {
                     ch: "必然与无言",
                     ko: "필연과 말문이 막힌 침묵"
                 },
-                d: 119.3
+                d: 119.5
             },
             {
                 t: "kuzureochi yuku hate\n崩(くず)れ落(お)ちゆく果(は)て",
@@ -9106,6 +9067,15 @@ const LYRICS = {
                     ko: "무너져 내리는 끝자락"
                 },
                 d: 123.3
+            },
+            {
+                t: "",
+                tr: {
+                    en: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 128.5
             },
             {
                 t: "kono shisutemu ikinuku mo korosu mo\nこのシステム 生(い)き抜(ぬ)くも殺(ころ)すも",
@@ -9253,28 +9223,17 @@ const LYRICS = {
 		]
 	},
     lyric_provant: {
-		    map: "ze_amdaporkeep",
-		    message: "♪ MUSIC [ 澤野弘之 : PROVANT(feat. Jean-Ken Johnny & TAKUMA) ]",
+		message: "♪ MUSIC [ 澤野弘之 : PROVANT(feat. Jean-Ken Johnny & TAKUMA) ]",
 		style: LYRIC_DEFAULTS_JA,
 		lines: [
 			{
-                t: "genwaku no taika\n幻惑(げんわく)の対(たい)価(か)",
+                t: "genwaku no taika Chya don't get it\n幻惑(げんわく)の対(たい)価(か) Chya don't get it",
                 tr: {
-                    en: "The price of illusion",
-                    ch: "幻惑的代价",
-                    ko: "환혹의 대가"
+                    en: "The price of illusion, Chya don't get it",
+                    ch: "被幻象迷惑的代价，Chya 不明白",
+                    ko: "현혹에 빠진 대가, Chya 이해 못 해"
                 },
                 d: 8.0
-            },
-            {
-                t: "Chya don't get it",
-                translationMode: "en",
-                tr: {
-                    ja: "そんなの理解できない",
-                    ch: "我才不懂那一套",
-                    ko: "난 그런 거 이해 못 해"
-                },
-                d: 8.8
             },
             {
                 t: "zetsumei ka gift ka no kyoui\n絶命(ぜつめい)かgiftかの脅(きょう)威(い)",
@@ -9334,41 +9293,22 @@ const LYRICS = {
                 d: 18.7
             },
             {
-                t: "hirugaesu shinku\n翻(ひるがえ)す深(しん)紅(く)",
+                t: "hirugaesu shinku Come on Show me how you think\n翻(ひるがえ)す深(しん)紅(く) Come on Show me how you think",
                 tr: {
-                    en: "A crimson that turns over",
-                    ch: "翻转的深红",
-                    ko: "뒤집히는 진홍"
+                    en: "Turn the deep crimson upside down, Come on Show me how you think",
+                    ch: "翻转深红，来吧，让我看看你的想法",
+                    ko: "진홍을 뒤집어, 자, 네 생각을 보여줘"
                 },
                 d: 20.5
             },
             {
-                t: "Come on Show me how you think",
-                translationMode: "en",
+                t: "tsunage samonakuba tei kontorasuto no zenaku\n繋(つな)げ さもなくば低(てい)コントラストの善悪(ぜんあく)",
                 tr: {
-                    ja: "さあ、君の考えを見せてみろ",
-                    ch: "来吧，让我看看你的想法",
-                    ko: "자, 네 생각을 보여 줘"
-                },
-                d: 21.3
-            },
-            {
-                t: "tsunage samonakuba\n繋(つな)げ さもなくば",
-                tr: {
-                    en: "Connect, or else",
-                    ch: "连接起来，否则",
-                    ko: "이어라, 그렇지 않으면"
+                    en: "Connect them, or else good and evil will fade into low contrast",
+                    ch: "将它们连接起来，否则善恶将变得模糊不清",
+                    ko: "이어라, 그렇지 않으면 선악의 경계가 희미해질 테니"
                 },
                 d: 22.9
-            },
-            {
-                t: "tei kontorasuto no zenaku\n低(てい)コントラストの善悪(ぜんあく)",
-                tr: {
-                    en: "Good and evil in low contrast",
-                    ch: "低对比度的善与恶",
-                    ko: "낮은 대비의 선과 악"
-                },
-                d: 23.5
             },
             {
                 t: "zange wo hakeba saikoro shidai\n懺(ざん)悔(げ)を吐(は)けば骰子(サイコロ)次(し)第(だい)",
@@ -10047,8 +9987,7 @@ const LYRICS = {
 		]
 	},
     lyric_soragoto: {
-		    map: "ze_amdaporkeep",
-		    message: "♪ MUSIC [ 明透 : ソラゴト ]",
+		message: "♪ MUSIC [ 明透 : ソラゴト ]",
 		style: LYRIC_DEFAULTS_JA,
 		lines: [
 			{
@@ -10238,10 +10177,10 @@ const LYRICS = {
                     ch: "趁一切还未冷却，就让它结束吧",
                     ko: "마음이 식어 버리기 전에 끝내자"
                 },
-                d: 78.0
+                d: 77.9
             },
             {
-                t: "osamari ga ii no wa tanomoshii\n収(おさ)まりが良(よ)いのは頼(たの)もしい",
+                t: "osamari ga ii no wa tanomoshii\n収(おさ)まりが良(い)いのは頼(たの)もしい",
                 tr: {
                     en: "It's reassuring when everything falls neatly into place",
                     ch: "事情能够妥善解决，确实令人安心",
@@ -10367,7 +10306,7 @@ const LYRICS = {
                 d: 128.1
             },
             {
-                t: "sono saki wo susumu riyuu demo arun da\nその先(さき)を進(すす)む理由(りゆう)でもあるんだ",
+                t: "sono saki wo susumu riyuu demo arun da\nその先(さき)を進(すす)む理(り)由(ゆう)でもあるんだ",
                 tr: {
                     en: "It's also a reason to keep moving forward",
                     ch: "这也是继续向前迈进的理由",
@@ -10580,6 +10519,15 @@ const LYRICS = {
                 d: 62.9
             },
             {
+                t: "",
+                tr: {
+                    ja: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 65.9
+            },
+            {
                 t: "On a sea of dark matter, every minute matters",
                 tr: {
                     ja: "暗黒物質の海では、一分一秒が大切だ",
@@ -10739,7 +10687,7 @@ const LYRICS = {
                     ch: "无论如何，那片景象都已荡然无存",
                     ko: "어떻게든, 무슨 일이 있었든 그 광경에는 이제 아무것도 남지 않았어"
                 },
-                d: 110.9
+                d: 111.3
             },
             {
                 t: "If you are losing your way, you need some protection",
@@ -10776,6 +10724,15 @@ const LYRICS = {
                     ko: "아무리 버텨내려 해도, 넌 결코 그것들을 이길 수 없어"
                 },
                 d: 128.8
+            },
+            {
+                t: "",
+                tr: {
+                    ja: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 136.8
             },
             {
                 t: "They said 'seek to find the field'",
@@ -10922,6 +10879,15 @@ const LYRICS = {
                 d: 178.5
             },
             {
+                t: "",
+                tr: {
+                    ja: "",
+                    ch: "",
+                    ko: ""
+                },
+                d: 182.5
+            },
+            {
                 t: "Get armed, don't look back",
                 tr: {
                     ja: "武装しろ、振り返るな",
@@ -11027,7 +10993,7 @@ const LYRICS = {
                     ch: "展现给我看，在迷雾之中让我看见",
                     ko: "보여줘, 안개 속에서 내게 보여줘"
                 },
-                d: 250.6
+                d: 250.3
             },
             {
                 t: "How many times you gotta kill your friends?",
@@ -11045,7 +11011,7 @@ const LYRICS = {
                     ch: "是什么感受？不得不朝他们的头开枪？",
                     ko: "기분이 어때? 그들의 머리를 쏴야 한다니?"
                 },
-                d: 257.7
+                d: 257.3
             },
             {
                 t: "Just like endless war, war, war...",
@@ -11054,7 +11020,7 @@ const LYRICS = {
                     ch: "就像一场无尽的战争、战争、战争……",
                     ko: "마치 끝없는 전쟁, 전쟁, 전쟁처럼……"
                 },
-                d: 260.9
+                d: 260.5
             },
             {
                 t: "How do I know? This goddamn stuff is all around",
@@ -13119,7 +13085,7 @@ const LYRICS = {
                     ch: "若能抵达终点之外的彼方",
                     ko: "종착점을 넘어선 그 너머라면"
                 },
-                d: 156.5
+                d: 156.9
             },
             {
                 t: "kieru koto no nai kizuato\n消(き)えることのない傷跡(きずあと)",
@@ -13507,6 +13473,8 @@ function ParseLyric(text) {
                     (run === "貴方" && kana.read === "あなた") ||
                     (run === "運命" && kana.read === "さだめ") ||
                     (run === "欠片" && kana.read === "かけら") ||
+                    (run === "宇宙" && kana.read === "そら") ||
+                    (run === "軌道" && kana.read === "みち") ||
                     (run === "景色" && kana.read === "けしき")
 				) {
 				    cells.push({ c: run.charAt(0), r: kana.read, rubyWide: true });
