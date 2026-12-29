@@ -1153,7 +1153,8 @@
 		    "enableexposure": "1",
 		    "exposurespeedup": "1.0",
 		    "exposurespeeddown": "1.0",
-		    "fadetime": "1.0"
+		    "fadetime": "1.0",
+			"model": ""
 		},
 		         
         {
