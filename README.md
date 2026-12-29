@@ -110,7 +110,7 @@ Various bugs caused by Valve updates are documented in chronological order
 * `info_particle_system` and `env_particle_glow` to become invisible or turn black
 
 
-**_2026-08-24_**
+**_2026-08-07_**
 * If `env_beam` or `env_laser` doesn't have a parent, the map will crash
 
 
