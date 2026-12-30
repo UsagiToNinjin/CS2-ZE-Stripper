@@ -1914,6 +1914,64 @@
     			}
 			]
 		},
+
+		{
+    		"targetname": "",
+   		 	"classname": "math_remap",
+    		"startdisabled": "0",
+    		"spawnflags": "0",
+    		"in1": "0",
+    		"in2": "100",
+    		"out1": "0",
+    		"out2": "1",
+    		"io":
+			[
+        		{
+            		"outputname": "OutValue",
+            		"targetname": "",
+            		"inputname": "",
+            		"overrideparam": "",
+            		"delay": 0.0,
+            		"timestofire": -1
+        		},
+				
+        		{
+            		"outputname": "OnRoseAboveMin",
+            		"targetname": "",
+            		"inputname": "",
+            		"overrideparam": "",
+            		"delay": 0.0,
+            		"timestofire": -1
+        		},
+				
+        		{
+            		"outputname": "OnRoseAboveMax",
+            		"targetname": "",
+            		"inputname": "",
+            		"overrideparam": "",
+            		"delay": 0.0,
+            		"timestofire": -1
+        		},
+				
+        		{
+            		"outputname": "OnFellBelowMin",
+            		"targetname": "",
+            		"inputname": "",
+            		"overrideparam": "",
+            		"delay": 0.0,
+            		"timestofire": -1
+        		},
+				
+        		{
+            		"outputname": "OnFellBelowMax",
+            		"targetname": "",
+            		"inputname": "",
+            		"overrideparam": "",
+           		 	"delay": 0.0,
+            		"timestofire": -1
+        		}
+    		]
+		},
 		         
         {
 		    "targetname": "",
@@ -2682,60 +2740,7 @@
 			    }
 			]
 		},
-		         
-        {
-		    "targetname": "",
-		    "classname": "func_tanktrain",
-			"origin": "0 0 0",
-		    "angles": "0 0 0",
-			"scales": "1 1 1",
-			"parentname": "",
-		    "renderfx": "kRenderFxNone", 
-		    "rendermode": "kRenderNormal", 
-		    "renderamt": "255", 
-		    "rendercolor": "255 255 255", 
-		    "disablereceiveshadows": "0", 
-		    "fademindist": "-1", 
-		    "fademaxdist": "0", 
-		    "object_culling": "0", 
-		    "rendertocubemaps": "0", 
-		    "lightmapstatic": "0", 
-		    "disableshadows": "0", 
-		    "spawnflags": "0", 
-		    "target": "", 
-		    "startspeed": "100", 
-		    "speed": "0", 
-		    "velocitytype": "0", 
-		    "orientationtype": "1", 
-		    "wheels": "50", 
-		    "height": "4", 
-		    "bank": "0", 
-		    "dmg": "0", 
-		    "_minlight": "", 
-		    "movesound": "", 
-		    "movepingsound": "", 
-		    "startsound": "", 
-		    "stopsound": "", 
-		    "volume": "10", 
-		    "movesoundminpitch": "60", 
-		    "movesoundmaxpitch": "200", 
-		    "movesoundmintime": "0", 
-		    "movesoundmaxtime": "0", 
-		    "health": "100", 
-			"model": "",
-			"io": 
-			[
-			    {
-			        "outputname": "OnDeath",
-			        "targetname": "",
-			        "inputname": "",
-			        "overrideparam": "",
-			        "delay": 0.0,
-			        "timestofire": -1
-			    }
-			]
-		},
-		         
+      
         {
 		    "targetname": "",
 		    "classname": "func_tracktrain",
