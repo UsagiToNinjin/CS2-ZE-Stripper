@@ -1219,18 +1219,7 @@
         {
 		    "targetname": "",
 		    "classname": "point_script",
-		    "cs_script": "", 
-		    "io":
-		    [
-		        {
-		            "outputname": "",
-		            "targetname": "",
-		            "inputname": "",
-		            "overrideparam": "",
-		            "delay": 0.0,
-		            "timestofire": -1
-		        }
-		    ]
+		    "cs_script": ""
 		},
 		         
         {
@@ -1613,9 +1602,9 @@
 		    "io": 
 			[
 		        {
-		            "output": "OnTouchedByEntity",
-		            "target": "",
-		            "input": "",
+		            "outputname": "OnTouchedByEntity",
+		            "targetname": "",
+		            "inputname": "",
 		            "overrideparam": "",
 		            "delay": 0.0,
 		            "timestofire": -1
@@ -3976,15 +3965,6 @@
 		    "forceshadowsenabled": "0",
 		    "io": 
 			[
-		        {
-		            "outputname": "OnKilled",
-		            "targetname": "",
-		            "inputname": "",
-		            "overrideparam": "",
-		            "delay": 0.0,
-		            "timestofire": -1
-		        },
-		         
                 {
 		            "outputname": "OnStyleEvent0",
 		            "targetname": "",
@@ -4249,18 +4229,7 @@
 		    "targetname": "",
 		    "classname": "snd_event_param",
 		    "parametername": "",
-		    "floatvalue": "0",
-		    "io": 
-			[
-		        {
-		            "outputname": "OnKilled",
-		            "targetname": "",
-		            "inputname": "",
-		            "overrideparam": "",
-		            "delay": 0.0,
-		            "timestofire": -1
-		        }
-		    ]
+		    "floatvalue": "0"
 		},
 
 		{
